@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  --page: #f4f5f6;
+  --surface: #ffffff;
+  --surface-muted: #edf0f2;
+  --text: #20272e;
+  --muted: #596570;
+  --line: #c9d0d6;
+  --accent: #245c86;
+  --accent-contrast: #ffffff;
+  --good: #21643b;
+  --warn: #815707;
+  --bad: #9c302a;
+  --shadow: 0 1px 3px rgba(20,30,40,.08);
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body.dark {
+  color-scheme: dark;
+  --page: #171b20;
+  --surface: #20262d;
+  --surface-muted: #2a323a;
+  --text: #edf1f4;
+  --muted: #c0c9d1;
+  --line: #4a5661;
+  --accent: #77b5e3;
+  --accent-contrast: #101820;
+  --good: #86d49d;
+  --warn: #f0c66f;
+  --bad: #ff9a91;
+  --shadow: none;
+}

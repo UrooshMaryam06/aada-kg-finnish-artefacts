@@ -1,0 +1,5 @@
+Arguments: ['java', '-Xmx3g', '-cp', 'D:\\GIKI\\KPR Project\\.deps\\hermit-classes;D:\\GIKI\\KPR Project\\.deps\\hermit.jar', 'HermitEvidence', 'D:\\GIKI\\KPR Project\\tests\\fixtures\\inconsistent.owl']
+OWL2DL=true
+CONSISTENT=false
+
+Exit code: 0

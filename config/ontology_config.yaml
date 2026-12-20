@@ -1,0 +1,12 @@
+namespace: https://w3id.org/aada-kg/
+subclasses: [StoneTool, Amber, BronzeObject, IronArtefact, SilverGoldArtefact, Bead]
+periods:
+  StoneAge: [Stone Age, '8900–1900 calBC']
+  BronzeAge: [Bronze Age, '1900–500 calBC']
+  IronAge: [Iron Age, '500 calBC–1300 calAD']
+materials: [Stone, Amber, Bronze, Iron, Silver, Gold]
+museums:
+  KM: National Museum of Finland
+  TMM: Turku Museum Centre
+  ÅM: Ålands Museum
+  TYA: University of Turku Archaeology

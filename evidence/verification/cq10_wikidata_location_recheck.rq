@@ -1,0 +1,6 @@
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT DISTINCT ?entity ?location ?coordinates WHERE {
+  VALUES ?entity { <http://www.wikidata.org/entity/Q1418136> <http://www.wikidata.org/entity/Q18346797> }
+  OPTIONAL { ?entity wdt:P131 ?location }
+  OPTIONAL { ?entity wdt:P625 ?coordinates }
+} ORDER BY ?entity ?location ?coordinates

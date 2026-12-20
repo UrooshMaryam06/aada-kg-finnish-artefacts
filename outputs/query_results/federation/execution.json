@@ -1,0 +1,20 @@
+[
+  {
+    "query": "cq09",
+    "status": "success",
+    "local_ids": 6,
+    "rows": 27
+  },
+  {
+    "query": "cq10",
+    "status": "success",
+    "local_ids": 2,
+    "rows": 2
+  },
+  {
+    "query": "cq11",
+    "status": "success",
+    "local_ids": 6,
+    "rows": 6
+  }
+]

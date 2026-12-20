@@ -1,0 +1,19 @@
+{
+  "selected_rows": 33660,
+  "artefacts": 33660,
+  "combined_triples": 684058,
+  "asserted_rdfxml_triples": 683821,
+  "combined_rdfxml_triples": 684058,
+  "checks": {
+    "source_to_rdf": true,
+    "xml_assertions_in_turtle_combined": true,
+    "combined_xml_and_turtle_grounded_assertions": true,
+    "functional_site_and_museum": true,
+    "inverse_functional_photo": true,
+    "object_properties": true,
+    "datatype_properties": true,
+    "named_classes": true
+  },
+  "missing_iris": [],
+  "unexpected_iris": []
+}

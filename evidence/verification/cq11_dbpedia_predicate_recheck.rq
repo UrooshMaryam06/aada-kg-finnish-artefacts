@@ -1,0 +1,8 @@
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?entity ?predicate ?description WHERE {
+  VALUES ?entity { <http://dbpedia.org/resource/Amber> <http://dbpedia.org/resource/Bronze> <http://dbpedia.org/resource/Gold> <http://dbpedia.org/resource/Iron> <http://dbpedia.org/resource/Rock_(geology)> <http://dbpedia.org/resource/Silver> }
+  ?entity dbo:description ?description .
+  BIND(dbo:description AS ?predicate)
+  FILTER(LANGMATCHES(LANG(?description), "en"))
+} ORDER BY ?entity ?predicate ?description

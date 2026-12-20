@@ -1,0 +1,2715 @@
+{
+  "head": {
+    "link": [],
+    "vars": [
+      "entity",
+      "predicate",
+      "language",
+      "count"
+    ]
+  },
+  "results": {
+    "distinct": false,
+    "ordered": true,
+    "bindings": [
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ar"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ast"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ba"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ca"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "cs"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "da"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "de"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "el"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "eo"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "es"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "fi"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "fr"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "hu"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "in"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "it"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "iw"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ja"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ko"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "lv"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ms"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "nl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pt"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ro"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ru"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "sv"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ta"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "tr"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "vi"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/date"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/display"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/first"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/last"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/pages"
+        },
+        "language": {
+          "type": "literal",
+          "value": ""
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/reason"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/text"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/volume"
+        },
+        "language": {
+          "type": "literal",
+          "value": ""
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/wstitle"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ar"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ca"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "cs"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "de"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "el"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "eo"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "es"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "eu"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "fr"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "in"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "it"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ja"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ko"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "nl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pt"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ru"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "sv"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "uk"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "zh"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ar"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "az"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "bg"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "bn"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ca"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "cs"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "da"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "de"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "el"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "eo"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "es"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "fa"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "fi"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "fr"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ga"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "gl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "hi"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "hr"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "hsb"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "hu"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "in"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "io"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "it"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "iw"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ja"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "lb"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "lv"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ms"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "my"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "nl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pt"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ro"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ru"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "sl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "sv"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "tr"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "uk"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "vi"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "zh"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/ontology/description"
+        },
+        "language": {
+          "type": "literal",
+          "value": "zu"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/b"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/c"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/d"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/footer"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/height"
+        },
+        "language": {
+          "type": "literal",
+          "value": ""
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/image"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/m"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/mw"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/n"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/perrow"
+        },
+        "language": {
+          "type": "literal",
+          "value": ""
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/q"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/s"
+        },
+        "language": {
+          "type": "literal",
+          "value": ""
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/species"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/totalWidth"
+        },
+        "language": {
+          "type": "literal",
+          "value": ""
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/v"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/voy"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/width"
+        },
+        "language": {
+          "type": "literal",
+          "value": ""
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://dbpedia.org/property/wikt"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ar"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ca"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "cs"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "de"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "el"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "eo"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "es"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "eu"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "fr"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ga"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "in"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "it"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ja"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ko"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "nl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pl"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "pt"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "ru"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "sv"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "uk"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "language": {
+          "type": "literal",
+          "value": "zh"
+        },
+        "count": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      }
+    ]
+  }
+}

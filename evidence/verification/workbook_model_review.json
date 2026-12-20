@@ -1,0 +1,55 @@
+{
+  "search": [
+    {
+      "workbook": "AADA Stone Age.xlsx",
+      "sheet": "SA_stone",
+      "rows_searched": 29126
+    },
+    {
+      "workbook": "AADA Stone Age.xlsx",
+      "sheet": "SA_amber",
+      "rows_searched": 1016
+    },
+    {
+      "workbook": "AADA Bronze Age.xlsx",
+      "sheet": "BA bronze artefacts",
+      "rows_searched": 167
+    },
+    {
+      "workbook": "AADA Iron Age.xlsx",
+      "sheet": "IA bronze",
+      "rows_searched": 877
+    },
+    {
+      "workbook": "AADA Iron Age.xlsx",
+      "sheet": "IA beads",
+      "rows_searched": 992
+    },
+    {
+      "workbook": "AADA Iron Age.xlsx",
+      "sheet": "IA silver",
+      "rows_searched": 83
+    },
+    {
+      "workbook": "AADA Iron Age.xlsx",
+      "sheet": "IA iron",
+      "rows_searched": 1399
+    }
+  ],
+  "catalogue_or_photo_matches": [],
+  "luistari_site_rows": 26,
+  "replacement": {
+    "workbook": "AADA Iron Age.xlsx",
+    "sheet": "IA iron",
+    "row": 2,
+    "signum": "",
+    "main": "22029",
+    "sub": "1",
+    "type": "Iron spearhead",
+    "subtype": "Petersen M type iron spearhead",
+    "site": "Päijälän Linnavuori"
+  },
+  "silver_categories": {
+    "Silver artefact": 83
+  }
+}

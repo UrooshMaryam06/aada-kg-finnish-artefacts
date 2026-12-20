@@ -1,0 +1,6 @@
+01_asserted_hierarchy.png
+02_inferred_hierarchy.png
+03_individual_inferred_types.png
+04_inconsistency_explanation.png
+05_property_characteristics.png
+06_ontograf.png

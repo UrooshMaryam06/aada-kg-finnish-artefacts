@@ -1,0 +1,10 @@
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+SELECT DISTINCT ?entity ?statement ?population ?date WHERE {
+  VALUES ?entity { <http://www.wikidata.org/entity/Q1001927> <http://www.wikidata.org/entity/Q28911> <http://www.wikidata.org/entity/Q38511> <http://www.wikidata.org/entity/Q6016> <http://www.wikidata.org/entity/Q633371> <http://www.wikidata.org/entity/Q999868> }
+  ?entity p:P1082 ?statement .
+  ?statement a wikibase:BestRank ; ps:P1082 ?population .
+  OPTIONAL { ?statement pq:P585 ?date }
+} ORDER BY ?entity ?date ?population ?statement

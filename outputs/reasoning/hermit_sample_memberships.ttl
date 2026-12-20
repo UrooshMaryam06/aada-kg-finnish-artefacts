@@ -1,0 +1,67 @@
+@prefix aada: <https://w3id.org/aada-kg/> .
+
+<https://w3id.org/aada-kg/artefact/KM_11943_1> a aada:Artefact,
+        aada:FoundAtSiteArtefact,
+        aada:NonMetalArtefact,
+        aada:PhotographedArtefact,
+        aada:StoneTool .
+
+<https://w3id.org/aada-kg/artefact/KM_14532> a aada:Artefact,
+        aada:BronzeObject,
+        aada:FoundAtSiteArtefact,
+        aada:MetalArtefact,
+        aada:PhotographedArtefact .
+
+<https://w3id.org/aada-kg/artefact/KM_20648_2> a aada:Artefact,
+        aada:FoundAtSiteArtefact,
+        aada:NonMetalArtefact,
+        aada:PhotographedArtefact,
+        aada:StoneTool .
+
+<https://w3id.org/aada-kg/artefact/KM_21965_1> a aada:Artefact,
+        aada:BronzeObject,
+        aada:FoundAtSiteArtefact,
+        aada:IronAgeBronzeArtefact,
+        aada:MetalArtefact,
+        aada:PhotographedArtefact .
+
+<https://w3id.org/aada-kg/artefact/KM_21967_1> a aada:Artefact,
+        aada:Bead,
+        aada:FoundAtSiteArtefact,
+        aada:PhotographedArtefact .
+
+<https://w3id.org/aada-kg/artefact/KM_22020_17> a aada:Artefact,
+        aada:Bead,
+        aada:FoundAtSiteArtefact,
+        aada:PhotographedArtefact .
+
+<https://w3id.org/aada-kg/artefact/KM_452> a aada:Artefact,
+        aada:FoundAtSiteArtefact,
+        aada:NonMetalArtefact,
+        aada:PhotographedArtefact,
+        aada:StoneTool .
+
+<https://w3id.org/aada-kg/artefact/KM_6645_1> a aada:Artefact,
+        aada:FoundAtSiteArtefact,
+        aada:MetalArtefact,
+        aada:PhotographedArtefact,
+        aada:SilverGoldArtefact .
+
+<https://w3id.org/aada-kg/artefact/TMM_12960_1> a aada:Artefact,
+        aada:FoundAtSiteArtefact,
+        aada:NonMetalArtefact,
+        aada:PhotographedArtefact,
+        aada:StoneTool .
+
+<https://w3id.org/aada-kg/artefact/TYA_331_939> a aada:Amber,
+        aada:Artefact,
+        aada:FoundAtSiteArtefact,
+        aada:NonMetalArtefact,
+        aada:PhotographedArtefact .
+
+<https://w3id.org/aada-kg/artefact/row~ia-iron-2> a aada:Artefact,
+        aada:FoundAtSiteArtefact,
+        aada:IronArtefact,
+        aada:MetalArtefact,
+        aada:PhotographedArtefact .
+

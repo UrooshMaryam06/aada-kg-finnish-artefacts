@@ -1,0 +1,21 @@
+{
+  "endpoint": "http://127.0.0.1:7200/repositories/aada",
+  "started_utc": "2026-12-17T07:03:50.839006+00:00",
+  "initialize": true,
+  "municipality": "Turku",
+  "bounds": [
+    60,
+    61,
+    21,
+    25
+  ],
+  "queries": [],
+  "imports": [],
+  "configuration_template": "aada-repository-9.ttl",
+  "execution_error": {
+    "status": "HTTP failure 406",
+    "http_status": 406,
+    "detail": "Not Acceptable (HTTP status 406)\r\n"
+  },
+  "finished_utc": "2026-12-17T07:03:51.543206+00:00"
+}

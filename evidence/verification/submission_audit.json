@@ -1,0 +1,236 @@
+{
+  "completed_utc": "2026-12-20T12:08:48.899251+00:00",
+  "frozen_files": {
+    "ontology/aada_sample.owl": true,
+    "ontology/aada_sample.ttl": true,
+    "ontology/aada_sample_auto.owl": true,
+    "ontology/aada_sample_auto.ttl": true,
+    "ontology/aada_tbox.owl": true,
+    "ontology/aada_tbox.ttl": true,
+    "outputs/rdf/aada_asserted.owl": false,
+    "outputs/rdf/aada_asserted.ttl": true,
+    "outputs/rdf/aada_combined.owl": false,
+    "outputs/rdf/aada_combined.ttl": true,
+    "outputs/rdf/aada_external_links.ttl": true
+  },
+  "regenerated_serialization_checks": {
+    "asserted_xml_in_combined_turtle": true,
+    "combined_xml_matches_turtle": true
+  },
+  "checks": {
+    "schema_matches_generator": true,
+    "schema_named_classes": true,
+    "object_properties": true,
+    "datatype_properties": true,
+    "periods_distinct": true,
+    "row_identity_reconciliation": true,
+    "source_worksheet_totals": true,
+    "period_totals": true,
+    "no_asserted_defined_members": true,
+    "no_functional_or_inverse_functional_collisions": true,
+    "no_asserted_nonreflexive_equalities": true,
+    "all_silver_rows_have_only_silver_material": true,
+    "no_unsupported_gold_assignments": true,
+    "link_ledger_matches_rdf": true,
+    "verified_external_identity_targets_unique": true
+  },
+  "combined_triples": 684058,
+  "schema_triples": 237,
+  "artefacts": 33660,
+  "named_classes": 21,
+  "periods": {
+    "IronAge": 3351,
+    "BronzeAge": 167,
+    "StoneAge": 30142
+  },
+  "artefact_classes": {
+    "StoneTool": 29126,
+    "Amber": 1016,
+    "BronzeObject": 1044,
+    "IronArtefact": 1399,
+    "SilverGoldArtefact": 83,
+    "Bead": 992
+  },
+  "supporting_classes": {
+    "Museum": 33,
+    "Collection": 14861,
+    "ArchaeologicalSite": 12314,
+    "Municipality": 364,
+    "Photograph": 33660,
+    "TypeIdentification": 33660,
+    "Material": 6,
+    "Period": 3,
+    "SubPeriod": 20
+  },
+  "artefacts_missing_site_link": 166,
+  "artefacts_missing_museum_link": 20,
+  "source_coordinate_pairs": 33064,
+  "distinct_sites_with_coordinates": 12214,
+  "certainty": {
+    "missing": 420,
+    "2": 5417,
+    "1": 26952,
+    "3": 871
+  },
+  "distinct_photo_ids": 31489,
+  "shared_photo_ids": 1127,
+  "links": 21,
+  "unresolved_links": 391,
+  "raw_workbook_evidence": {
+    "search": [
+      {
+        "workbook": "AADA Stone Age.xlsx",
+        "sheet": "SA_stone",
+        "rows_searched": 29126
+      },
+      {
+        "workbook": "AADA Stone Age.xlsx",
+        "sheet": "SA_amber",
+        "rows_searched": 1016
+      },
+      {
+        "workbook": "AADA Bronze Age.xlsx",
+        "sheet": "BA bronze artefacts",
+        "rows_searched": 167
+      },
+      {
+        "workbook": "AADA Iron Age.xlsx",
+        "sheet": "IA bronze",
+        "rows_searched": 877
+      },
+      {
+        "workbook": "AADA Iron Age.xlsx",
+        "sheet": "IA beads",
+        "rows_searched": 992
+      },
+      {
+        "workbook": "AADA Iron Age.xlsx",
+        "sheet": "IA silver",
+        "rows_searched": 83
+      },
+      {
+        "workbook": "AADA Iron Age.xlsx",
+        "sheet": "IA iron",
+        "rows_searched": 1399
+      }
+    ],
+    "catalogue_or_photo_matches": [],
+    "luistari_site_rows": 26,
+    "replacement": {
+      "workbook": "AADA Iron Age.xlsx",
+      "sheet": "IA iron",
+      "row": 2,
+      "signum": "",
+      "main": "22029",
+      "sub": "1",
+      "type": "Iron spearhead",
+      "subtype": "Petersen M type iron spearhead",
+      "site": "Päijälän Linnavuori"
+    },
+    "silver_categories": {
+      "Silver artefact": 83
+    }
+  },
+  "local_queries": [
+    {
+      "query": "cq01",
+      "rows": 877,
+      "rdflib_seconds": 0.0866,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    },
+    {
+      "query": "cq02",
+      "rows": 76,
+      "rdflib_seconds": 6.0776,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    },
+    {
+      "query": "cq03",
+      "rows": 41,
+      "rdflib_seconds": 3.2396,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    },
+    {
+      "query": "cq04",
+      "rows": 718,
+      "rdflib_seconds": 0.0986,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    },
+    {
+      "query": "cq05",
+      "rows": 33660,
+      "rdflib_seconds": 2.9406,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    },
+    {
+      "query": "cq06",
+      "rows": 33660,
+      "rdflib_seconds": 21.7001,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    },
+    {
+      "query": "cq07",
+      "rows": 26952,
+      "rdflib_seconds": 6.6983,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    },
+    {
+      "query": "cq08",
+      "rows": 2447,
+      "rdflib_seconds": 5.9893,
+      "live_matches_pandas": true,
+      "saved_matches_pandas": true
+    }
+  ],
+  "owlrl": {
+    "asserted": 684058,
+    "closure": 1287067,
+    "inferred": 603009,
+    "seconds": 416.51582410000265,
+    "nonreflexive_sameas": 0,
+    "classes": {
+      "MetalArtefact": 2526,
+      "NonMetalArtefact": 0,
+      "IronAgeBronzeArtefact": 877,
+      "PhotographedArtefact": 0,
+      "FoundAtSiteArtefact": 0
+    },
+    "verified_closure_size": 1287067,
+    "verified_inferred_size": 603009,
+    "verified_nonreflexive_sameas": 0,
+    "verified_class_counts": {
+      "MetalArtefact": 2526,
+      "NonMetalArtefact": 0,
+      "IronAgeBronzeArtefact": 877,
+      "PhotographedArtefact": 0,
+      "FoundAtSiteArtefact": 0
+    },
+    "matches_saved_metrics": true
+  },
+  "hermit_sample_expectations": 55,
+  "hermit_sample_expectations_matched": 55,
+  "cached_federation": {
+    "cq09": {
+      "saved_join_rows": 27,
+      "saved_remote_rows": 27,
+      "unique_join_rows": 27
+    },
+    "cq10": {
+      "saved_join_rows": 2,
+      "saved_remote_rows": 2,
+      "unique_join_rows": 2
+    },
+    "cq11": {
+      "saved_join_rows": 6,
+      "saved_remote_rows": 6,
+      "unique_join_rows": 6
+    }
+  }
+}

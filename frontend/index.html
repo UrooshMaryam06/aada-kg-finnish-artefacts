@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f6">
+  <title>AADA Knowledge Graph — Project Report</title>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><strong>AADA</strong><small>Knowledge Graph</small></a>
+    <nav aria-label="Project report pages">
+      <a href="#overview">Overview</a>
+      <a href="#provenance">Data &amp; Provenance</a>
+      <a href="#explorer">Artefact Explorer</a>
+      <a href="#map">Map</a>
+      <a href="#ontology">Ontology</a>
+      <a href="#reasoning">Reasoning</a>
+      <a href="#queries">Query Console</a>
+      <a href="#linking">Linking</a>
+      <a href="#visualizations">Visualizations</a>
+      <a href="#compliance">Compliance</a>
+    </nav>
+    <div class="sidebar-foot">Project report · local evidence</div>
+  </aside>
+  <main id="main">
+    <header class="topbar">
+      <button id="menuToggle" aria-expanded="false">Menu</button>
+      <div><span>AADA / </span><strong id="currentTitle">Overview</strong></div>
+      <button id="themeToggle" aria-label="Toggle light or dark theme">Dark theme</button>
+    </header>
+
+    <section class="page active" id="overview" data-title="Overview" data-description="Project scale and verified corpus summaries." data-source="dataset-config">
+      <header class="page-header"><div><h1>Overview</h1><p>Project scale and verified corpus summaries.</p></div><a class="source-link">Source file</a></header>
+      <div id="overviewState" class="state" role="status">Loading project metrics…</div>
+      <div id="metrics" class="metrics"></div>
+      <div class="grid two">
+        <article class="panel"><h2>Selected source sheets</h2><div id="sheetTable"></div></article>
+        <article class="panel"><h2>Records by period</h2><div id="periodChart" class="chart"></div></article>
+        <article class="panel wide"><h2>Records by artefact class</h2><div id="classChart" class="chart"></div></article>
+        <article class="panel"><h2>Query and test evidence</h2><div id="testSummary"></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="provenance" data-title="Data &amp; Provenance" data-description="Source scope, processing notes and supporting evidence." data-source="provenance">
+      <header class="page-header"><div><h1>Data &amp; Provenance</h1><p>Source scope, processing notes and supporting evidence.</p></div><a class="source-link">Source file</a></header>
+      <div id="provenanceState" class="state">Loading provenance records…</div>
+      <div class="grid two">
+        <article class="panel"><h2>Included sheets</h2><div id="includedSheets"></div></article>
+        <article class="panel"><h2>Excluded catalogue sheets</h2><div id="excludedSheets"></div></article>
+        <article class="panel"><h2>Data quality and attribution</h2><div id="provenanceText"></div></article>
+        <article class="panel"><h2>Non-RDF project evidence</h2><div id="evidenceTable"></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="explorer" data-title="Artefact Explorer" data-description="Filter and inspect paginated records from the normalized catalogue." data-source="dataset-pipeline">
+      <header class="page-header"><div><h1>Artefact Explorer</h1><p>Filter and inspect paginated records from the normalized catalogue.</p></div><a class="source-link">Source file</a></header>
+      <div class="panel filters">
+        <label>Collection search<input id="filterCollection" type="search" placeholder="Museum, main or subnumber"></label>
+        <label>Period<select id="filterPeriod"><option value="">All periods</option></select></label>
+        <label>Class<select id="filterClass"><option value="">All classes</option></select></label>
+        <label>Museum<select id="filterMuseum"><option value="">All museums</option></select></label>
+        <label>Municipality<select id="filterMunicipality"><option value="">All municipalities</option></select></label>
+        <label>Certainty<select id="filterCertainty"><option value="">Any</option><option>1</option><option>2</option><option>3</option></select></label>
+        <label>Photograph<select id="filterPhoto"><option value="">Any</option><option value="true">Has photo</option><option value="false">No photo</option></select></label>
+        <label>Material status<select id="filterMetal"><option value="">Any</option><option value="metal">Metal</option><option value="nonmetal">Non-metal</option><option value="unclassified">Unclassified (Bead)</option></select></label>
+      </div>
+      <div id="explorerState" class="state" role="status">Loading catalogue page…</div>
+      <article class="panel table-panel"><div id="artefactTable"></div><div class="pagination"><span id="pageSummary"></span><div><button id="previousPage">Previous</button><button id="nextPage">Next</button></div></div></article>
+      <aside class="detail-panel" id="artefactDetail" hidden><button id="closeDetail" class="close-button">Close</button><div id="detailBody"></div></aside>
+    </section>
+
+    <section class="page" id="map" data-title="Map" data-description="Offline coordinate plot of sites with recorded WGS84 positions." data-source="dataset-pipeline">
+      <header class="page-header"><div><h1>Find Map</h1><p>Offline coordinate plot of sites with recorded WGS84 positions.</p></div><a class="source-link">Source file</a></header>
+      <div class="map-layout"><article class="panel map-panel"><div id="mapState" class="state">Loading coordinate points…</div><svg id="mapSvg" viewBox="0 0 640 680" role="img" aria-label="Map plot of Finnish archaeological sites"></svg><div class="legend"><span>Stone Age</span><span>Bronze Age</span><span>Iron Age</span></div></article>
+        <article class="panel"><h2>Run CQ8 bounds</h2><p>Coordinates are WGS84 decimal degrees.</p><form id="boundsForm" class="bounds-form">
+          <label>Minimum latitude<input name="minLat" type="number" step="any" value="60" required></label>
+          <label>Maximum latitude<input name="maxLat" type="number" step="any" value="61" required></label>
+          <label>Minimum longitude<input name="minLon" type="number" step="any" value="21" required></label>
+          <label>Maximum longitude<input name="maxLon" type="number" step="any" value="25" required></label>
+          <button type="submit">Run CQ8 in Python</button></form><div id="mapQueryResult" class="result-block"></div></article></div>
+    </section>
+
+    <section class="page" id="ontology" data-title="Ontology" data-description="Classes, OWL axioms, property constraints and serialized ontology deliverables." data-source="ontology">
+      <header class="page-header"><div><h1>Ontology</h1><p>Classes, OWL axioms, property constraints and serialized ontology deliverables.</p></div><a class="source-link">Source file</a></header>
+      <div id="ontologyState" class="state">Loading OWL schema metadata…</div>
+      <div class="panel"><h2>T-Box structure</h2><p>Generated proposal figure from the project visualization outputs.</p><div id="tboxDiagram" class="tbox-diagram"></div></div>
+      <div class="grid two">
+        <article class="panel"><h2>Class hierarchy and axioms</h2><div id="classHierarchy"></div><div id="classAxioms"></div></article>
+        <article class="panel"><h2>Object properties</h2><div id="objectProperties"></div></article>
+        <article class="panel"><h2>Datatype properties</h2><div id="datatypeProperties"></div></article>
+        <article class="panel"><h2>Reused vocabularies and OWL files</h2><div id="vocabularies"></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="reasoning" data-title="Reasoning" data-description="Recorded OWL-RL and HermiT results, fixtures and known limitations." data-source="reasoning">
+      <header class="page-header"><div><h1>Reasoning</h1><p>Recorded OWL-RL and HermiT results, fixtures and known limitations.</p></div><a class="source-link">Source file</a></header>
+      <div id="reasoningState" class="state">Loading saved reasoning evidence…</div>
+      <div id="reasoningSummary" class="metrics"></div>
+      <div class="grid two"><article class="panel"><h2>Asserted vs inferred triples</h2><div id="tripleChart" class="chart"></div></article>
+        <article class="panel"><h2>Defined-class demonstration</h2><div id="definedClassDemo"></div></article>
+        <article class="panel"><h2>CQ6: closed-world and open-world</h2><div id="cq6Explanation"></div></article>
+        <article class="panel"><h2>Reasoning fixtures</h2><div id="fixtureTable"></div></article></div>
+    </section>
+
+    <section class="page" id="queries" data-title="Query Console" data-description="Eleven competency questions with source text, execution status and result evidence." data-source="querying">
+      <header class="page-header"><div><h1>Query Console</h1><p>Eleven competency questions with source text, execution status and result evidence.</p></div><a class="source-link">Source file</a></header>
+      <div id="queryState" class="state">Loading competency question inventory…</div>
+      <div id="queryCards" class="query-cards"></div>
+      <article class="panel query-detail" id="queryDetail" hidden>
+        <div class="panel-head"><div><p id="queryBadge" class="eyebrow"></p><h2 id="queryTitle"></h2><p id="queryDescription"></p></div><button id="closeQuery">Close</button></div>
+        <form id="queryParameters" class="query-parameters" hidden></form>
+        <div class="query-actions"><button id="runPython">Run in Python</button><button id="runGraphDB" disabled title="Live GraphDB preflight failed">Run in GraphDB (unavailable)</button><button id="copyQuery">Copy SPARQL</button></div>
+        <pre id="querySparql"></pre><div id="queryExecution" class="state"></div><div id="queryResults"></div>
+      </article>
+      <article class="panel custom-query"><h2>Custom SELECT query</h2><p>Read-only SELECT against the combined local RDF graph. Execution is capped at 10 seconds and 100 returned rows.</p><textarea id="customQuery" placeholder="SELECT * WHERE { ?s ?p ?o } LIMIT 10"></textarea><button id="runCustom">Validate and run SELECT</button><div id="customOutput" class="result-block"></div></article>
+    </section>
+
+    <section class="page" id="linking" data-title="Linking" data-description="Reviewed outgoing links, unresolved identities and coverage." data-source="linking">
+      <header class="page-header"><div><h1>Linking</h1><p>Reviewed outgoing links, unresolved identities and coverage.</p></div><a class="source-link">Source file</a></header>
+      <div id="linkingState" class="state">Loading review ledger…</div>
+      <div class="grid two"><article class="panel wide"><h2>Verified links</h2><div id="verifiedLinks"></div></article><article class="panel"><h2>Linking coverage</h2><div id="linkCoverage"></div></article><article class="panel"><h2>Unresolved and rejected</h2><div id="linkProblems"></div></article><article class="panel wide"><h2>Seed identifiers and review decisions</h2><p>Proposal seed candidates are shown with their ledger status; a reviewed identifier is not necessarily loaded as an RDF link.</p><div id="linkSeeds"></div></article></div>
+    </section>
+
+    <section class="page" id="visualizations" data-title="Visualizations" data-description="Ten generated project figures; open or download the original PNG." data-source="visualization">
+      <header class="page-header"><div><h1>Visualizations</h1><p>Ten generated project figures; open or download the original PNG.</p></div><a class="source-link">Source file</a></header>
+      <div id="figuresState" class="state">Loading generated figures…</div><div id="figureGallery" class="figure-gallery"></div>
+    </section>
+
+    <section class="page" id="compliance" data-title="Compliance" data-description="Proposal requirements and documented gaps from the latest submission audit." data-source="requirements">
+      <header class="page-header"><div><h1>Compliance</h1><p>Proposal requirements and documented gaps from the latest submission audit.</p></div><a class="source-link">Source file</a></header>
+      <div id="complianceState" class="state">Loading requirement status…</div><div id="requirementSummary" class="metrics"></div><article class="panel"><div id="requirementTable"></div></article><article class="panel gaps-panel"><h2>Known gaps</h2><div id="knownGaps"></div></article>
+    </section>
+  </main>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

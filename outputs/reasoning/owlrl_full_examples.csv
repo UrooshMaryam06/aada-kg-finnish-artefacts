@@ -1,0 +1,7 @@
+inference,subject,predicate,object
+subclass,https://w3id.org/aada-kg/artefact/%C3%85M_1,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,https://w3id.org/aada-kg/Artefact
+subproperty,https://w3id.org/aada-kg/artefact/%C3%85M_1,http://purl.org/dc/terms/identifier,ÅM 1
+subproperty,https://w3id.org/aada-kg/site/1000000013,http://www.w3.org/2003/01/geo/wgs84_pos#lat,60.5150241
+subproperty,https://w3id.org/aada-kg/site/1000000013,http://www.w3.org/2003/01/geo/wgs84_pos#long,24.2436137
+defined class,https://w3id.org/aada-kg/artefact/%C3%85M_169_55,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,https://w3id.org/aada-kg/MetalArtefact
+defined class,https://w3id.org/aada-kg/artefact/%C3%85M_338_84,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,https://w3id.org/aada-kg/IronAgeBronzeArtefact

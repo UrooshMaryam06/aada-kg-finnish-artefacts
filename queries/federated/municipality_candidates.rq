@@ -1,0 +1,9 @@
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT DISTINCT ?entity ?name WHERE {
+  ?entity wdt:P31/wdt:P279* wd:Q856076 ; wdt:P17 wd:Q33 .
+  ?entity (rdfs:label|skos:altLabel) ?name .
+  FILTER (LANG(?name) IN ("fi", "sv"))
+}

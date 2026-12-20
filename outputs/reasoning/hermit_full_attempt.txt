@@ -1,0 +1,1 @@
+Full HermiT attempt. Started UTC: 2026-12-17T06:01:45.6004713Z. Elapsed seconds before termination: 975.14. Java process exited on request after exceeding the configured 600-second limit. No full instance-classification result was available.

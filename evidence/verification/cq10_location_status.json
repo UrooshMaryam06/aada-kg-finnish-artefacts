@@ -1,0 +1,8 @@
+{
+  "endpoint": "https://query.wikidata.org/sparql",
+  "started_utc": "2026-12-17T06:59:28.412297+00:00",
+  "status": "success",
+  "rows": 2,
+  "seconds": 0.953,
+  "matches_cached": true
+}

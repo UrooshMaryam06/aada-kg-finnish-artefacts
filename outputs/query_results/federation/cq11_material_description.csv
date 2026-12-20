@@ -1,0 +1,7 @@
+material,entity,description
+https://w3id.org/aada-kg/material/Gold,http://dbpedia.org/resource/Gold,chemical element with symbol Au and atomic number 79
+https://w3id.org/aada-kg/material/Silver,http://dbpedia.org/resource/Silver,chemical element with symbol Ag and atomic number 47
+https://w3id.org/aada-kg/material/Amber,http://dbpedia.org/resource/Amber,fossilized tree resin
+https://w3id.org/aada-kg/material/Bronze,http://dbpedia.org/resource/Bronze,metal alloy
+https://w3id.org/aada-kg/material/Iron,http://dbpedia.org/resource/Iron,chemical element with symbol Fe and atomic number 26
+https://w3id.org/aada-kg/material/Stone,http://dbpedia.org/resource/Rock_(geology),naturally occurring solid aggregate of one or more minerals or mineraloids

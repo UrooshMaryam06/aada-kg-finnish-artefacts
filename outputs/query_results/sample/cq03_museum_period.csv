@@ -1,0 +1,6 @@
+museum,period,artefactCount
+https://w3id.org/aada-kg/museum/KM,https://w3id.org/aada-kg/period/BronzeAge,1
+https://w3id.org/aada-kg/museum/KM,https://w3id.org/aada-kg/period/IronAge,4
+https://w3id.org/aada-kg/museum/KM,https://w3id.org/aada-kg/period/StoneAge,3
+https://w3id.org/aada-kg/museum/TMM,https://w3id.org/aada-kg/period/StoneAge,1
+https://w3id.org/aada-kg/museum/TYA,https://w3id.org/aada-kg/period/StoneAge,1

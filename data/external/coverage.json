@@ -1,0 +1,22 @@
+{
+  "museum": {
+    "entities": 33,
+    "linked": 3,
+    "unlinked": 30
+  },
+  "municipality": {
+    "entities": 364,
+    "linked": 6,
+    "unlinked": 358
+  },
+  "material": {
+    "entities": 6,
+    "linked": 6,
+    "unlinked": 0
+  },
+  "period": {
+    "entities": 3,
+    "linked": 0,
+    "unlinked": 3
+  }
+}

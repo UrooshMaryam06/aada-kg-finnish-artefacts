@@ -1,0 +1,4 @@
+kind,key,service,identifier,status,predicate,rationale,evidence,reviewed_date
+period,StoneAge,Wikidata,Q11759,rejected,,Global period concept has a different scope from the specifically dated Finnish period.,https://www.wikidata.org/wiki/Q11759,2026-12-17
+period,BronzeAge,Wikidata,Q11761,rejected,,Global period concept has a different scope from the specifically dated Finnish period.,https://www.wikidata.org/wiki/Q11761,2026-12-17
+period,IronAge,Wikidata,Q11764,rejected,,Global period concept has a different scope from the specifically dated Finnish period.,https://www.wikidata.org/wiki/Q11764,2026-12-17

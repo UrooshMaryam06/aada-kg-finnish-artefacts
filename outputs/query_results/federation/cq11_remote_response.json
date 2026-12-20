@@ -1,0 +1,81 @@
+{
+  "head": {
+    "link": [],
+    "vars": [
+      "entity",
+      "description"
+    ]
+  },
+  "results": {
+    "distinct": false,
+    "ordered": true,
+    "bindings": [
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Gold"
+        },
+        "description": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "chemical element with symbol Au and atomic number 79"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Iron"
+        },
+        "description": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "chemical element with symbol Fe and atomic number 26"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Silver"
+        },
+        "description": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "chemical element with symbol Ag and atomic number 47"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Rock_(geology)"
+        },
+        "description": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "naturally occurring solid aggregate of one or more minerals or mineraloids"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "description": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "fossilized tree resin"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "description": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "metal alloy"
+        }
+      }
+    ]
+  }
+}

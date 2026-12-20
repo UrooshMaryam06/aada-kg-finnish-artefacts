@@ -1,0 +1,2352 @@
+{
+  "head": {
+    "vars": [
+      "item",
+      "kind",
+      "value"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001927"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Sastamalan kaupunki"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001927"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "town in the region of Pirkanmaa in Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001927"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q856076"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001927"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3957"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001927"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Sastamala"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001927"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Sastamala"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001927"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Sastamala"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Mannerheimintie 34"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "National Museum of Finland museum building"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Kansallismuseo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Mannerheimintie 34"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Suomen Kansallismuseo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "museum in Helsinki, Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q17105874"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q17431399"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q24699794"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q33506"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "National Museum of Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Suomen kansallismuseo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Finlands nationalmuseum"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Museum Centre of Turku"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Provincial Museum of Southwest Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "The Museum Centre of Turku"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Turun kaupunginmuseo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Turun maakuntamuseo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Varsinais-Suomen maakuntamuseo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Egentliga Finlands landskapsmuseum"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "provincial museum in Turku"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11895075"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q23058156"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q97193061"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Turku Museum Centre"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Turun museokeskus"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Åbo museicentral"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2356485"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "museum in Mariehamn, Åland, Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2356485"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q33506"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2356485"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Åland Museum"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2356485"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Ahvenanmaan museo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2356485"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Ålands museum"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Raasepori"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Raaseporin kaupunki"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Raseborg"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Raasepori"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Raseborgs stad"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "town in the region of Uusimaa in Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q856076"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3957"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Raseborg"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Raasepori"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q633371"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Raseborg"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q999868"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Euran kunta"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q999868"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "municipality in the region of Satakunta in Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q999868"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q856076"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q999868"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Eura"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q999868"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Eura"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q999868"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Eura"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1090"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "element 47"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1090"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "chemical element with symbol Ag and atomic number 47"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1090"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11344"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1090"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "silver"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1090"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "hopea"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1090"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "silver"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11759"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "broad prehistoric period during which stone was widely used to make implements"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11759"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q15401699"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11759"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q200325"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11759"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q26907166"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11759"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Stone Age"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11759"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "kivikausi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11759"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "stenåldern"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11761"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "prehistoric period and age studied in archaeology, part of the Holocene Epoch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11761"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q15401699"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11761"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Bronze Age"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11761"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "pronssikausi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11761"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "bronsåldern"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11764"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "The Iron Age"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11764"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "archaeological period"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11764"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q15401633"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11764"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Iron Age"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11764"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "rautakausi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11764"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "järnåldern"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "amber stone"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "liggourion"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "lyncirium"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "lyngourion"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "lynx stone"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "rav"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "fossilized tree resin"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "amber"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "meripihka"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25381"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "bärnsten"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Lahtis"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Lahden kaupunki"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Lachtis"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Lahtis stad"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "city in the region of Päijänne Tavastia in Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q856076"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q515"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Lahti"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Lahti"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28911"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Lahtis"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "vaski"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "klockbrons"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "oljebrons"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "alloy of copper and tin"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q119892838"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "bronze"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "pronssi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q34095"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "brons"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Abo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Aboa"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Åbo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Turun kaupunki"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Åbo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Turku"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Åbo stad"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "city in the region of Southwest Finland, Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q856076"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q515"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Turku"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Turku"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Åbo"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5988"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Jalasjärven kunta"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5988"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "former municipality of Finland, now part of Kurikka"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5988"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q17468533"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5988"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Jalasjärvi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5988"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Jalasjärvi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5988"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Jalasjärvi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Kurikan kaupunki"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Kurikan kunta"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "town in the region of Southern Ostrobothnia in Finland"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q856076"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3957"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kurikka"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "Kurikka"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6016"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "Kurikka"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q677"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "element 26"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q677"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "chemical element with symbol Fe and atomic number 26"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q677"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11344"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q677"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "iron"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q677"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "rauta"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q677"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "järn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "rock (geology)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "rocks"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "stone"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "kiviaines"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "naturally occurring solid aggregate of one or more minerals or mineraloids"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "rock"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "kivi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8063"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "bergart"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "element 79"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "alias"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "grundämne 79"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "description"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "chemical element with symbol Au and atomic number 79; a dense, malleable, and corrosion-resistant precious metal widely used as currency, in jewelry, electronics, and as a financial reserve asset"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1924900"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q271449"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "instanceOf"
+        },
+        "value": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11344"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "gold"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "fi",
+          "type": "literal",
+          "value": "kulta"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q897"
+        },
+        "kind": {
+          "type": "literal",
+          "value": "label"
+        },
+        "value": {
+          "xml:lang": "sv",
+          "type": "literal",
+          "value": "guld"
+        }
+      }
+    ]
+  }
+}

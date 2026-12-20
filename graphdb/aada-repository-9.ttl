@@ -1,0 +1,18 @@
+@prefix rep: <http://www.openrdf.org/config/repository#> .
+@prefix sr: <http://www.openrdf.org/config/repository/sail#> .
+@prefix gdb: <http://www.ontotext.com/trree/owlim#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<#aada> a rep:Repository ;
+    rep:repositoryID "aada" ;
+    rdfs:label "AADA Knowledge Graph" ;
+    rep:repositoryImpl [
+        rep:repositoryType "graphdb:FreeSailRepository" ;
+        sr:sailImpl [
+            gdb:repository-type "file-repository" ;
+            gdb:ruleset "owl2-rl" ;
+            gdb:check-for-inconsistencies "true" ;
+            gdb:disable-sameAs "true" ;
+            gdb:base-URL "https://w3id.org/aada-kg/"
+        ]
+    ] .

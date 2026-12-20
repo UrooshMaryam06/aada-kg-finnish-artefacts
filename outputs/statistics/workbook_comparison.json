@@ -1,0 +1,17 @@
+{
+  "AADA Stone Age/AADA Stone Age.xlsx": {
+    "official_sha256": "fdfc13770985ff88f839e37d4d769f807df6a1cbf2a60e9cc8a0e35dbd47cdd4",
+    "supplied_sha256": "fdfc13770985ff88f839e37d4d769f807df6a1cbf2a60e9cc8a0e35dbd47cdd4",
+    "identical": true
+  },
+  "AADA Bronze Age/AADA Bronze Age.xlsx": {
+    "official_sha256": "75ba892a81be17f78f9b895cba1c150bc131e8c405f887b9a1100a8c4471c471",
+    "supplied_sha256": "75ba892a81be17f78f9b895cba1c150bc131e8c405f887b9a1100a8c4471c471",
+    "identical": true
+  },
+  "AADA Iron Age/AADA Iron Age.xlsx": {
+    "official_sha256": "b1f5bc422e2fdcc99c122b31c40c07a1d4b7c1d7ae4a8d864f0b16c97fbba22c",
+    "supplied_sha256": "b1f5bc422e2fdcc99c122b31c40c07a1d4b7c1d7ae4a8d864f0b16c97fbba22c",
+    "identical": true
+  }
+}

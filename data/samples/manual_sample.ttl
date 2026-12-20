@@ -1,0 +1,211 @@
+@prefix aada: <https://w3id.org/aada-kg/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@base <https://w3id.org/aada-kg/> .
+
+# Curated source-row annotations. See sample_annotations.csv for workbook provenance.
+<museum/KM> a aada:Museum ; rdfs:label "National Museum of Finland" .
+<museum/TMM> a aada:Museum ; rdfs:label "Turku Museum Centre" .
+<museum/TYA> a aada:Museum ; rdfs:label "University of Turku Archaeology" .
+<material/Stone> a aada:Material ; rdfs:label "Stone" .
+<material/Amber> a aada:Material ; rdfs:label "Amber" .
+<material/Bronze> a aada:Material ; rdfs:label "Bronze" .
+<material/Iron> a aada:Material ; rdfs:label "Iron" .
+<material/Silver> a aada:Material ; rdfs:label "Silver" .
+<material/Gold> a aada:Material ; rdfs:label "Gold" .
+
+# SA_stone, Excel row 13978
+<artefact/KM_452> a aada:StoneTool ;
+    aada:collectionNumber "KM 452"^^xsd:string ;
+    aada:artefactTypeLabel "Stone shaft-hole axe"^^xsd:string ;
+    aada:hasPhase <period/StoneAge> ;
+    aada:foundAt <site/a579> ;
+    aada:identifiedAs <identification/KM_452> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_452> ;
+    aada:hasPhoto <photo/KM_452> ;
+    aada:hasMaterial <material/Stone> .
+<site/a579> a aada:ArchaeologicalSite ; aada:siteId "a579"^^xsd:string ;
+    aada:siteName "Tyrvää"^^xsd:string ; aada:locatedInMunicipality <municipality/Sastamala> .
+<municipality/Sastamala> a aada:Municipality ; rdfs:label "Sastamala" .
+<identification/KM_452> a aada:TypeIdentification ; rdfs:label "Stone shaft-hole axe / Battle axe" ; aada:certainty 1 .
+<collection/KM_452> a aada:Collection ; rdfs:label "KM 452" .
+<photo/KM_452> a aada:Photograph ; aada:photoId "KM 452"^^xsd:string .
+
+# SA_stone, Excel row 18657
+<artefact/KM_20648_2> a aada:StoneTool ;
+    aada:collectionNumber "KM 20648:2"^^xsd:string ;
+    aada:artefactTypeLabel "Stone spearhead"^^xsd:string ;
+    aada:hasPhase <period/StoneAge> ;
+    aada:foundAt <site/164010020> ;
+    aada:identifiedAs <identification/KM_20648_2> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_20648> ;
+    aada:hasPhoto <photo/KM_20648_2> ;
+    aada:hasMaterial <material/Stone> .
+<site/164010020> a aada:ArchaeologicalSite ; aada:siteId "164010020"^^xsd:string ;
+    aada:siteName "Laulaja"^^xsd:string ; aada:locatedInMunicipality <municipality/Kurikka> ;
+    aada:latitude 62.3758224 ; aada:longitude 22.8274949 .
+<municipality/Kurikka> a aada:Municipality ; rdfs:label "Kurikka" .
+<identification/KM_20648_2> a aada:TypeIdentification ; rdfs:label "Stone spearhead / Leaf-shaped slate spearhead" ; aada:certainty 1 .
+<collection/KM_20648> a aada:Collection ; rdfs:label "KM 20648" .
+<photo/KM_20648_2> a aada:Photograph ; aada:photoId "KM 20648_2"^^xsd:string .
+
+# SA_amber, Excel row 2
+<artefact/TYA_331_939> a aada:Amber ;
+    aada:collectionNumber "TYA 331:939"^^xsd:string ;
+    aada:artefactTypeLabel "Amber piece"^^xsd:string ;
+    aada:hasPhase <period/StoneAge> ;
+    aada:foundAt <site/853010022> ;
+    aada:identifiedAs <identification/TYA_331_939> ;
+    aada:heldBy <museum/TYA> ;
+    aada:partOfCollection <collection/TYA_331> ;
+    aada:hasPhoto <photo/TYA_331_939> ;
+    aada:hasMaterial <material/Amber> .
+<site/853010022> a aada:ArchaeologicalSite ; aada:siteId "853010022"^^xsd:string ;
+    aada:siteName "Kotirinne"^^xsd:string ; aada:locatedInMunicipality <municipality/Turku> .
+<municipality/Turku> a aada:Municipality ; rdfs:label "Turku" .
+<identification/TYA_331_939> a aada:TypeIdentification ; rdfs:label "Amber piece" ; aada:certainty 1 .
+<collection/TYA_331> a aada:Collection ; rdfs:label "TYA 331" .
+<photo/TYA_331_939> a aada:Photograph ; aada:photoId "TYA 331_939"^^xsd:string .
+
+# BA bronze artefacts, Excel row 107
+<artefact/KM_14532> a aada:BronzeObject ;
+    aada:collectionNumber "KM 14532"^^xsd:string ;
+    aada:artefactTypeLabel "Bronze axe"^^xsd:string ;
+    aada:hasPhase <period/BronzeAge> ;
+    aada:foundAt <site/220040000> ;
+    aada:identifiedAs <identification/KM_14532> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_14532> ;
+    aada:hasPhoto <photo/KM_14532> ;
+    aada:hasMaterial <material/Bronze> .
+<site/220040000> a aada:ArchaeologicalSite ; aada:siteId "220040000"^^xsd:string ;
+    aada:siteName "Landsbroström"^^xsd:string ; aada:locatedInMunicipality <municipality/Raasepori> ;
+    aada:latitude 60.076831 ; aada:longitude 23.6788897 .
+<municipality/Raasepori> a aada:Municipality ; rdfs:label "Raasepori" .
+<identification/KM_14532> a aada:TypeIdentification ; rdfs:label "Bronze axe / Palstave" .
+<collection/KM_14532> a aada:Collection ; rdfs:label "KM 14532" .
+<photo/KM_14532> a aada:Photograph ; aada:photoId "KM 14532"^^xsd:string .
+
+# IA bronze, Excel row 2
+<artefact/KM_21965_1> a aada:BronzeObject ;
+    aada:collectionNumber "KM 21965:1"^^xsd:string ;
+    aada:artefactTypeLabel "Hevosenkenkäsolki"^^xsd:string ;
+    aada:hasPhase <period/IronAge> ;
+    aada:foundAt <site/1000000104> ;
+    aada:identifiedAs <identification/KM_21965_1> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_21965> ;
+    aada:hasPhoto <photo/KM_21965_1> ;
+    aada:hasMaterial <material/Bronze> .
+<site/1000000104> a aada:ArchaeologicalSite ; aada:siteId "1000000104"^^xsd:string ;
+    aada:siteName "Pärkö"^^xsd:string ; aada:locatedInMunicipality <municipality/Laitila> .
+<municipality/Laitila> a aada:Municipality ; rdfs:label "Laitila" .
+<identification/KM_21965_1> a aada:TypeIdentification ; rdfs:label "Hevosenkenkäsolki" ; aada:certainty 1 .
+<collection/KM_21965> a aada:Collection ; rdfs:label "KM 21965" .
+<photo/KM_21965_1> a aada:Photograph ; aada:photoId "KM 21965_1"^^xsd:string .
+
+# IA beads, Excel row 2
+<artefact/KM_22020_17> a aada:Bead ;
+    aada:collectionNumber "KM 22020:17"^^xsd:string ;
+    aada:artefactTypeLabel "Glass bead"^^xsd:string ;
+    aada:hasPhase <period/IronAge> ;
+    aada:foundAt <site/1000000118> ;
+    aada:identifiedAs <identification/KM_22020_17> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_22020> ;
+    aada:hasPhoto <photo/KM_22020_17> .
+<photo/KM_22020_17> a aada:Photograph ; aada:photoId "KM 22020_17"^^xsd:string .
+<site/1000000118> a aada:ArchaeologicalSite ; aada:siteId "1000000118"^^xsd:string ;
+    aada:siteName "Soukainen"^^xsd:string ; aada:locatedInMunicipality <municipality/Laitila> .
+<municipality/Laitila> a aada:Municipality ; rdfs:label "Laitila" .
+<identification/KM_22020_17> a aada:TypeIdentification ; rdfs:label "Glass bead" ; aada:certainty 1 .
+<collection/KM_22020> a aada:Collection ; rdfs:label "KM 22020" .
+
+# IA beads, Excel row 71
+<artefact/KM_21967_1> a aada:Bead ;
+    aada:collectionNumber "KM 21967:1"^^xsd:string ;
+    aada:artefactTypeLabel "Glass bead"^^xsd:string ;
+    aada:hasPhase <period/IronAge> ;
+    aada:foundAt <site/398010021> ;
+    aada:identifiedAs <identification/KM_21967_1> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_21967> ;
+    aada:hasPhoto <photo/KM_21967_1> .
+<photo/KM_21967_1> a aada:Photograph ; aada:photoId "KM 21967_1"^^xsd:string .
+<site/398010021> a aada:ArchaeologicalSite ; aada:siteId "398010021"^^xsd:string ;
+    aada:siteName "Paakkolanmäki 1"^^xsd:string ; aada:locatedInMunicipality <municipality/Lahti> .
+<municipality/Lahti> a aada:Municipality ; rdfs:label "Lahti" .
+<identification/KM_21967_1> a aada:TypeIdentification ; rdfs:label "Glass bead / Glass bead (eye bead)" ; aada:certainty 1 .
+<collection/KM_21967> a aada:Collection ; rdfs:label "KM 21967" .
+
+# IA silver, Excel row 2
+<artefact/KM_6645_1> a aada:SilverGoldArtefact ;
+    aada:collectionNumber "KM 6645:1"^^xsd:string ;
+    aada:artefactTypeLabel "Cross pendant"^^xsd:string ;
+    aada:hasPhase <period/IronAge> ;
+    aada:foundAt <site/853010014> ;
+    aada:identifiedAs <identification/KM_6645_1> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_6645> ;
+    aada:hasPhoto <photo/KM_6645_1> ;
+    aada:hasMaterial <material/Silver> .
+<site/853010014> a aada:ArchaeologicalSite ; aada:siteId "853010014"^^xsd:string ;
+    aada:siteName "Virusmäki"^^xsd:string ; aada:locatedInMunicipality <municipality/Turku> .
+<municipality/Turku> a aada:Municipality ; rdfs:label "Turku" .
+<identification/KM_6645_1> a aada:TypeIdentification ; rdfs:label "Cross pendant / Silver crucifix pendant" ; aada:certainty 1 .
+<collection/KM_6645> a aada:Collection ; rdfs:label "KM 6645" .
+<photo/KM_6645_1> a aada:Photograph ; aada:photoId "KM 6645_1"^^xsd:string .
+
+# IA iron, Excel row 2
+<artefact/row~ia-iron-2> a aada:IronArtefact ;
+    aada:collectionNumber "22029:1"^^xsd:string ;
+    aada:artefactTypeLabel "Iron spearhead"^^xsd:string ;
+    aada:hasPhase <period/IronAge> ;
+    aada:foundAt <site/291010007> ;
+    aada:identifiedAs <identification/row~ia-iron-2> ;
+    aada:hasPhoto <photo/row~ia-iron-2> ;
+    aada:hasMaterial <material/Iron> .
+<site/291010007> a aada:ArchaeologicalSite ; aada:siteId "291010007"^^xsd:string ;
+    aada:siteName "Päijälän Linnavuori"^^xsd:string ; aada:locatedInMunicipality <municipality/Kuhmoinen> .
+<municipality/Kuhmoinen> a aada:Municipality ; rdfs:label "Kuhmoinen" .
+<identification/row~ia-iron-2> a aada:TypeIdentification ; rdfs:label "Iron spearhead / Petersen M type iron spearhead" ; aada:certainty 1 .
+<photo/row~ia-iron-2> a aada:Photograph ; aada:photoId "22029_1"^^xsd:string .
+
+# SA_stone, Excel row 6
+<artefact/TMM_12960_1> a aada:StoneTool ;
+    aada:collectionNumber "TMM 12960:1"^^xsd:string ;
+    aada:artefactTypeLabel "Other stone artefact"^^xsd:string ;
+    aada:hasPhase <period/StoneAge> ;
+    aada:foundAt <site/turku203> ;
+    aada:identifiedAs <identification/TMM_12960_1> ;
+    aada:heldBy <museum/TMM> ;
+    aada:partOfCollection <collection/TMM_12960> ;
+    aada:hasPhoto <photo/TMM_12960_1> ;
+    aada:hasMaterial <material/Stone> .
+<site/turku203> a aada:ArchaeologicalSite ; aada:siteId "turku203"^^xsd:string ;
+    aada:siteName "Stora Ängeskär"^^xsd:string ; aada:locatedInMunicipality <municipality/Kemi%C3%B6nsaari> .
+<municipality/Kemi%C3%B6nsaari> a aada:Municipality ; rdfs:label "Kemiönsaari" .
+<identification/TMM_12960_1> a aada:TypeIdentification ; rdfs:label "Other stone artefact / Whetstone pendant" ; aada:certainty 1 .
+<collection/TMM_12960> a aada:Collection ; rdfs:label "TMM 12960" .
+<photo/TMM_12960_1> a aada:Photograph ; aada:photoId "TMM 12960_1"^^xsd:string .
+
+# SA_stone, Excel row 17847
+<artefact/KM_11943_1> a aada:StoneTool ;
+    aada:collectionNumber "KM 11943:1"^^xsd:string ;
+    aada:artefactTypeLabel "Stone chisel"^^xsd:string ;
+    aada:hasPhase <period/StoneAge> ;
+    aada:foundAt <site/848010003> ;
+    aada:identifiedAs <identification/KM_11943_1> ;
+    aada:heldBy <museum/KM> ;
+    aada:partOfCollection <collection/KM_11943> ;
+    aada:hasPhoto <photo/KM_11943_1> ;
+    aada:hasMaterial <material/Stone> .
+<site/848010003> a aada:ArchaeologicalSite ; aada:siteId "848010003"^^xsd:string ;
+    aada:siteName "Jokiniemi"^^xsd:string ; aada:locatedInMunicipality <municipality/Tohmaj%C3%A4rvi> .
+<municipality/Tohmaj%C3%A4rvi> a aada:Municipality ; rdfs:label "Tohmajärvi" .
+<identification/KM_11943_1> a aada:TypeIdentification ; rdfs:label "Stone chisel / Double chisel" ; aada:certainty 1 .
+<collection/KM_11943> a aada:Collection ; rdfs:label "KM 11943" .
+<photo/KM_11943_1> a aada:Photograph ; aada:photoId "KM 11943_1"^^xsd:string .
+

@@ -1,0 +1,1 @@
+"""AADA coursework knowledge graph."""

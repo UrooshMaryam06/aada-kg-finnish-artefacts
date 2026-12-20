@@ -1,0 +1,19 @@
+{
+  "endpoint": "http://localhost:7200/repositories/aada",
+  "started_utc": "2026-12-17T06:33:18.332987+00:00",
+  "initialize": false,
+  "municipality": "Turku",
+  "bounds": [
+    60,
+    61,
+    21,
+    25
+  ],
+  "queries": [],
+  "imports": [],
+  "execution_error": {
+    "status": "network failure",
+    "detail": "HTTPConnectionPool(host='localhost', port=7200): Max retries exceeded with url: /rest/repositories (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001E947041160>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))"
+  },
+  "finished_utc": "2026-12-17T06:33:23.229229+00:00"
+}

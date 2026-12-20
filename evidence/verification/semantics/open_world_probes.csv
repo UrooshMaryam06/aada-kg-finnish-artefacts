@@ -1,0 +1,6 @@
+subject,class,expected_entails_class,actual_entails_class,expected_entails_complement,actual_entails_complement
+https://w3id.org/aada-kg/fixture/unknown,PhotographedArtefact,False,False,False,False
+https://w3id.org/aada-kg/fixture/unknown,FoundAtSiteArtefact,False,False,False,False
+https://w3id.org/aada-kg/fixture/explicitly-unpictured,PhotographedArtefact,False,False,True,True
+https://w3id.org/aada-kg/fixture/bronze-age-bronze,IronAgeBronzeArtefact,False,False,False,False
+https://w3id.org/aada-kg/fixture/iron-age-bronze,IronAgeBronzeArtefact,True,True,False,False

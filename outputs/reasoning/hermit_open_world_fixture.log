@@ -1,0 +1,33 @@
+Arguments: ['java', '-Xmx3g', '-cp', 'D:\\GIKI\\KPR Project\\.deps\\hermit-classes;D:\\GIKI\\KPR Project\\.deps\\hermit.jar', 'HermitEvidence', 'D:\\GIKI\\KPR Project\\tests\\fixtures\\positive_and_open_world.owl']
+OWL2DL=true
+CONSISTENT=true
+SubClassOf(<https://w3id.org/aada-kg/Museum> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/Bead> <https://w3id.org/aada-kg/Artefact>)
+SubClassOf(<https://w3id.org/aada-kg/StoneTool> <https://w3id.org/aada-kg/NonMetalArtefact>)
+SubClassOf(<https://w3id.org/aada-kg/IronAgeBronzeArtefact> <https://w3id.org/aada-kg/BronzeObject>)
+SubClassOf(<https://w3id.org/aada-kg/Artefact> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/ArchaeologicalSite> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/NonMetalArtefact> <https://w3id.org/aada-kg/Artefact>)
+SubClassOf(<https://w3id.org/aada-kg/IronArtefact> <https://w3id.org/aada-kg/MetalArtefact>)
+SubClassOf(<https://w3id.org/aada-kg/PhotographedArtefact> <https://w3id.org/aada-kg/Artefact>)
+SubClassOf(<https://w3id.org/aada-kg/Photograph> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/Municipality> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/Collection> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/TypeIdentification> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/Material> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/SilverGoldArtefact> <https://w3id.org/aada-kg/MetalArtefact>)
+SubClassOf(<https://w3id.org/aada-kg/MetalArtefact> <https://w3id.org/aada-kg/Artefact>)
+SubClassOf(<https://w3id.org/aada-kg/SubPeriod> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/FoundAtSiteArtefact> <https://w3id.org/aada-kg/Artefact>)
+SubClassOf(<https://w3id.org/aada-kg/BronzeObject> <https://w3id.org/aada-kg/MetalArtefact>)
+SubClassOf(<https://w3id.org/aada-kg/Period> <http://www.w3.org/2002/07/owl#Thing>)
+SubClassOf(<https://w3id.org/aada-kg/Amber> <https://w3id.org/aada-kg/NonMetalArtefact>)
+ClassAssertion(<http://www.w3.org/2002/07/owl#Thing> <https://w3id.org/aada-kg/fixture/artefact>)
+ClassAssertion(<https://w3id.org/aada-kg/Artefact> <https://w3id.org/aada-kg/fixture/artefact>)
+ClassAssertion(<https://w3id.org/aada-kg/FoundAtSiteArtefact> <https://w3id.org/aada-kg/fixture/artefact>)
+ClassAssertion(<http://www.w3.org/2002/07/owl#Thing> <https://w3id.org/aada-kg/fixture/without-site>)
+ClassAssertion(<https://w3id.org/aada-kg/Artefact> <https://w3id.org/aada-kg/fixture/without-site>)
+ClassAssertion(<http://www.w3.org/2002/07/owl#Thing> <https://w3id.org/aada-kg/fixture/site>)
+ClassAssertion(<https://w3id.org/aada-kg/ArchaeologicalSite> <https://w3id.org/aada-kg/fixture/site>)
+
+Exit code: 0

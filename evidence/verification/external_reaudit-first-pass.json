@@ -1,0 +1,68 @@
+{
+  "live_rechecks": {
+    "wikidata_identity_alias_recheck": {
+      "endpoint": "https://query.wikidata.org/sparql",
+      "started_utc": "2026-12-17T06:34:20.998324+00:00",
+      "status": "success",
+      "rows": 158,
+      "seconds": 2.866
+    },
+    "cq09_wikidata_statement_recheck": {
+      "endpoint": "https://query.wikidata.org/sparql",
+      "started_utc": "2026-12-17T06:34:23.864691+00:00",
+      "status": "success",
+      "rows": 27,
+      "seconds": 0.974
+    },
+    "cq11_dbpedia_predicate_recheck": {
+      "endpoint": "https://dbpedia.org/sparql",
+      "started_utc": "2026-12-17T06:34:24.838718+00:00",
+      "status": "timeout",
+      "detail": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "seconds": 21.055
+    }
+  },
+  "cached_population_municipalities": {
+    "https://w3id.org/aada-kg/municipality/Lahti": 1,
+    "https://w3id.org/aada-kg/municipality/Turku": 1,
+    "https://w3id.org/aada-kg/municipality/Raasepori": 1,
+    "https://w3id.org/aada-kg/municipality/Eura": 22,
+    "https://w3id.org/aada-kg/municipality/Kurikka": 1,
+    "https://w3id.org/aada-kg/municipality/Sastamala": 1
+  },
+  "cached_population_unique_values": 27,
+  "verified_stone_age_municipalities": 6,
+  "live_best_rank_statements": 27,
+  "live_distinct_entity_population_pairs": 27,
+  "live_statements_with_p585": 27,
+  "population_pairs_added_since_cached": [],
+  "population_pairs_missing_since_cached": [],
+  "selected_unlinked_historical_place_names": [],
+  "bronze_age_holding_counts": {
+    "https://w3id.org/aada-kg/museum/KHMESIE": 3,
+    "https://w3id.org/aada-kg/museum/KM": 149,
+    "https://w3id.org/aada-kg/museum/SatM": 12,
+    "https://w3id.org/aada-kg/museum/SHH": 1,
+    "https://w3id.org/aada-kg/museum/TMM": 2
+  },
+  "cached_museum_rows": [
+    {
+      "museum": "https://w3id.org/aada-kg/museum/KM",
+      "entity": "http://www.wikidata.org/entity/Q1418136",
+      "location": "http://www.wikidata.org/entity/Q1757",
+      "coordinates": "Point(24.93156068 60.1749794)",
+      "verified_local_holdings": 149,
+      "reviewed_identity": true
+    },
+    {
+      "museum": "https://w3id.org/aada-kg/museum/TMM",
+      "entity": "http://www.wikidata.org/entity/Q18346797",
+      "location": "http://www.wikidata.org/entity/Q38511",
+      "coordinates": "Point(22.2666303 60.4518126)",
+      "verified_local_holdings": 2,
+      "reviewed_identity": true
+    }
+  ],
+  "description_predicates_from_live_recheck": [],
+  "cached_descriptions_match_live_values": null
+}

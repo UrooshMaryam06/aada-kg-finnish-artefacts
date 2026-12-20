@@ -1,0 +1,15 @@
+.deps/
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+outputs/rdf/
+outputs/reasoning/owlrl_*closure.ttl
+outputs/reasoning/owlrl_full_inferred.ttl
+outputs/statistics/field_coverage.csv
+outputs/statistics/uri_collisions.csv
+outputs/query_results/full/cq05_photographs.csv
+outputs/query_results/full/cq06_metal_status.csv
+outputs/query_results/full/cq07_certainty.csv
+outputs/query_results/full/no_known_metal.csv

@@ -1,0 +1,14 @@
+{
+  "owl2_dl": true,
+  "consistent": true,
+  "unsatisfiable_named_classes": 0,
+  "named_artefact_equalities": 0,
+  "class_assertions_exported": 65,
+  "class_counts": {
+    "MetalArtefact": 4,
+    "NonMetalArtefact": 5,
+    "IronAgeBronzeArtefact": 1,
+    "PhotographedArtefact": 11,
+    "FoundAtSiteArtefact": 11
+  }
+}

@@ -1,0 +1,1176 @@
+workbook,sheet,column,original_column,position,types,missing,unique,top_values
+AADA Stone Age.xlsx,SA_pottery,Phase,Phase,1,str,0,1,"[('SA', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,Site id,Site id,2,str,0,2779,"[('Kaukola 18', 113), ('853010030', 55), ('Kaukola 15', 47), ('309010002', 47), ('175010032', 44), ('613010040', 41), ('Kaukola 21', 40), ('538010014', 36), ('1000000088', 36), ('538010015', 35)]"
+AADA Stone Age.xlsx,SA_pottery,Collection,Collection,3,str,0,9,"[('KM', 6676), ('TYA', 240), ('ÅM', 181), ('SatM', 126), ('KHMESIE', 87), ('TMM', 18), ('BM', 10), ('Nyberg', 3), ('EKM', 2)]"
+AADA Stone Age.xlsx,SA_pottery,Main number,Main number,4,"float, int",3,5299,"[('7450', 39), ('7285', 23), ('7357', 18), ('7650', 17), ('7815', 17), ('18176', 17), ('7483', 16), ('8047', 16), ('18584', 15), ('6981', 14)]"
+AADA Stone Age.xlsx,SA_pottery,Subnumber,Subnumber,5,str,515,921,"[('1-2', 624), ('1-3', 607), ('1-4', 495), ('1-5', 333), ('1-6', 277), ('1-7', 233), ('1-8', 182), ('1-9', 178), ('1-10', 158), ('1', 144)]"
+AADA Stone Age.xlsx,SA_pottery,Municipality,Municipality,6,str,5,268,"[('Kaukola', 331), ('Savonlinna', 302), ('Rääkkylä', 187), ('Espoo', 172), ('Nousiainen', 164), ('Kurikka', 151), ('Turku', 143), ('Kitee', 136), ('Suomussalmi', 130), ('Vantaa', 119)]"
+AADA Stone Age.xlsx,SA_pottery,Site name,Site name,7,str,183,2493,"[('Kyöstälänharju', 113), ('Jäkärlä', 55), ('Kankaanmäki', 49), ('Sätös', 47), ('Järvimäki', 44), ('Böle', 41), ('Tiitunmäki Varpa', 40), ('Kukonharju', 36), ('Nästinristi', 36), ('Kirjunpaju', 35)]"
+AADA Stone Age.xlsx,SA_pottery,p,p,8,int,28,2649,"[('6779166', 113), ('6722254', 55), ('6778677', 47), ('6959520', 47), ('6959832', 44), ('6702770', 41), ('6778525', 40), ('6738042', 36), ('6755455', 36), ('6735824', 35)]"
+AADA Stone Age.xlsx,SA_pottery,i,i,9,int,28,2625,"[('3648664', 113), ('3245384', 59), ('3648046', 47), ('3607260', 47), ('3237156', 44), ('3433160', 41), ('3648654', 40), ('3559700', 37), ('3230237', 36), ('3218709', 36)]"
+AADA Stone Age.xlsx,SA_pottery,z,z,10,"int, str",1068,202,"[('80', 423), ('20', 329), ('25', 278), ('30', 268), ('35', 230), ('85', 222), ('90', 209), ('100', 184), ('79', 156), ('15', 151)]"
+AADA Stone Age.xlsx,SA_pottery,m1,m1,11,bool,0,1,"[('False', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,m2,m2,12,bool,0,1,"[('False', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,m3,m3,13,bool,0,2,"[('False', 7342), ('True', 1)]"
+AADA Stone Age.xlsx,SA_pottery,n1,n1,14,bool,0,2,"[('False', 5868), ('True', 1475)]"
+AADA Stone Age.xlsx,SA_pottery,n2,n2,15,bool,0,2,"[('False', 4033), ('True', 3310)]"
+AADA Stone Age.xlsx,SA_pottery,n3,n3,16,bool,0,2,"[('False', 6115), ('True', 1228)]"
+AADA Stone Age.xlsx,SA_pottery,n4,n4,17,bool,0,2,"[('False', 7101), ('True', 242)]"
+AADA Stone Age.xlsx,SA_pottery,p1,p1,18,bool,0,1,"[('False', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,p2,p2,19,bool,0,1,"[('False', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,r1,r1,20,bool,0,1,"[('False', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,r2,r2,21,bool,0,1,"[('False', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,Category,Category,22,str,0,1,"[('Pottery', 7343)]"
+AADA Stone Age.xlsx,SA_pottery,Type,Type,23,str,0,18,"[('Typical Comb Ware', 2105), ('Other pottery', 1470), ('Early Comb Ware', 742), ('Corded Ware', 661), ('Middle and Late Neolithic Asbestos- and Organic Tempered Ware', 567), ('Early Asbestos Ware', 373), ('Late Comb Ware', 359), ('Kiukainen Ware', 231), ('Comb Ware', 208), ('Säräisniemi 1 Ware', 163)]"
+AADA Stone Age.xlsx,SA_pottery,Subtype,Subtype,24,str,0,29,"[('Typical Comb Ware', 2105), ('Other pottery', 1470), ('Corded Ware', 661), ('Sperrings 1 Ware', 498), ('Early Asbestos Ware', 372), ('Late Comb Ware', 359), ('Pöljä Ware', 326), ('Sperrings 2 Ware', 241), ('Kiukainen Ware', 231), ('Comb Ware', 208)]"
+AADA Stone Age.xlsx,SA_pottery,Subtype (Finnish),Subtype (Finnish),25,str,0,30,"[('Ka 2', 2105), ('keram', 1470), ('nuora', 661), ('Ka 1:1', 498), ('Vasb', 372), ('Ka 3', 359), ('Pöljä', 326), ('Ka 1:2', 241), ('Kiukainen', 231), ('Ka ?', 208)]"
+AADA Stone Age.xlsx,SA_pottery,Certainty,Certainty,26,int,1436,6,"[('1', 4085), ('2', 1231), ('3', 373), ('-1', 127), ('0', 85), ('4', 6)]"
+AADA Stone Age.xlsx,SA_pottery,Main temper (Finnish),Main temper (Finnish),27,str,228,21,"[('hiekka', 2128), ('orgaaninen', 1405), ('asbesti', 1392), ('kivimurska', 1199), ('shamotti', 663), ('talkki', 233), ('luu', 40), ('sekoitteeton', 30), ('kiille', 8), ('kvartsi- ja maasälpärouhe', 4)]"
+AADA Stone Age.xlsx,SA_pottery,Other tempers (Finnish),Other tempers (Finnish),28,str,6051,68,"[('orgaaninen', 364), ('hiekka', 329), ('kivimurska', 126), ('talkki', 93), ('luu', 82), ('shamotti', 65), ('asbesti', 49), ('kiille', 19), ('0', 13), ('hiekka, luu', 10)]"
+AADA Stone Age.xlsx,SA_pottery,Count (1-10),Count (1-10),29,bool,0,2,"[('True', 3955), ('False', 3388)]"
+AADA Stone Age.xlsx,SA_pottery,Count (10-100),Count (10-100),30,bool,0,2,"[('False', 5532), ('True', 1811)]"
+AADA Stone Age.xlsx,SA_pottery,Count (>100),Count (>100),31,bool,0,2,"[('False', 5803), ('True', 1540)]"
+AADA Stone Age.xlsx,SA_pottery,Other notes (Finnish),Other notes (Finnish),32,str,6133,847,"[('karsta (1)', 50), ('Kaunissaari', 35), ('koristeltu', 22), ('Kierikki/Pöljä', 21), ('karsta (2)', 18), ('karsta', 16), ('koristelematon', 16), ('vulstikeramiikkaa', 10), ('koristelematon, naarmupintainen', 9), ('karsta (6)', 8)]"
+AADA Stone Age.xlsx,SA_stone,Phase,Phase,1,str,0,1,"[('SA', 29126)]"
+AADA Stone Age.xlsx,SA_stone,Site id,Site id,2,str,0,11889,"[('503010040', 380), ('uusi 8006', 216), ('1000000088', 215), ('1000001335', 212), ('uusi 7923', 195), ('uusi 8395', 151), ('92010031', 149), ('853010019', 147), ('171010004', 144), ('408010016', 131)]"
+AADA Stone Age.xlsx,SA_stone,Collection,Collection,3,str,0,31,"[('KM', 23265), ('SatM', 3143), ('KHMESIE', 722), ('TMM', 574), ('Linder', 397), ('BM', 217), ('TYA', 204), ('ÅM', 155), ('Hal', 97), ('Per', 91)]"
+AADA Stone Age.xlsx,SA_stone,Main number,Main number,4,"float, int",30,12648,"[('1922', 354), ('22245', 300), ('2029', 158), ('33923', 144), ('2298', 115), ('14775', 113), ('2023', 113), ('1969', 87), ('31452', 85), ('15328', 83)]"
+AADA Stone Age.xlsx,SA_stone,Subnumber,Subnumber,5,"float, int",10222,2164,"[('1', 3457), ('2', 2077), ('3', 1098), ('4', 709), ('5', 532), ('6', 393), ('7', 349), ('8', 288), ('9', 236), ('10', 229)]"
+AADA Stone Age.xlsx,SA_stone,[blank 6],,6,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,Municipality,Municipality,7,str,462,366,"[('Salo', 1365), ('Rovaniemi', 831), ('Kokemäki', 754), ('Kurikka', 707), ('Askola', 596), ('Vantaa', 565), ('Sastamala', 526), ('Kaukola', 519), ('Eura', 519), ('Mynämäki', 517)]"
+AADA Stone Age.xlsx,SA_stone,Site name,Site name,8,str,2364,8058,"[('?', 885), ('Pyheensilta. Laajoen luoteispuoli', 380), ('Nästinristi', 215), ('Uotinmäki ja Uotinmäki W', 212), ('Törmävaara', 151), ('Jönsas', 149), ('Maaria Kärsämäki', 147), ('Kanava', 147), ('Pitkämäki', 134), ('Böle', 127)]"
+AADA Stone Age.xlsx,SA_stone,p,p,9,int,588,10284,"[('6747129', 380), ('6803048', 278), ('6939103', 244), ('6755455', 215), ('6809524', 212), ('6685309', 149), ('6716949', 147), ('6898719', 144), ('6863752', 135), ('6992765', 131)]"
+AADA Stone Age.xlsx,SA_stone,i,i,10,int,588,10232,"[('3223642', 380), ('3250769', 278), ('3281862', 244), ('3218709', 215), ('3230653', 212), ('3381283', 149), ('3241201', 147), ('3544656', 144), ('3257475', 135), ('3303163', 131)]"
+AADA Stone Age.xlsx,SA_stone,z,z,11,"float, int",13024,306,"[('30', 1008), ('35', 733), ('55', 669), ('60', 653), ('40', 646), ('20', 632), ('25', 614), ('80', 398), ('23', 397), ('199', 393)]"
+AADA Stone Age.xlsx,SA_stone,m1,m1,12,bool,0,2,"[('False', 29027), ('True', 99)]"
+AADA Stone Age.xlsx,SA_stone,m2,m2,13,bool,0,2,"[('False', 23296), ('True', 5830)]"
+AADA Stone Age.xlsx,SA_stone,m3,m3,14,bool,0,2,"[('False', 14761), ('True', 14365)]"
+AADA Stone Age.xlsx,SA_stone,n1,n1,15,bool,0,2,"[('False', 15252), ('True', 13874)]"
+AADA Stone Age.xlsx,SA_stone,n2,n2,16,bool,0,2,"[('True', 19208), ('False', 9918)]"
+AADA Stone Age.xlsx,SA_stone,n3,n3,17,bool,0,2,"[('False', 14647), ('True', 14479)]"
+AADA Stone Age.xlsx,SA_stone,n4,n4,18,bool,0,2,"[('False', 26226), ('True', 2900)]"
+AADA Stone Age.xlsx,SA_stone,p1,p1,19,bool,0,2,"[('False', 28536), ('True', 590)]"
+AADA Stone Age.xlsx,SA_stone,p2,p2,20,bool,0,2,"[('False', 28862), ('True', 264)]"
+AADA Stone Age.xlsx,SA_stone,r1,r1,21,bool,0,2,"[('False', 28960), ('True', 166)]"
+AADA Stone Age.xlsx,SA_stone,r2,r2,22,bool,0,2,"[('False', 28978), ('True', 148)]"
+AADA Stone Age.xlsx,SA_stone,Category,Category,23,str,0,1,"[('Stone artefacts', 29126)]"
+AADA Stone Age.xlsx,SA_stone,Type,Type,24,str,0,16,"[('Stone chisel', 9371), ('Stone axe', 7072), ('Stone adze', 3265), ('Perforated stone tool', 2900), ('Stone arrowhead', 2444), ('Stone shaft-hole axe', 1022), ('Other stone artefact', 807), ('Stone spearhead', 674), ('Stone fishing implement', 551), ('Stone personal ornament', 425)]"
+AADA Stone Age.xlsx,SA_stone,Subtype,Subtype,25,str,0,115,"[('Stone chisel', 4519), ('Stone axe', 3173), ('Perforated stone', 2253), ('Stone adze', 2182), ('Tapering oval arrowhead', 1434), ('Small chisel', 1375), ('Northbothnian chisel', 897), ('Primitive axe', 844), ('Four-sided axe', 832), ('Ice pick', 777)]"
+AADA Stone Age.xlsx,SA_stone,Subtype 2,Subtype 2,26,str,26868,30,"[('Tapering oval flint arrowhead', 1021), ('Oblique-pointed quartz arrowhead', 535), ('Tapering oval slate arrowhead', 228), ('Tapering oval arrowhead', 78), ('Tapering oval slate spearhead', 75), ('Tapering oval quartzite arrowhead', 55), ('Chert blade artefact', 46), ('Flint blade artefact', 43), ('Tapering oval flint spearhead', 38), ('Chert blade arrowhead', 38)]"
+AADA Stone Age.xlsx,SA_stone,Subtype (Finnish),Subtype (Finnish),27,str,0,141,"[('Tasataltta', 4519), ('Kivikirves', 3173), ('Reikäkivi', 2245), ('Kourutaltta', 2182), ('Pikkutaltta', 1372), ('Piinuolenkärki', 1021), ('Pohjalainen tasataltta', 897), ('Alkeellinen kirves', 844), ('Nelisivuinen oikokirves', 832), ('Tuura', 777)]"
+AADA Stone Age.xlsx,SA_stone,Certainty,Certainty,28,int,148,5,"[('1', 23127), ('2', 5036), ('3', 797), ('0', 17), ('11', 1)]"
+AADA Stone Age.xlsx,SA_stone,Subtype 2 (Finnish),Subtype 2 (Finnish),29,str,26070,51,"[('Reikäkivi. symmetrinen', 1085), ('Reikäkivi. epäsymmetrinen', 1037), ('Siimanpaino. urallinen', 139), ('Riipushioin. reiällinen', 125), ('Riipushioin. urallinen', 122), ('Siimanpaino. lovellinen', 119), ('Kynsitaltta. itäinen', 115), ('Liuskeriipus. reiällinen', 64), ('Kaksoistaltta (tasa/tasa)', 46), ('Siimanpaino. reiällinen', 45)]"
+AADA Stone Age.xlsx,SA_stone,Integrity,Integrity,30,bool,0,2,"[('False', 18628), ('True', 10498)]"
+AADA Stone Age.xlsx,SA_stone,Rock type (Finnish),Rock type (Finnish),31,str,1252,137,"[('harmaa liuske', 5522), ('sädekiviliuske', 5210), ('diabaasi', 4096), ('vihreäliuske', 1932), ('harmaa kivilaji', 1851), ('porfyyri', 1366), ('pii', 1326), ('musta liuske', 1114), ('kiilleliuske', 1066), ('kiillegneissi', 851)]"
+AADA Stone Age.xlsx,SA_stone,Length (mm),Length (mm),32,int,7726,381,"[('0', 382), ('110', 244), ('95', 239), ('100', 227), ('90', 227), ('120', 223), ('85', 219), ('60', 218), ('70', 216), ('80', 213)]"
+AADA Stone Age.xlsx,SA_stone,Width (mm),Width (mm),33,int,7754,195,"[('40', 582), ('45', 575), ('50', 516), ('42', 512), ('47', 491), ('48', 488), ('44', 488), ('35', 487), ('38', 481), ('41', 474)]"
+AADA Stone Age.xlsx,SA_stone,Thickness (mm),Thickness (mm),34,int,7835,119,"[('15', 837), ('16', 749), ('18', 747), ('20', 731), ('14', 712), ('17', 684), ('12', 676), ('21', 648), ('19', 635), ('10', 626)]"
+AADA Stone Age.xlsx,SA_stone,Fragment length (mm),Fragment length (mm),35,int,20748,270,"[('0', 710), ('55', 116), ('50', 107), ('90', 100), ('100', 97), ('68', 96), ('70', 92), ('45', 90), ('47', 88), ('30', 88)]"
+AADA Stone Age.xlsx,SA_stone,Fragment width (mm),Fragment width (mm),36,int,20753,133,"[('0', 721), ('45', 192), ('50', 190), ('10', 172), ('48', 162), ('8', 159), ('44', 153), ('37', 152), ('40', 150), ('9', 150)]"
+AADA Stone Age.xlsx,SA_stone,Fragment thickness (mm),Fragment thickness (mm),37,int,20777,80,"[('0', 727), ('5', 498), ('4', 457), ('6', 372), ('7', 308), ('3', 302), ('8', 250), ('10', 215), ('9', 210), ('20', 209)]"
+AADA Stone Age.xlsx,SA_stone,Other notes (Finnish),Other notes (Finnish),38,str,21251,2745,"[('käyräselkäinen', 620), ('kantakatkelma', 450), ('suoraselkäinen', 439), ('Kourutaltta. käyräselkäinen', 367), ('OK 2010', 358), ('teräkatkelma', 348), ('kärkikatkelma', 328), ('keskikatkelma', 264), ('teelmä', 228), ('ruodollinen', 98)]"
+AADA Stone Age.xlsx,SA_stone,[blank 39],,39,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,[blank 40],,40,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,[blank 41],,41,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,[blank 42],,42,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,[blank 43],,43,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,[blank 44],,44,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,[blank 45],,45,,29126,0,[]
+AADA Stone Age.xlsx,SA_stone,Photo ID,Photo ID,46,str,0,27536,"[('SatM 143', 18), ('SatM 9695', 18), ('SatM 9698', 18), ('SatM 9699', 18), ('SatM 9700', 18), ('SatM 9772', 18), ('SatM 9773', 18), ('SatM 12000', 18), ('SatM 17502_2', 18), ('SatM 17529', 18)]"
+AADA Stone Age.xlsx,SA_clay,Phase,Phase,1,str,0,1,"[('SA', 1159)]"
+AADA Stone Age.xlsx,SA_clay,Site id,Site id,2,str,0,194,"[('171010004', 64), ('271010050', 60), ('754010011', 56), ('92010051', 55), ('92010010', 55), ('835010089', 44), ('707010045', 41), ('624010030', 38), ('424010006', 36), ('577010024', 31)]"
+AADA Stone Age.xlsx,SA_clay,Collection,Collection,3,str,0,4,"[('KM', 1135), ('TYA', 15), ('ÅM', 8), ('KHMESIE', 1)]"
+AADA Stone Age.xlsx,SA_clay,Main number,Main number,4,int,0,308,"[('33923', 64), ('30464', 42), ('30460', 41), ('32191', 30), ('29954', 27), ('18900', 25), ('20584', 25), ('22028', 21), ('28178', 19), ('28202', 19)]"
+AADA Stone Age.xlsx,SA_clay,Subnumber,Subnumber,5,int,4,830,"[('1', 20), ('3', 17), ('8', 12), ('13', 9), ('4', 9), ('5', 9), ('2', 8), ('12', 8), ('31', 8), ('6', 7)]"
+AADA Stone Age.xlsx,SA_clay,[blank 6],,6,,1159,0,[]
+AADA Stone Age.xlsx,SA_clay,Municipality,Municipality,7,str,0,92,"[('Vantaa', 152), ('Rääkkylä', 73), ('Raasepori', 67), ('Joroinen', 64), ('Kokemäki', 62), ('Kouvola', 59), ('Kotka', 57), ('Espoo', 51), ('Loviisa', 40), ('Pyhtää', 40)]"
+AADA Stone Age.xlsx,SA_clay,Site name,Site name,8,str,8,187,"[('Kanava', 64), ('Kraviojankangas (ent.Ylistaro Tolvan maa)', 60), ('Ankkapurha', 56), ('Maarinkunnas', 55), ('Sandåker', 55), ('Timmerkärr', 44), ('Vihi 1', 41), ('Susikopinharju 2', 38), ('Andersby Kvarnbacken', 36), ('Toispuolojannummi', 31)]"
+AADA Stone Age.xlsx,SA_clay,p,p,9,int,0,194,"[('6898719', 64), ('6797800', 60), ('6732180', 56), ('6688640', 55), ('6688673', 55), ('6669958', 44), ('6915236', 41), ('6714633', 38), ('6717720', 36), ('6716468', 31)]"
+AADA Stone Age.xlsx,SA_clay,i,i,10,int,0,193,"[('3544656', 64), ('3256730', 60), ('3490180', 56), ('3393238', 55), ('3393159', 55), ('3297823', 44), ('3654169', 41), ('3477008', 38), ('3453980', 36), ('3263603', 31)]"
+AADA Stone Age.xlsx,SA_clay,z,z,11,"int, str",56,67,"[('20', 158), ('25', 126), ('80', 95), ('30', 87), ('87', 70), ('45', 61), ('23', 59), ('32', 53), ('79', 33), ('40,5', 31)]"
+AADA Stone Age.xlsx,SA_clay,m1,m1,12,bool,0,1,"[('False', 1159)]"
+AADA Stone Age.xlsx,SA_clay,m2,m2,13,bool,0,1,"[('False', 1159)]"
+AADA Stone Age.xlsx,SA_clay,m3,m3,14,bool,0,2,"[('False', 1157), ('True', 2)]"
+AADA Stone Age.xlsx,SA_clay,n1,n1,15,bool,0,2,"[('False', 630), ('True', 529)]"
+AADA Stone Age.xlsx,SA_clay,n2,n2,16,bool,0,2,"[('True', 735), ('False', 424)]"
+AADA Stone Age.xlsx,SA_clay,n3,n3,17,bool,0,2,"[('False', 987), ('True', 172)]"
+AADA Stone Age.xlsx,SA_clay,n4,n4,18,bool,0,2,"[('False', 1146), ('True', 13)]"
+AADA Stone Age.xlsx,SA_clay,p1,p1,19,bool,0,2,"[('False', 1116), ('True', 43)]"
+AADA Stone Age.xlsx,SA_clay,p2,p2,20,bool,0,2,"[('False', 1145), ('True', 14)]"
+AADA Stone Age.xlsx,SA_clay,r1,r1,21,bool,0,2,"[('False', 1156), ('True', 3)]"
+AADA Stone Age.xlsx,SA_clay,r2,r2,22,bool,0,2,"[('False', 1154), ('True', 5)]"
+AADA Stone Age.xlsx,SA_clay,Category,Category,23,str,0,1,"[('Clay artefacts', 1159)]"
+AADA Stone Age.xlsx,SA_clay,Type,Type,24,str,0,3,"[('Clay artefact', 628), ('Clay idol', 529), ('Clay with teeth marks', 2)]"
+AADA Stone Age.xlsx,SA_clay,Subtype,Subtype,25,str,0,20,"[('Clay artefact fragment', 234), ('Clay bar', 211), ('Other clay idol', 194), ('Paimio clay idol', 142), ('Anthropomorphic clay idol', 89), ('Bent clay idol', 70), ('Clay ball', 62), ('Zoomorphic clay idol', 29), ('Clay button', 29), ('Other clay artefact', 26)]"
+AADA Stone Age.xlsx,SA_clay,Subtype (Finnish),Subtype (Finnish),26,str,0,20,"[('Saviesineen katkelma', 234), ('Saviesine, tanko', 211), ('Savi-idoli', 194), ('Savi-idoli, Paimio', 142), ('Savi-idoli, ihminen', 89), ('Savi-idoli, käyrä', 70), ('Saviesine, pallo', 62), ('Savi-idoli, eläin', 29), ('Saviesine, nappi', 29), ('Saviesine', 26)]"
+AADA Stone Age.xlsx,SA_clay,Certainty,Certainty,27,int,14,3,"[('1', 708), ('2', 402), ('3', 35)]"
+AADA Stone Age.xlsx,SA_clay,Integrity,Integrity,28,bool,0,2,"[('False', 1128), ('True', 31)]"
+AADA Stone Age.xlsx,SA_clay,Length (mm),Length (mm),29,int,1033,46,"[('14', 10), ('10', 7), ('8', 6), ('25', 5), ('15', 5), ('19', 4), ('20', 4), ('29', 4), ('0', 4), ('18', 4)]"
+AADA Stone Age.xlsx,SA_clay,Width (mm),Width (mm),30,int,1034,37,"[('16', 12), ('10', 10), ('13', 7), ('21', 6), ('8', 6), ('14', 6), ('18', 5), ('7', 5), ('12', 5), ('9', 4)]"
+AADA Stone Age.xlsx,SA_clay,Thickness (mm),Thickness (mm),31,int,1038,28,"[('10', 15), ('8', 14), ('7', 13), ('9', 8), ('5', 8), ('11', 7), ('16', 6), ('6', 6), ('15', 4), ('22', 4)]"
+AADA Stone Age.xlsx,SA_clay,Fragment length (mm),Fragment length (mm),32,int,487,57,"[('22', 49), ('20', 42), ('25', 39), ('21', 34), ('28', 33), ('24', 32), ('31', 27), ('27', 25), ('19', 25), ('18', 24)]"
+AADA Stone Age.xlsx,SA_clay,Fragment width (mm),Fragment width (mm),33,int,498,45,"[('20', 45), ('11', 44), ('15', 44), ('18', 41), ('12', 39), ('10', 38), ('22', 34), ('19', 33), ('14', 30), ('9', 30)]"
+AADA Stone Age.xlsx,SA_clay,Fragment thickness (mm),Fragment thickness (mm),34,int,509,30,"[('10', 82), ('8', 80), ('7', 64), ('9', 64), ('11', 49), ('6', 44), ('12', 42), ('13', 33), ('14', 30), ('15', 27)]"
+AADA Stone Age.xlsx,SA_clay,Other notes (Finnish),Other notes (Finnish),35,str,504,448,"[('viivakoristelua', 25), ('koristeltu', 21), ('pistekoristelua', 17), ('koristeltu, Paimion idoli', 15), ('ei mittoja', 11), ('2 kpl', 11), ('koristelua', 10), ('Koristeltu', 7), ('koristelematon', 7), ('koristeltu Paimion tyypin idolin pala', 7)]"
+AADA Stone Age.xlsx,SA_clay,[blank 36],,36,,1159,0,[]
+AADA Stone Age.xlsx,SA_clay,[blank 37],,37,,1159,0,[]
+AADA Stone Age.xlsx,SA_clay,[blank 38],,38,,1159,0,[]
+AADA Stone Age.xlsx,SA_clay,Photo ID,Photo ID,39,str,0,1141,"[('KM 11425_8', 5), ('TYA 203_12', 5), ('KM 9277_24', 3), ('KM 7898_86', 2), ('KM 8828_48', 2), ('KM 9620_3', 2), ('KM 10903_117', 2), ('KM 11143_495', 2), ('KM 17075_31', 2), ('KM 17075_177', 2)]"
+AADA Stone Age.xlsx,SA_bone,Phase,Phase,1,str,0,1,"[('SA', 567)]"
+AADA Stone Age.xlsx,SA_bone,Site id,Site id,2,str,0,167,"[('171010004', 42), ('92010043', 41), ('211010004', 35), ('707010045', 28), ('707010007', 19), ('729010032', 19), ('751010040', 17), ('613010040', 13), ('79010015', 13), ('1000000035', 12)]"
+AADA Stone Age.xlsx,SA_bone,Collection,Collection,3,str,0,2,"[('KM', 553), ('ÅM', 14)]"
+AADA Stone Age.xlsx,SA_bone,Main number,Main number,4,int,0,215,"[('33923', 42), ('29954', 41), ('30460', 28), ('7964', 25), ('29406', 16), ('20493', 12), ('24925', 12), ('29713', 11), ('15393', 9), ('31879', 8)]"
+AADA Stone Age.xlsx,SA_bone,Subnumber,Subnumber,5,"float, int",9,475,"[('93', 7), ('2', 7), ('8', 4), ('124', 4), ('120', 4), ('50', 4), ('147', 3), ('1', 3), ('160', 3), ('3', 3)]"
+AADA Stone Age.xlsx,SA_bone,[blank 6],,6,,567,0,[]
+AADA Stone Age.xlsx,SA_bone,Municipality,Municipality,7,str,0,102,"[('Vantaa', 62), ('Rääkkylä', 47), ('Joroinen', 42), ('Kangasala', 39), ('Saarijärvi', 31), ('Oulu', 17), ('Simo', 17), ('Porvoo', 14), ('Harjavalta', 14), ('Kankaanpää', 12)]"
+AADA Stone Age.xlsx,SA_bone,Site name,Site name,8,str,15,163,"[('Kanava', 42), ('Stenkulla', 41), ('Pohtiolampi ja Tiilitehdas', 35), ('Vihi 1', 28), ('Pörrinmökki', 19), ('Karjalaispirtti/Rusavierto', 19), ('Tainiaro', 17), ('Böle', 13), ('Hiittenharju (Laurilan hiekkakuoppa)', 13), ('Veskankangas', 12)]"
+AADA Stone Age.xlsx,SA_bone,p,p,9,int,0,167,"[('6898719', 42), ('6688737', 41), ('6819197', 35), ('6915236', 28), ('6901557', 19), ('6952789', 19), ('7307500', 17), ('6702770', 13), ('6808720', 13), ('7289350', 12)]"
+AADA Stone Age.xlsx,SA_bone,i,i,10,int,0,166,"[('3544656', 42), ('3393380', 41), ('3346749', 35), ('3654169', 28), ('3651138', 19), ('3414556', 19), ('3430730', 17), ('3433160', 13), ('3239580', 13), ('3442400', 12)]"
+AADA Stone Age.xlsx,SA_bone,z,z,11,"int, str",35,80,"[('20', 55), ('80', 54), ('87', 43), ('88', 38), ('90', 25), ('110', 25), ('25', 17), ('79', 17), ('78', 17), ('30', 14)]"
+AADA Stone Age.xlsx,SA_bone,m1,m1,12,bool,0,2,"[('False', 549), ('True', 18)]"
+AADA Stone Age.xlsx,SA_bone,m2,m2,13,bool,0,2,"[('False', 451), ('True', 116)]"
+AADA Stone Age.xlsx,SA_bone,m3,m3,14,bool,0,2,"[('False', 429), ('True', 138)]"
+AADA Stone Age.xlsx,SA_bone,n1,n1,15,bool,0,2,"[('False', 358), ('True', 209)]"
+AADA Stone Age.xlsx,SA_bone,n2,n2,16,bool,0,2,"[('True', 400), ('False', 167)]"
+AADA Stone Age.xlsx,SA_bone,n3,n3,17,bool,0,2,"[('False', 419), ('True', 148)]"
+AADA Stone Age.xlsx,SA_bone,n4,n4,18,bool,0,2,"[('False', 530), ('True', 37)]"
+AADA Stone Age.xlsx,SA_bone,p1,p1,19,bool,0,2,"[('False', 443), ('True', 124)]"
+AADA Stone Age.xlsx,SA_bone,p2,p2,20,bool,0,2,"[('False', 519), ('True', 48)]"
+AADA Stone Age.xlsx,SA_bone,r1,r1,21,bool,0,2,"[('False', 480), ('True', 87)]"
+AADA Stone Age.xlsx,SA_bone,r2,r2,22,bool,0,2,"[('False', 529), ('True', 38)]"
+AADA Stone Age.xlsx,SA_bone,Category,Category,23,str,0,1,"[('Bone artefacts', 567)]"
+AADA Stone Age.xlsx,SA_bone,Type,Type,24,str,0,15,"[('Other bone artefact', 438), ('Bone ornament', 35), ('Bone arrowhead', 29), ('Bone needle', 12), ('Bone awl', 11), ('Bone fishhook', 11), ('Bone chisel', 8), ('Bone harpoon', 8), ('Bone stick', 5), ('Luunaskali', 5)]"
+AADA Stone Age.xlsx,SA_bone,Subtype,Subtype,25,str,0,15,"[('Other bone artefact', 438), ('Bone arrowhead', 29), ('Bone bead', 19), ('Bone awl', 16), ('Bone needle', 12), ('Bone fishhook', 11), ('Bone pendant', 9), ('Bone chisel', 8), ('Bone harpoon', 8), ('Bone ring', 6)]"
+AADA Stone Age.xlsx,SA_bone,Subtype (Finnish),Subtype (Finnish),26,str,6,16,"[('Luuesineen katkelma', 433), ('Luunuolenkärki', 29), ('Luuhelmi', 19), ('Luuneula', 12), ('Luunaskali', 11), ('Luuongenkoukku', 11), ('Luuriipus', 9), ('Luutaltta', 8), ('Luuharppuuna', 8), ('Luurengas', 5)]"
+AADA Stone Age.xlsx,SA_bone,Certainty,Certainty,27,int,5,3,"[('1', 405), ('2', 142), ('3', 15)]"
+AADA Stone Age.xlsx,SA_bone,Integrity,Integrity,28,bool,0,2,"[('False', 553), ('True', 14)]"
+AADA Stone Age.xlsx,SA_bone,Length (mm),Length (mm),29,int,504,43,"[('3', 8), ('20', 4), ('5', 4), ('10', 3), ('81', 2), ('35', 2), ('4', 2), ('104', 2), ('28', 2), ('148', 1)]"
+AADA Stone Age.xlsx,SA_bone,Width (mm),Width (mm),30,int,508,23,"[('3', 14), ('8', 6), ('12', 5), ('20', 4), ('2', 4), ('4', 4), ('18', 2), ('32', 2), ('19', 2), ('9', 2)]"
+AADA Stone Age.xlsx,SA_bone,Thickness (mm),Thickness (mm),31,int,519,13,"[('3', 11), ('2', 8), ('6', 6), ('9', 4), ('4', 4), ('1', 4), ('10', 3), ('5', 2), ('8', 2), ('15', 1)]"
+AADA Stone Age.xlsx,SA_bone,Fragment length (mm),Fragment length (mm),32,int,186,46,"[('13', 34), ('15', 32), ('10', 29), ('12', 23), ('17', 23), ('16', 22), ('8', 22), ('11', 18), ('18', 17), ('9', 17)]"
+AADA Stone Age.xlsx,SA_bone,Fragment width (mm),Fragment width (mm),33,int,198,20,"[('5', 63), ('6', 60), ('7', 44), ('8', 35), ('9', 33), ('4', 30), ('10', 27), ('12', 19), ('11', 18), ('3', 11)]"
+AADA Stone Age.xlsx,SA_bone,Fragment thickness (mm),Fragment thickness (mm),34,int,203,12,"[('3', 97), ('4', 94), ('2', 56), ('5', 51), ('6', 21), ('1', 20), ('7', 8), ('8', 8), ('9', 4), ('10', 3)]"
+AADA Stone Age.xlsx,SA_bone,Other notes (Finnish),Other notes (Finnish),35,str,276,233,"[('ei mittoja', 11), ('koristeltu', 6), ('2 kpl', 6), ('renkaan tms osa, poikkileikkaus rombi', 5), ('koristelua', 5), ('urakoristelua', 4), ('pisteviivakoristelua', 4), ('rombimainen poikkileikkaus', 3), ('kärkikatkelma', 3), ('rautakautinen', 3)]"
+AADA Stone Age.xlsx,SA_bone,[blank 36],,36,,567,0,[]
+AADA Stone Age.xlsx,SA_bone,[blank 37],,37,,567,0,[]
+AADA Stone Age.xlsx,SA_bone,[blank 38],,38,,567,0,[]
+AADA Stone Age.xlsx,SA_bone,[blank 39],,39,,567,0,[]
+AADA Stone Age.xlsx,SA_bone,Photo ID,Photo ID,40,str,0,548,"[('KM 7964_93', 7), ('KM 7964_124', 4), ('KM 7964_143', 2), ('KM 9560_120', 2), ('KM 10173_160', 2), ('ÅM 561_52', 2), ('ÅM 649_147', 2), ('ÅM 649_158', 2), ('ÅM 651_227', 2), ('ÅM 651_228', 2)]"
+AADA Stone Age.xlsx,SA_wooden,Phase,Phase,1,str,0,1,"[('SA', 397)]"
+AADA Stone Age.xlsx,SA_wooden,Site id,Site id,2,str,0,137,"[('609010021', 183), ('249040013', 9), ('1000003341', 9), ('5010001', 7), ('694010007', 7), ('uusi 7949', 7), ('249040021', 6), ('1000014563', 5), ('972010012', 5), ('1000008988', 5)]"
+AADA Stone Age.xlsx,SA_wooden,Municipality,Municipality,3,str,0,91,"[('Pori', 187), ('Keuruu', 17), ('Eura', 12), ('Kitee', 9), ('Riihimäki', 8), ('Oulu', 7), ('Alajärvi', 7), ('Saarijärvi', 6), ('Viitasaari', 6), ('Ulvila', 6)]"
+AADA Stone Age.xlsx,SA_wooden,Site name,Site name,4,str,11,125,"[('Lähdepuro', 183), ('Suolahti Majalahti', 9), ('Hiidenniemi', 9), ('Joensuu/Vieruaho', 7), ('Sinivuokkoniemi A-E', 7), ('Kauttua Tirkkeli', 7), ('Suolahti Suojoki', 6), ('Eskeli', 5), ('Panelia', 5), ('Purkajasuo', 5)]"
+AADA Stone Age.xlsx,SA_wooden,p,p,5,int,2,136,"[('6826785', 183), ('6914174', 9), ('6863023', 9), ('6998671', 7), ('6733071', 7), ('6786618', 7), ('6914582', 6), ('6902448', 5), ('7253170', 5), ('6834880', 5)]"
+AADA Stone Age.xlsx,SA_wooden,i,i,6,int,2,136,"[('3217872', 183), ('3380437', 9), ('3642452', 9), ('3331310', 7), ('3378985', 7), ('3237757', 7), ('3379634', 6), ('3544498', 5), ('3448510', 5), ('3239320', 5)]"
+AADA Stone Age.xlsx,SA_wooden,z,z,7,"int, str",88,52,"[('10', 183), ('75', 10), ('108', 9), ('80', 7), ('72,5', 7), ('88', 7), ('106', 6), ('120', 6), ('30', 6), ('105', 5)]"
+AADA Stone Age.xlsx,SA_wooden,Collection,Collection,8,str,0,3,"[('KM', 235), ('SatM', 161), ('Hal', 1)]"
+AADA Stone Age.xlsx,SA_wooden,Main number,Main number,9,int,0,157,"[('17399', 109), ('12715', 44), ('15777', 27), ('13120', 9), ('36423', 9), ('16962', 7), ('9421', 5), ('13468', 5), ('16765', 5), ('22698', 4)]"
+AADA Stone Age.xlsx,SA_wooden,Subnumber,Subnumber,10,int,112,122,"[('1', 27), ('2', 24), ('3', 14), ('4', 10), ('5', 9), ('6', 6), ('9', 6), ('7', 6), ('14', 5), ('10', 5)]"
+AADA Stone Age.xlsx,SA_wooden,[blank 11],,11,,397,0,[]
+AADA Stone Age.xlsx,SA_wooden,m1,m1,12,bool,0,1,"[('False', 397)]"
+AADA Stone Age.xlsx,SA_wooden,m2,m2,13,bool,0,2,"[('False', 395), ('True', 2)]"
+AADA Stone Age.xlsx,SA_wooden,m3,m3,14,bool,0,2,"[('False', 394), ('True', 3)]"
+AADA Stone Age.xlsx,SA_wooden,n1,n1,15,bool,0,2,"[('False', 390), ('True', 7)]"
+AADA Stone Age.xlsx,SA_wooden,n2,n2,16,bool,0,2,"[('False', 345), ('True', 52)]"
+AADA Stone Age.xlsx,SA_wooden,n3,n3,17,bool,0,2,"[('False', 369), ('True', 28)]"
+AADA Stone Age.xlsx,SA_wooden,n4,n4,18,bool,0,2,"[('True', 207), ('False', 190)]"
+AADA Stone Age.xlsx,SA_wooden,p1,p1,19,bool,0,2,"[('False', 384), ('True', 13)]"
+AADA Stone Age.xlsx,SA_wooden,p2,p2,20,bool,0,2,"[('False', 394), ('True', 3)]"
+AADA Stone Age.xlsx,SA_wooden,r1,r1,21,bool,0,2,"[('False', 385), ('True', 12)]"
+AADA Stone Age.xlsx,SA_wooden,r2,r2,22,bool,0,2,"[('False', 375), ('True', 22)]"
+AADA Stone Age.xlsx,SA_wooden,Category,Category,23,str,0,1,"[('Wooden artefacts', 397)]"
+AADA Stone Age.xlsx,SA_wooden,Type,Type,24,str,0,16,"[('Fishing implement', 220), ('Sledge runner', 63), ('Ski', 44), ('Wooden artefact fragment', 17), ('Wooden stake', 13), ('Paddle', 10), ('Birch bark sheet', 7), ('Punt', 5), ('Bow', 5), ('Sledge', 4)]"
+AADA Stone Age.xlsx,SA_wooden,Subtype,Subtype,25,str,0,27,"[('Bark float', 190), ('Sledge runner', 48), ('Ski', 44), ('Wooden artefact fragment', 17), ('Wooden stake', 13), ('Sledge runner with a central groove', 12), ('Paddle', 10), ('Lath screen fish trap', 8), ('Birch bark sheet', 7), ('Net sinker with birch bark binding', 6)]"
+AADA Stone Age.xlsx,SA_wooden,Subtype (Finnish),Subtype (Finnish),26,str,0,27,"[('Kaarnakoho', 190), ('Reenjalas', 48), ('Suksi', 44), ('Puuesineen katkelma', 17), ('Puupaalu', 13), ('Reenjalas, keskikuurnallinen', 12), ('Mela', 10), ('Liistekatiska', 8), ('Tuohilevy', 7), ('Verkonkives, tuohipunos', 6)]"
+AADA Stone Age.xlsx,SA_wooden,Other notes (Finnish),Other notes (Finnish),27,str,326,68,"[('kantakatkelma', 2), ('koivua', 2), ('9', 2), ('sorsalusikka', 1), ('veistetty kanto', 1), ('hirvenpäälusikka', 1), ('puukoukku', 1), ('laudan katkelma', 1), ('puukaari', 1), ('kohoja noin 670 kpl', 1)]"
+AADA Stone Age.xlsx,SA_wooden,[blank 28],,28,,397,0,[]
+AADA Stone Age.xlsx,SA_wooden,[blank 29],,29,,397,0,[]
+AADA Stone Age.xlsx,SA_wooden,Photo ID,Photo ID,30,str,0,395,"[('KM 12915', 3), ('Hal 320', 1), ('KM 7063', 1), ('KM 7691_14', 1), ('KM 7965_6', 1), ('KM 7965_9', 1), ('KM 7965_10', 1), ('KM 8554', 1), ('KM 9003', 1), ('KM 9421_1', 1)]"
+AADA Stone Age.xlsx,SA_amber,Phase,Phase,1,str,0,1,"[('SA', 1016)]"
+AADA Stone Age.xlsx,SA_amber,Site id,Site id,2,str,0,112,"[('423010015', 143), ('972010043', 123), ('50010033', 81), ('92010043', 52), ('236010002', 51), ('972010038', 46), ('972010009', 39), ('171010004', 39), ('92010051', 35), ('613010040', 32)]"
+AADA Stone Age.xlsx,SA_amber,Municipality,Municipality,3,str,0,70,"[('Oulu', 221), ('Lieto', 144), ('Vantaa', 106), ('Eura', 81), ('Kaustinen', 52), ('Joroinen', 39), ('Porvoo', 34), ('Evijärvi', 31), ('Taipalsaari', 21), ('Kristiinankaupunki', 20)]"
+AADA Stone Age.xlsx,SA_amber,Site name,Site name,4,str,2,110,"[('Kukkarkoski I', 143), ('Kuuselankangas', 123), ('Kolmhaara', 81), ('Stenkulla', 52), ('Kangas', 51), ('Purkajasuo, Korvala', 46), ('Kierikkisaari', 39), ('Kanava', 39), ('Maarinkunnas', 35), ('Böle', 32)]"
+AADA Stone Age.xlsx,SA_amber,Collection,Collection,5,str,0,3,"[('KM', 1011), ('TYA', 3), ('ÅM', 2)]"
+AADA Stone Age.xlsx,SA_amber,Main number,Main number,6,int,0,189,"[('19727', 138), ('14898', 61), ('30665', 51), ('29954', 49), ('29906', 46), ('33923', 39), ('32220', 37), ('19992', 23), ('32134', 22), ('21536', 17)]"
+AADA Stone Age.xlsx,SA_amber,Subnumber,Subnumber,7,int,6,725,"[('1', 17), ('5', 11), ('4', 11), ('2', 11), ('3', 10), ('6', 8), ('8', 8), ('9', 7), ('10', 6), ('17', 6)]"
+AADA Stone Age.xlsx,SA_amber,[blank 8],,8,,1016,0,[]
+AADA Stone Age.xlsx,SA_amber,p,p,9,int,0,112,"[('6725260', 143), ('7252100', 123), ('6770412', 81), ('6688737', 52), ('7055998', 51), ('7252860', 46), ('7251740', 39), ('6898719', 39), ('6688640', 35), ('6702770', 32)]"
+AADA Stone Age.xlsx,SA_amber,i,i,10,int,0,112,"[('3251108', 143), ('3450590', 123), ('3232884', 81), ('3393380', 52), ('3335286', 51), ('3448740', 46), ('3451170', 39), ('3544656', 39), ('3393238', 35), ('3433160', 32)]"
+AADA Stone Age.xlsx,SA_amber,z,z,11,"float, int, str",8,55,"[('60', 151), ('35', 143), ('20', 121), ('55', 99), ('42', 81), ('52', 46), ('87', 42), ('10', 33), ('22', 26), ('79', 24)]"
+AADA Stone Age.xlsx,SA_amber,m1,m1,12,bool,0,1,"[('False', 1016)]"
+AADA Stone Age.xlsx,SA_amber,m2,m2,13,bool,0,1,"[('False', 1016)]"
+AADA Stone Age.xlsx,SA_amber,m3,m3,14,bool,0,1,"[('False', 1016)]"
+AADA Stone Age.xlsx,SA_amber,n1,n1,15,bool,0,2,"[('False', 1013), ('True', 3)]"
+AADA Stone Age.xlsx,SA_amber,n2,n2,16,bool,0,2,"[('True', 993), ('False', 23)]"
+AADA Stone Age.xlsx,SA_amber,n3,n3,17,bool,0,2,"[('False', 847), ('True', 169)]"
+AADA Stone Age.xlsx,SA_amber,n4,n4,18,bool,0,2,"[('False', 1005), ('True', 11)]"
+AADA Stone Age.xlsx,SA_amber,p1,p1,19,bool,0,2,"[('False', 1015), ('True', 1)]"
+AADA Stone Age.xlsx,SA_amber,p2,p2,20,bool,0,1,"[('False', 1016)]"
+AADA Stone Age.xlsx,SA_amber,r1,r1,21,bool,0,1,"[('False', 1016)]"
+AADA Stone Age.xlsx,SA_amber,r2,r2,22,bool,0,2,"[('False', 1000), ('True', 16)]"
+AADA Stone Age.xlsx,SA_amber,Category,Category,23,str,0,1,"[('Amber artefacts', 1016)]"
+AADA Stone Age.xlsx,SA_amber,Type,Type,24,str,0,9,"[('Amber pendant', 438), ('Amber piece', 323), ('Amber button', 129), ('Amber ring', 48), ('Tubular amber bead', 35), ('Amber artefact', 19), ('Amber bead', 16), ('Anthropomorphic or zoomorphic amber artefact', 5), ('Amber disc', 3)]"
+AADA Stone Age.xlsx,SA_amber,Subtype,Subtype,25,str,0,17,"[('Amber pendant', 390), ('Amber piece', 323), ('Amber button with v-drilling', 115), ('Amber ring', 48), ('Tongue-shaped amber pendant', 38), ('Tubular amber bead', 35), ('Amber artefact', 19), ('Amber bead', 16), ('Amber button', 14), ('Anthropomorphic amber artefact', 4)]"
+AADA Stone Age.xlsx,SA_amber,Subtype (Finnish),Subtype (Finnish),26,str,0,18,"[('Meripihkariipus', 390), ('Meripihkaa', 323), ('Meripihkanappi, v-porauksellinen', 115), ('Meripihkarengas', 48), ('Meripihkariipus, kielimäinen', 38), ('Meripihkaputkihelmi', 35), ('Meripihkaesine', 19), ('Meripihkahelmi', 16), ('Meripihkanappi', 14), ('Meripihkariipus, pisaranmuotoinen', 4)]"
+AADA Stone Age.xlsx,SA_amber,Certainty,Certainty,27,int,16,3,"[('1', 901), ('2', 95), ('3', 4)]"
+AADA Stone Age.xlsx,SA_amber,Integrity,Integrity,28,bool,0,2,"[('False', 966), ('True', 50)]"
+AADA Stone Age.xlsx,SA_amber,Length (mm),Length (mm),29,int,689,54,"[('20', 22), ('23', 20), ('18', 19), ('27', 18), ('28', 17), ('17', 16), ('19', 16), ('21', 14), ('25', 13), ('24', 13)]"
+AADA Stone Age.xlsx,SA_amber,Width (mm),Width (mm),30,int,693,38,"[('15', 23), ('17', 23), ('9', 20), ('16', 19), ('11', 17), ('12', 16), ('14', 16), ('18', 15), ('8', 15), ('10', 14)]"
+AADA Stone Age.xlsx,SA_amber,Thickness (mm),Thickness (mm),31,int,703,16,"[('5', 61), ('4', 61), ('6', 51), ('7', 43), ('8', 32), ('9', 20), ('3', 16), ('10', 13), ('11', 5), ('12', 5)]"
+AADA Stone Age.xlsx,SA_amber,Fragment length (mm),Fragment length (mm),32,int,717,43,"[('15', 24), ('14', 20), ('12', 20), ('13', 19), ('10', 18), ('18', 17), ('11', 17), ('17', 13), ('20', 13), ('16', 13)]"
+AADA Stone Age.xlsx,SA_amber,Fragment width (mm),Fragment width (mm),33,int,733,29,"[('9', 28), ('11', 25), ('10', 24), ('12', 20), ('8', 20), ('7', 18), ('14', 17), ('15', 16), ('13', 15), ('6', 14)]"
+AADA Stone Age.xlsx,SA_amber,Fragment thickness (mm),Fragment thickness (mm),34,int,727,15,"[('5', 67), ('4', 54), ('6', 52), ('3', 32), ('8', 24), ('7', 19), ('9', 12), ('10', 8), ('2', 8), ('11', 5)]"
+AADA Stone Age.xlsx,SA_amber,Other notes (Finnish),Other notes (Finnish),35,str,473,231,"[('kielen muotoinen', 59), ('ei mittoja', 23), ('trapetsin muotoinen', 21), ('muruja', 20), ('kielenmuotoinen', 16), ('pisaran muotoinen', 15), ('reiällinen', 13), ('palasia', 9), ('kolmiomainen', 9), ('trapetsinmuotoinen riipus', 8)]"
+AADA Stone Age.xlsx,SA_amber,[blank 36],,36,,1016,0,[]
+AADA Stone Age.xlsx,SA_amber,[blank 37],,37,,1016,0,[]
+AADA Stone Age.xlsx,SA_amber,[blank 38],,38,,1016,0,[]
+AADA Stone Age.xlsx,SA_amber,Photo ID,Photo ID,39,str,0,1004,"[('KM 19727_372', 4), ('KM 19727_367', 3), ('KM 14898_57', 2), ('KM 19152_509', 2), ('KM 19727_371', 2), ('KM 19727_373', 2), ('KM 19727_384', 2), ('KM 29906_2004', 2), ('KM 29906_2012', 2), ('TYA 331_939', 1)]"
+AADA Stone Age.xlsx,SA_birch,Phase,Phase,1,str,0,1,"[('SA', 383)]"
+AADA Stone Age.xlsx,SA_birch,Site id,Site id,2,str,0,103,"[('972010043', 45), ('831010006', 37), ('1000000782', 30), ('972010028', 29), ('171010004', 22), ('309010002', 13), ('707010007', 10), ('707010045', 9), ('494010040', 7), ('52010071', 7)]"
+AADA Stone Age.xlsx,SA_birch,Municipality,Municipality,3,str,0,62,"[('Oulu', 89), ('Taipalsaari', 38), ('Joensuu', 31), ('Joroinen', 22), ('Rääkkylä', 21), ('Outokumpu', 14), ('Evijärvi', 12), ('Muhos', 10), ('Helsinki', 8), ('Pihtipudas', 8)]"
+AADA Stone Age.xlsx,SA_birch,Site name,Site name,4,str,2,102,"[('Kuuselankangas', 45), ('Vaateranta', 37), ('Jokivarsi 1', 30), ('Kierikinkangas', 29), ('Kanava', 22), ('Sätös', 13), ('Pörrinmökki', 10), ('Vihi 1', 9), ('Halosentörmä', 7), ('Isokangas', 7)]"
+AADA Stone Age.xlsx,SA_birch,Collection,Collection,5,str,0,3,"[('KM', 380), ('ÅM', 2), ('SatM', 1)]"
+AADA Stone Age.xlsx,SA_birch,Main number,Main number,6,int,0,150,"[('38981', 29), ('33923', 22), ('30887', 20), ('37797', 18), ('29907', 13), ('32220', 11), ('29713', 9), ('30460', 9), ('30665', 9), ('37849', 9)]"
+AADA Stone Age.xlsx,SA_birch,Subnumber,Subnumber,7,int,2,331,"[('50', 4), ('2', 4), ('236', 3), ('87', 3), ('98', 3), ('3', 3), ('1', 3), ('4', 3), ('43', 3), ('35', 2)]"
+AADA Stone Age.xlsx,SA_birch,[blank 8],,8,,383,0,[]
+AADA Stone Age.xlsx,SA_birch,p,p,9,int,0,103,"[('7252100', 45), ('6780780', 37), ('6958120', 30), ('7252080', 29), ('6898719', 22), ('6959520', 13), ('6901557', 10), ('6915236', 9), ('7200150', 7), ('7047065', 7)]"
+AADA Stone Age.xlsx,SA_birch,i,i,10,int,0,102,"[('3450590', 45), ('3559700', 38), ('3667185', 30), ('3451210', 29), ('3544656', 22), ('3607260', 13), ('3651138', 10), ('3654169', 9), ('3442850', 7), ('3316500', 7)]"
+AADA Stone Age.xlsx,SA_birch,z,z,11,"float, int",5,59,"[('60', 79), ('79', 46), ('112', 32), ('80', 27), ('87', 22), ('86', 13), ('115', 9), ('199', 7), ('32.5', 7), ('57', 7)]"
+AADA Stone Age.xlsx,SA_birch,m1,m1,12,bool,0,2,"[('False', 352), ('True', 31)]"
+AADA Stone Age.xlsx,SA_birch,m2,m2,13,bool,0,2,"[('False', 366), ('True', 17)]"
+AADA Stone Age.xlsx,SA_birch,m3,m3,14,bool,0,2,"[('False', 354), ('True', 29)]"
+AADA Stone Age.xlsx,SA_birch,n1,n1,15,bool,0,2,"[('False', 318), ('True', 65)]"
+AADA Stone Age.xlsx,SA_birch,n2,n2,16,bool,0,2,"[('True', 307), ('False', 76)]"
+AADA Stone Age.xlsx,SA_birch,n3,n3,17,bool,0,2,"[('False', 293), ('True', 90)]"
+AADA Stone Age.xlsx,SA_birch,n4,n4,18,bool,0,2,"[('False', 361), ('True', 22)]"
+AADA Stone Age.xlsx,SA_birch,p1,p1,19,bool,0,2,"[('False', 331), ('True', 52)]"
+AADA Stone Age.xlsx,SA_birch,p2,p2,20,bool,0,2,"[('False', 370), ('True', 13)]"
+AADA Stone Age.xlsx,SA_birch,r1,r1,21,bool,0,2,"[('False', 365), ('True', 18)]"
+AADA Stone Age.xlsx,SA_birch,r2,r2,22,bool,0,2,"[('False', 378), ('True', 5)]"
+AADA Stone Age.xlsx,SA_birch,Category,Category,23,str,0,1,"[('Birch bark tar', 383)]"
+AADA Stone Age.xlsx,SA_birch,Type,Type,24,str,0,3,"[('Chewing pitch', 295), ('Hafting pitch', 44), ('Birch bark tar piece', 44)]"
+AADA Stone Age.xlsx,SA_birch,Subtype,Subtype,25,,383,0,[]
+AADA Stone Age.xlsx,SA_birch,Subtype (Finnish),Subtype (Finnish),26,str,0,3,"[('Purupihka', 295), ('Varttamispihka', 44), ('Koivutervaa', 44)]"
+AADA Stone Age.xlsx,SA_birch,Certainty,Certainty,27,int,2,4,"[('1', 274), ('2', 94), ('3', 12), ('0', 1)]"
+AADA Stone Age.xlsx,SA_birch,Integrity,Integrity,28,bool,0,2,"[('False', 377), ('True', 6)]"
+AADA Stone Age.xlsx,SA_birch,Length (mm),Length (mm),29,int,296,29,"[('19', 8), ('22', 7), ('20', 6), ('18', 6), ('14', 5), ('17', 5), ('11', 5), ('21', 4), ('15', 4), ('31', 3)]"
+AADA Stone Age.xlsx,SA_birch,Width (mm),Width (mm),30,int,296,21,"[('10', 12), ('15', 12), ('12', 10), ('13', 7), ('11', 6), ('18', 6), ('8', 5), ('9', 5), ('14', 4), ('20', 3)]"
+AADA Stone Age.xlsx,SA_birch,Thickness (mm),Thickness (mm),31,int,296,15,"[('7', 14), ('6', 13), ('8', 9), ('5', 9), ('9', 8), ('10', 7), ('11', 5), ('14', 4), ('3', 4), ('12', 3)]"
+AADA Stone Age.xlsx,SA_birch,Fragment length (mm),Fragment length (mm),32,int,368,9,"[('0', 4), ('17', 3), ('20', 2), ('22', 1), ('28', 1), ('21', 1), ('16', 1), ('15', 1), ('23', 1)]"
+AADA Stone Age.xlsx,SA_birch,Fragment width (mm),Fragment width (mm),33,int,369,9,"[('0', 3), ('16', 3), ('12', 2), ('18', 1), ('20', 1), ('7', 1), ('14', 1), ('11', 1), ('17', 1)]"
+AADA Stone Age.xlsx,SA_birch,Fragment thickness (mm),Fragment thickness (mm),34,int,369,8,"[('0', 3), ('10', 3), ('7', 2), ('12', 2), ('5', 1), ('8', 1), ('6', 1), ('2', 1)]"
+AADA Stone Age.xlsx,SA_birch,Other notes (Finnish),Other notes (Finnish),35,str,189,73,"[('hampaanjälkiä', 66), ('folioon pakattu', 18), ('varttamispihka?', 15), ('2 kpl', 5), ('hampaanjäljet', 4), ('ei mittoja', 3), ('pallo', 3), ('4 kpl', 3), ('hampaanjälkiä, Oulun yliopistossa?', 3), ('3 kpl', 2)]"
+AADA Stone Age.xlsx,SA_birch,[blank 36],,36,,383,0,[]
+AADA Stone Age.xlsx,SA_birch,[blank 37],,37,,383,0,[]
+AADA Stone Age.xlsx,SA_birch,[blank 38],,38,,383,0,[]
+AADA Stone Age.xlsx,SA_birch,[blank 39],,39,,383,0,[]
+AADA Stone Age.xlsx,SA_birch,Photo ID,Photo ID,40,str,0,382,"[('KM 32171_50', 2), ('KM 5428_988', 1), ('KM 9135_35', 1), ('KM 9409_130', 1), ('KM 10084_8', 1), ('KM 12545_131', 1), ('KM 12931_247', 1), ('KM 12934_236', 1), ('KM 13067_649', 1), ('KM 13303_64', 1)]"
+AADA Stone Age.xlsx,Periods,[blank 1],,1,str,0,12,"[('m1', 1), ('m2', 1), ('m3', 1), ('n1', 1), ('n2', 1), ('n3', 1), ('n4', 1), ('p1', 1), ('p2', 1), ('r1', 1)]"
+AADA Stone Age.xlsx,Periods,Periods,Periods,2,str,1,11,"[('Early Mesolithic', 1), ('Middle Mesolithic', 1), ('Late Mesolithic', 1), ('Early Neolithic', 1), ('Middle Neolithic', 1), ('Late Neolithic', 1), ('Final Neolithic', 1), ('Early Bronze Age', 1), ('Late Bronze Age', 1), ('Early Iron Age', 1)]"
+AADA Stone Age.xlsx,Periods,calBP,calBP,3,str,1,11,"[('10900-10200', 1), ('10200-8200', 1), ('8200-7100', 1), ('7100-5900', 1), ('5900-4900', 1), ('4900-4400', 1), ('4400-3900', 1), ('3900-3000', 1), ('3000-2400', 1), ('2400-1200', 1)]"
+AADA Stone Age.xlsx,Periods,calBC/AD,calBC/AD,4,str,1,11,"[('8900-8200', 1), ('8200-6200', 1), ('6200-5100', 1), ('5100-3900', 1), ('3900-2900', 1), ('2900-2400', 1), ('2400-1900', 1), ('1900-1000', 1), ('1000-400', 1), ('400bc-800ad', 1)]"
+AADA Bronze Age.xlsx,BA pottery,Phase,Phase,1,str,0,1,"[('BA', 861)]"
+AADA Bronze Age.xlsx,BA pottery,Site id,Site id,2,str,0,429,"[('777010025', 30), ('777010027', 18), ('777010056', 17), ('777010026', 14), ('577010024', 12), ('785010008', 11), ('777010117', 11), ('211010004', 10), ('890010001', 10), ('202010011', 10)]"
+AADA Bronze Age.xlsx,BA pottery,Municipality,Municipality,3,str,1,135,"[('Suomussalmi', 132), ('Kuhmo', 36), ('Kemijärvi', 31), ('Savonlinna', 22), ('Kitee', 21), ('Sotkamo', 21), ('Saltvik', 20), ('Vaala', 18), ('Ilomantsi', 18), ('Rääkkylä', 18)]"
+AADA Bronze Age.xlsx,BA pottery,Site name,Site name,4,str,28,417,"[('Kalmosärkkä', 30), ('Kellolaisten Tuli', 18), ('Mikonsärkkä', 17), ('Nuolisärkkä', 14), ('Toispuolojannummi', 12), ('Nimisjärvi Sillankorva', 11), ('Joenniemi', 11), ('Pohtiolampi ja Tiilitehdas', 10), ('Ala-Jalve', 10), ('Toivola (Hulkkio ja Tikantontti)', 10)]"
+AADA Bronze Age.xlsx,BA pottery,Collection,Collection,5,str,0,6,"[('KM', 811), ('ÅM', 31), ('TYA', 7), ('KHMESIE', 6), ('SatM', 5), ('BM', 1)]"
+AADA Bronze Age.xlsx,BA pottery,Main number,Main number,6,"float, int",0,686,"[('14830', 6), ('7619', 4), ('7620', 4), ('7683', 4), ('14504', 4), ('14831', 4), ('18322', 4), ('30724', 4), ('9390', 3), ('14829', 3)]"
+AADA Bronze Age.xlsx,BA pottery,Subnumber,Subnumber,7,str,49,312,"[('1-3', 43), ('1-4', 38), ('1-2', 37), ('1-5', 30), ('1-6', 26), ('1-8', 19), ('1-10', 18), ('1-7', 18), ('1-9', 14), ('1-14', 10)]"
+AADA Bronze Age.xlsx,BA pottery,[blank 8],,8,,861,0,[]
+AADA Bronze Age.xlsx,BA pottery,p,p,9,int,0,430,"[('7237045', 30), ('7237822', 18), ('7236404', 17), ('7236095', 14), ('6716468', 12), ('7157900', 11), ('7216972', 11), ('6819197', 10), ('7777280', 10), ('6710328', 10)]"
+AADA Bronze Age.xlsx,BA pottery,i,i,10,int,0,430,"[('3614621', 30), ('3614945', 18), ('3614044', 17), ('3613658', 14), ('3263603', 12), ('3490030', 11), ('3597610', 11), ('3346749', 10), ('3527000', 10), ('3248554', 10)]"
+AADA Bronze Age.xlsx,BA pottery,z,z,11,"float, int",74,135,"[('199', 117), ('80', 46), ('79', 23), ('85', 22), ('25', 21), ('159', 21), ('100', 17), ('123', 17), ('95', 17), ('45', 15)]"
+AADA Bronze Age.xlsx,BA pottery,m1,m1,12,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,m2,m2,13,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,m3,m3,14,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,n1,n1,15,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,n2,n2,16,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,n3,n3,17,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,n4,n4,18,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,p1,p1,19,bool,0,2,"[('True', 614), ('False', 247)]"
+AADA Bronze Age.xlsx,BA pottery,p2,p2,20,bool,0,2,"[('True', 771), ('False', 90)]"
+AADA Bronze Age.xlsx,BA pottery,r1,r1,21,bool,0,2,"[('False', 646), ('True', 215)]"
+AADA Bronze Age.xlsx,BA pottery,r2,r2,22,bool,0,1,"[('False', 861)]"
+AADA Bronze Age.xlsx,BA pottery,Category,Category,23,str,0,1,"[('Pottery', 861)]"
+AADA Bronze Age.xlsx,BA pottery,Type,Type,24,str,0,5,"[('Säräisniemi 2 Ware', 337), ('Sarsa-Tomitsa Ware', 292), ('Coastal Bronze Age pottery', 142), ('Lovozero Ware', 77), ('Vardöy (IT) Ware', 13)]"
+AADA Bronze Age.xlsx,BA pottery,Subtype,Subtype,25,str,0,12,"[('Sarsa-Tomitsa Ware', 292), ('Luukonsaari Ware', 149), ('Anttila Ware', 122), ('Lovozero Ware', 77), ('Paimio Ware', 58), ('Coastal Bronze Age pottery', 52), ('Sirnihta Ware', 32), ('Kjelmöy Ware', 30), ('Otterböte Ware', 21), ('Vardöy (IT) Ware', 13)]"
+AADA Bronze Age.xlsx,BA pottery,Subtype (Finnish),Subtype (Finnish),26,str,0,13,"[('ST', 292), ('Luukonsaari', 149), ('Anttila', 122), ('Lovozero', 77), ('Paimio', 58), ('pronssikautinen', 52), ('Sirnihta', 32), ('Kjelmöy', 30), ('Otterböte', 21), ('IT', 13)]"
+AADA Bronze Age.xlsx,BA pottery,Certainty,Certainty,27,int,8,6,"[('1', 398), ('2', 304), ('3', 145), ('0', 3), ('-1', 2), ('4', 1)]"
+AADA Bronze Age.xlsx,BA pottery,Main temper (Finnish),Main temper (Finnish),28,str,11,13,"[('asbesti', 300), ('kivimurska', 207), ('hiekka', 126), ('talkki', 119), ('kiille', 44), ('orgaaninen', 31), ('shamotti', 8), ('sekoitteeton', 5), ('vuolukivi', 4), ('kvartsi- ja maasälpärouhe', 3)]"
+AADA Bronze Age.xlsx,BA pottery,Other tempers (Finnish),Other tempers (Finnish),29,str,719,22,"[('kiille', 33), ('kivimurska', 22), ('orgaaninen', 20), ('talkki', 15), ('asbesti', 14), ('hiekka', 13), ('shamotti', 5), ('kiille, orgaaninen', 2), ('asbesti, orgaaninen', 2), ('talkki, orgaaninen', 2)]"
+AADA Bronze Age.xlsx,BA pottery,Count (1-10),Count (1-10),30,bool,0,2,"[('False', 483), ('True', 378)]"
+AADA Bronze Age.xlsx,BA pottery,Count (10-100),Count (10-100),31,bool,0,2,"[('False', 587), ('True', 274)]"
+AADA Bronze Age.xlsx,BA pottery,Count (>100),Count (>100),32,bool,0,2,"[('False', 645), ('True', 216)]"
+AADA Bronze Age.xlsx,BA pottery,Other notes (Finnish),Other notes (Finnish),33,str,672,170,"[('karsta (1)', 5), ('karsta', 5), ('karsta (2)', 5), ('karsta (3)', 2), ('karsta (30)', 2), ('karsta (36)', 2), ('karsta (149)', 2), ('Ehkä Paimion keramiikkaa', 2), ('reikä (1)', 2), ('sormiuurteita', 2)]"
+AADA Bronze Age.xlsx,BA pottery,[blank 34],,34,,861,0,[]
+AADA Bronze Age.xlsx,BA pottery,[blank 35],,35,,861,0,[]
+AADA Bronze Age.xlsx,BA pottery,Photo ID,Photo ID,36,str,0,694,"[('KM 14830_1-1717', 6), ('KM 7620_1-145', 4), ('KM 14504_1-536', 4), ('KM 14831_1-2055', 4), ('KM 18322_1-1050', 4), ('KM 30724_1-667', 4), ('KM 7619_18-21', 3), ('KM 9390_1-266', 3), ('KM 14829_1-500', 3), ('KM 14841_1-54', 3)]"
+AADA Bronze Age.xlsx,BA stone tools,Phase,Phase,1,str,0,1,"[('BA', 329)]"
+AADA Bronze Age.xlsx,BA stone tools,Site id,Site id,2,str,0,217,"[('890010001', 32), ('148010040', 18), ('47010076', 9), ('777010025', 6), ('494010040', 6), ('777010103', 6), ('777010085', 5), ('777010053', 4), ('564010051', 4), ('1000001286', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,Municipality,Municipality,3,str,1,113,"[('Suomussalmi', 45), ('Utsjoki', 37), ('Inari', 35), ('Enontekiö', 20), ('Kuopio', 8), ('Salo', 7), ('Rovaniemi', 7), ('Kemijärvi', 7), ('Muhos', 6), ('Oulu', 6)]"
+AADA Bronze Age.xlsx,BA stone tools,Site name,Site name,4,str,13,203,"[('Ala-Jalve', 32), ('Lahdenmäki', 18), ('Proksinkenttä', 9), ('Kalmosärkkä', 6), ('Halosentörmä', 6), ('TB:n ranta', 6), ('Jalonniemi', 5), ('Tormuan särkkä', 4), ('Hangaskangas', 4), ('Björkholmen 1', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,Collection,Collection,5,str,0,7,"[('KM', 302), ('SatM', 9), ('KHMESIE', 7), ('TYA', 4), ('ÅM', 3), ('Per', 2), ('TMM', 2)]"
+AADA Bronze Age.xlsx,BA stone tools,Main number,Main number,6,int,0,247,"[('14897', 14), ('22488', 13), ('22897', 9), ('22841', 8), ('18322', 4), ('23808', 4), ('31379', 4), ('32797', 4), ('38894', 4), ('3147', 3)]"
+AADA Bronze Age.xlsx,BA stone tools,Subnumber,Subnumber,7,int,97,113,"[('1', 43), ('2', 20), ('3', 18), ('7', 6), ('4', 6), ('10', 5), ('5', 5), ('14', 5), ('8', 4), ('29', 3)]"
+AADA Bronze Age.xlsx,BA stone tools,p,p,8,int,3,216,"[('7777280', 32), ('7641050', 18), ('7593361', 9), ('7237045', 6), ('7200150', 6), ('7199396', 6), ('7200199', 5), ('7245553', 4), ('7200515', 4), ('6650540', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,i,i,9,int,3,216,"[('3527000', 32), ('3553630', 18), ('3363136', 9), ('3614621', 6), ('3442850', 6), ('3592010', 6), ('3591001', 5), ('3615819', 4), ('3442572', 4), ('3302770', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,z,z,10,"float, int",81,83,"[('199', 37), ('45', 34), ('125', 18), ('288', 13), ('20', 8), ('32.5', 8), ('80', 6), ('120', 5), ('115', 4), ('201', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,m1,m1,11,bool,0,1,"[('False', 329)]"
+AADA Bronze Age.xlsx,BA stone tools,m2,m2,12,bool,0,1,"[('False', 329)]"
+AADA Bronze Age.xlsx,BA stone tools,m3,m3,13,bool,0,1,"[('False', 329)]"
+AADA Bronze Age.xlsx,BA stone tools,n1,n1,14,bool,0,1,"[('False', 329)]"
+AADA Bronze Age.xlsx,BA stone tools,n2,n2,15,bool,0,1,"[('False', 329)]"
+AADA Bronze Age.xlsx,BA stone tools,n3,n3,16,bool,0,2,"[('False', 325), ('True', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,n4,n4,17,bool,0,2,"[('True', 224), ('False', 105)]"
+AADA Bronze Age.xlsx,BA stone tools,p1,p1,18,bool,0,2,"[('True', 262), ('False', 67)]"
+AADA Bronze Age.xlsx,BA stone tools,p2,p2,19,bool,0,2,"[('True', 326), ('False', 3)]"
+AADA Bronze Age.xlsx,BA stone tools,r1,r1,20,bool,0,2,"[('False', 327), ('True', 2)]"
+AADA Bronze Age.xlsx,BA stone tools,r2,r2,21,bool,0,2,"[('False', 327), ('True', 2)]"
+AADA Bronze Age.xlsx,BA stone tools,Ajoitusperuste,Ajoitusperuste,22,str,293,6,"[('tyyppi', 21), ('konteksti, 14C', 9), ('Kivikautinen', 3), ('typologia', 1), ('pronssiteknologian kehitys alueella', 1), ('tyyppi (Hesjedal et al 1996:168)', 1)]"
+AADA Bronze Age.xlsx,BA stone tools,Category,Category,23,str,0,1,"[('Stone artefacts', 329)]"
+AADA Bronze Age.xlsx,BA stone tools,Type,Type,24,str,0,4,"[('Stone arrowhead', 216), ('Stone shaft-hole axe', 78), ('Stone cast', 27), ('Stone spearhead', 8)]"
+AADA Bronze Age.xlsx,BA stone tools,Subtype,Subtype,25,str,0,6,"[('Even-based arrowhead', 216), ('Rhombus shaft-hole axe', 78), ('Stone cast', 18), ('Ananjino axe cast', 8), ('Even-based spearhead', 8), ('Mälar axe cast', 1)]"
+AADA Bronze Age.xlsx,BA stone tools,Subtype 2,Subtype 2,26,str,27,19,"[('Even-based quartzite arrowhead', 80), ('Even-based quartz arrowhead', 70), ('Even-based flint arrowhead', 49), ('Rhombus shaft-hole axe', 24), ('Rhombus shaft-hole axe with sharp edges', 15), ('Rhombus shaft-hole axe, A-type', 14), ('Even-based slate arrowhead', 10), ('Rhombus shaft-hole axe, hexagonal', 8), ('Even-based quartzite spearhead', 6), ('Rhombus shaft-hole axe, pentagonal', 5)]"
+AADA Bronze Age.xlsx,BA stone tools,Subtype (Finnish),Subtype (Finnish),27,str,0,25,"[('Kvartsiittinuolenkärki, tasakantainen', 78), ('Kvartsinuolenkärki, tasakantainen', 70), ('Piinuolenkärki, tasakantainen', 47), ('Rombikirves', 24), ('Valinmuotti', 17), ('Rombikirves, teräväsärmäinen', 15), ('Rombikirves, A-tyyppi', 14), ('Liuskenuolenkärki, tasakantainen', 10), ('Valinmuotti, Ananjinon kirves', 8), ('Rombikirves, kuusikulmainen', 8)]"
+AADA Bronze Age.xlsx,BA stone tools,Certainty,Certainty,28,int,1,4,"[('1', 255), ('2', 64), ('3', 5), ('0', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,Subtype 2 (Finnish),Subtype 2 (Finnish),29,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,Integrity,Integrity,30,bool,0,2,"[('False', 244), ('True', 85)]"
+AADA Bronze Age.xlsx,BA stone tools,Main temper (Finnish),Main temper (Finnish),31,str,17,25,"[('kvartsiitti', 84), ('kvartsi', 67), ('pii', 51), ('diabaasi', 25), ('porfyyri', 24), ('vuolukivi', 19), ('musta liuske', 4), ('harmaa kivilaji', 4), ('sertti', 4), ('kiilleliuske', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,Length (mm),Length (mm),32,int,131,103,"[('0', 8), ('33', 7), ('63', 7), ('35', 5), ('52', 5), ('30', 5), ('48', 4), ('44', 4), ('27', 4), ('55', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,Width (mm),Width (mm),33,int,130,52,"[('18', 21), ('16', 16), ('17', 16), ('19', 11), ('20', 10), ('15', 10), ('0', 8), ('22', 7), ('21', 6), ('55', 5)]"
+AADA Bronze Age.xlsx,BA stone tools,Thickness (mm),Thickness (mm),34,int,132,42,"[('7', 36), ('6', 29), ('8', 21), ('5', 20), ('4', 10), ('0', 8), ('35', 6), ('40', 4), ('42', 4), ('9', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,Fragment length (mm),Fragment length (mm),35,int,188,62,"[('0', 9), ('19', 6), ('26', 6), ('38', 5), ('21', 5), ('22', 5), ('20', 5), ('16', 5), ('60', 4), ('15', 4)]"
+AADA Bronze Age.xlsx,BA stone tools,Fragment width (mm),Fragment width (mm),36,int,190,43,"[('15', 13), ('18', 13), ('0', 9), ('17', 9), ('16', 8), ('13', 8), ('19', 7), ('20', 6), ('14', 5), ('22', 5)]"
+AADA Bronze Age.xlsx,BA stone tools,Fragment thickness (mm),Fragment thickness (mm),37,int,190,33,"[('5', 24), ('6', 23), ('4', 15), ('7', 15), ('0', 9), ('8', 9), ('13', 4), ('9', 4), ('17', 3), ('40', 3)]"
+AADA Bronze Age.xlsx,BA stone tools,Other notes (Finnish),Other notes (Finnish),38,str,177,73,"[('kantakatkelma', 38), ('Kantakatkelma', 20), ('keskikatkelma', 5), ('kärkikatkelma', 4), ('ruodollinen', 4), ('Löydetty röykkiöstä, yhdessä kolmen muun tasakantaisen piinuolenkärjen ja lukuisten kvartsi-iskosten kanssa.', 4), ('Voi myös olla yksinkertainen reikäkirves.', 3), ('Lapinrauniolöytö.', 3), ('koverakantainen', 2), ('kärki poikki', 2)]"
+AADA Bronze Age.xlsx,BA stone tools,[blank 39],,39,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,[blank 40],,40,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,[blank 41],,41,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,[blank 42],,42,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,[blank 43],,43,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,[blank 44],,44,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,[blank 45],,45,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,[blank 46],,46,,329,0,[]
+AADA Bronze Age.xlsx,BA stone tools,Photoal ID,Photoal ID,47,str,0,328,"[('KM 3078_8', 2), ('KHMESIE 2612', 1), ('KHMESIE 3478', 1), ('KHMESIE 4391', 1), ('KHMESIE 5844', 1), ('KHMESIE 6165', 1), ('KHMESIE 6251_1', 1), ('KHMESIE 6509', 1), ('KM 78', 1), ('KM 1693', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Phase,Phase,1,str,0,1,"[('BA', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Site id,Site id,2,str,0,6,"[('79010001', 4), ('167010003', 4), ('531010035', 3), ('785010011', 2), ('785010009', 1), ('uusi 8131', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Municipality,Municipality,3,str,0,5,"[('Harjavalta', 4), ('Joensuu', 4), ('Vaala', 3), ('Nakkila', 3), ('Pori', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Site name,Site name,4,str,0,6,"[('Kaunismäki A ja B', 4), ('Varaslampi', 4), ('Rieskaronmäki', 3), ('Nimisjärvi Järventaka', 2), ('Nimisjärvi Uusitalo', 1), ('Karhijärvi', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Collection,Collection,5,str,0,2,"[('KM', 11), ('SatM', 4)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Main number,Main number,6,int,0,6,"[('11594', 4), ('19471', 4), ('16454', 3), ('7619', 2), ('4080', 1), ('17363', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Subnumber,Subnumber,7,int,3,12,"[('32', 1), ('79', 1), ('83', 1), ('184', 1), ('185', 1), ('568', 1), ('569', 1), ('570', 1), ('1050', 1), ('22', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,[blank 8],,8,,15,0,[]
+AADA Bronze Age.xlsx,BA clay artefacts,p,p,9,int,0,6,"[('6809580', 4), ('6947124', 4), ('6822255', 3), ('7158350', 2), ('7157980', 1), ('6838129', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,i,i,10,int,0,6,"[('3233211', 4), ('3643495', 4), ('3235817', 3), ('3490210', 2), ('3490120', 1), ('3262563', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,z,z,11,int,1,3,"[('30', 7), ('80', 4), ('123', 3)]"
+AADA Bronze Age.xlsx,BA clay artefacts,m1,m1,12,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,m2,m2,13,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,m3,m3,14,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,n1,n1,15,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,n2,n2,16,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,n3,n3,17,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,n4,n4,18,bool,0,2,"[('False', 11), ('True', 4)]"
+AADA Bronze Age.xlsx,BA clay artefacts,p1,p1,19,bool,0,1,"[('True', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,p2,p2,20,bool,0,1,"[('True', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,r1,r1,21,bool,0,2,"[('False', 8), ('True', 7)]"
+AADA Bronze Age.xlsx,BA clay artefacts,r2,r2,22,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Category,Category,23,str,0,1,"[('Clay artefacts', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Type,Type,24,str,0,2,"[('Clay cast', 8), ('Crucible fragment', 7)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Subtype,Subtype,25,str,0,2,"[('Clay cast', 8), ('Crucible fragment', 7)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Subtype (Finnish),Subtype (Finnish),26,str,0,3,"[('Valinmuotti', 8), ('Sulatusupokkaan katkelma', 6), ('Upokas', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Certainty,Certainty,27,int,1,3,"[('1', 8), ('2', 5), ('0', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Integrity,Integrity,28,bool,0,1,"[('False', 15)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Length (mm),Length (mm),29,int,14,1,"[('85', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Width (mm),Width (mm),30,int,14,1,"[('70', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Thickness (mm),Thickness (mm),31,int,14,1,"[('45', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Fragment length (mm),Fragment length (mm),32,int,3,10,"[('36', 2), ('38', 2), ('30', 1), ('47', 1), ('76', 1), ('27', 1), ('56', 1), ('62', 1), ('51', 1), ('23', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Fragment width (mm),Fragment width (mm),33,int,3,11,"[('27', 2), ('32', 1), ('35', 1), ('43', 1), ('22', 1), ('45', 1), ('30', 1), ('40', 1), ('29', 1), ('14', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Fragment thickness (mm),Fragment thickness (mm),34,int,3,9,"[('14', 2), ('12', 2), ('11', 2), ('18', 1), ('21', 1), ('22', 1), ('17', 1), ('23', 1), ('29', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,Other notes (Finnish),Other notes (Finnish),35,str,6,6,"[('0', 4), ('Matti Huurre 16.10.1990', 1), ('""Verlorene gussform"", luultavasti fordeerattua kaularengasta varten', 1), ('""Verlorene gussform"", luultavasti fordeerattua kaularengasta varten, useita paloja', 1), ('kuonaantunut, loivat painaumat', 1), ('kuonaantunut, pala numerosta 184?', 1)]"
+AADA Bronze Age.xlsx,BA clay artefacts,[blank 36],,36,,15,0,[]
+AADA Bronze Age.xlsx,BA clay artefacts,Photo ID,Photo ID,37,str,0,15,"[('KM 4080', 1), ('KM 7619_32', 1), ('KM 7619', 1), ('KM 11594_79', 1), ('KM 11594_83', 1), ('KM 11594_184', 1), ('KM 11594_185', 1), ('KM 19471_568', 1), ('KM 19471_569', 1), ('KM 19471_570', 1)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Phase,Phase,1,str,0,1,"[('BA', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Site id,Site id,2,str,0,122,"[('148010049', 9), ('1000010308', 9), ('531010035', 7), ('50010032', 5), ('1000000414', 4), ('297010010', 3), ('uusi 7083', 3), ('1000005674', 2), ('399010042', 2), ('1000010309', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Municipality,Municipality,3,str,0,61,"[('Eura', 15), ('Salo', 14), ('Kokemäki', 14), ('Nakkila', 13), ('Inari', 10), ('Kemiönsaari', 7), ('Raasepori', 7), ('Paimio', 6), ('Porvoo', 5), ('Kuopio', 4)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Site name,Site name,4,str,10,112,"[('Lusmasaari', 9), ('Rantala', 9), ('Rieskaronmäki', 7), ('Luistari', 5), ('Vajukoski', 4), ('Kuusikkolahdenniemi', 3), ('Panelia', 3), ('Tapaninkylä', 2), ('Alatalo/Jätinhaudanmaa', 2), ('Nappari', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Collection,Collection,5,str,0,5,"[('KM', 149), ('SatM', 12), ('KHMESIE', 3), ('TMM', 2), ('SHH', 1)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Main number,Main number,6,int,1,127,"[('8724', 9), ('10732', 9), ('4740', 4), ('17102', 4), ('6154', 3), ('2476', 3), ('16454', 3), ('72', 2), ('2791', 2), ('3502', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Subnumber,Subnumber,7,int,82,27,"[('1', 31), ('2', 15), ('4', 4), ('3', 3), ('5', 3), ('7', 3), ('8', 3), ('10', 2), ('12', 2), ('6', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 8],,8,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,p,p,9,int,1,121,"[('7643760', 9), ('6804098', 9), ('6822255', 7), ('6787882', 5), ('7511900', 4), ('6982320', 3), ('6800896', 3), ('6684987', 2), ('6986858', 2), ('6802918', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,i,i,10,int,1,121,"[('3545670', 9), ('3251003', 9), ('3235817', 7), ('3238661', 5), ('3491960', 4), ('3541460', 3), ('3230378', 3), ('3388664', 2), ('3244395', 2), ('3253125', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,z,z,11,"float, int",72,35,"[('30', 12), ('118', 9), ('41.5', 9), ('25', 7), ('38', 7), ('20', 5), ('85', 4), ('35', 4), ('40', 4), ('196', 4)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,m1,m1,12,bool,0,1,"[('False', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,m2,m2,13,bool,0,1,"[('False', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,m3,m3,14,bool,0,1,"[('False', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,n1,n1,15,bool,0,1,"[('False', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,n2,n2,16,bool,0,1,"[('False', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,n3,n3,17,bool,0,1,"[('False', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,n4,n4,18,bool,0,2,"[('False', 166), ('True', 1)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,p1,p1,19,bool,0,2,"[('False', 88), ('True', 79)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,p2,p2,20,bool,0,2,"[('True', 102), ('False', 65)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,r1,r1,21,bool,0,2,"[('False', 164), ('True', 3)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,r2,r2,22,bool,0,1,"[('False', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Category,Category,23,str,0,1,"[('Bronze artefacts', 167)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Type,Type,24,str,0,13,"[('Bronze axe', 64), ('Bronze hygiene accessory', 16), ('Bronze sword', 15), ('Other bronze artefact', 14), ('Bronze spearhead', 12), ('Bronze brooch', 11), ('Bronze neck ring', 8), ('Bronze button', 7), ('Bronze dagger', 7), ('Bronze knife', 6)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Subtype,Subtype,25,str,0,59,"[('Palstave', 21), ('Scandinavian socketed axe', 10), ('Bronze razor', 9), ('Mälar bronze age', 7), ('Scandinavian spiral bronze neck ring', 7), ('Maaninka bronze axe', 7), ('Bronze double button', 6), ('Seima bronze axe', 6), ('Scandinavian tanged sword', 6), ('Bronze knob', 5)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Subtype (Finnish),Subtype (Finnish),26,str,0,61,"[('Olkakirves', 21), ('Skandinaavinen putkikirves', 10), ('Partaveitsi, karkeatekoinen', 9), ('Kierteinen kaularengas, skandinaavinen', 7), ('Maaningan kirves', 7), ('Kaksoisnappi', 6), ('Mälarin kirves', 6), ('Kaitaruotomiekka, skandinaavinen', 6), ('Seiman kirves', 5), ('Pronssikupura', 5)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Integrity,Integrity,27,bool,0,2,"[('True', 94), ('False', 73)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Length (mm),Length (mm),28,int,42,85,"[('0', 11), ('58', 4), ('101', 3), ('105', 3), ('80', 3), ('65', 3), ('61', 3), ('118', 3), ('151', 3), ('18', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Width (mm),Width (mm),29,int,45,49,"[('0', 13), ('41', 7), ('45', 6), ('38', 6), ('39', 5), ('56', 5), ('36', 4), ('44', 4), ('42', 4), ('21', 3)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Thickness (mm),Thickness (mm),30,int,53,36,"[('0', 13), ('1', 7), ('3', 7), ('23', 6), ('28', 6), ('5', 5), ('25', 5), ('26', 5), ('31', 5), ('20', 5)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Fragment length (mm),Fragment length (mm),31,int,98,36,"[('0', 27), ('52', 3), ('17', 2), ('63', 2), ('143', 2), ('48', 2), ('68', 2), ('338', 1), ('156', 1), ('170', 1)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Fragment width (mm),Fragment width (mm),32,int,96,28,"[('0', 28), ('33', 4), ('39', 3), ('10', 3), ('27', 3), ('17', 2), ('28', 2), ('34', 2), ('21', 2), ('26', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Fragment thickness (mm),Fragment thickness (mm),33,int,97,23,"[('0', 26), ('1', 8), ('2', 5), ('25', 4), ('5', 3), ('3', 3), ('6', 2), ('4', 2), ('7', 2), ('21', 2)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Mon1,Mon1,34,bool,0,2,"[('False', 155), ('True', 12)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Mon2,Mon2,35,bool,0,2,"[('False', 127), ('True', 40)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Mon3,Mon3,36,bool,0,2,"[('False', 124), ('True', 43)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Mon4,Mon4,37,bool,0,2,"[('False', 125), ('True', 42)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Mon5,Mon5,38,bool,0,2,"[('False', 113), ('True', 54)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Mon6,Mon6,39,bool,0,2,"[('False', 132), ('True', 35)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,Other notes (Finnish),Other notes (Finnish),40,str,62,100,"[('Ajoittuvat esiroomalaiselle rautakaudellealaiselle rautakaudelle, eivät pronssikaudelle.', 3), ('Kirveet lähes identtiset', 2), ('Pääluettelossa saatettu sekoittaa tieto siitä kumpi on alkuperäinen kirves ja kumpi messinkikopio toisesta kirveestä.', 2), ('Hiidenkiauslöytö, röykkiöstä löytyneestä palaneest luusta AMS-ajoitus Hela-896: 2835+/-45', 2), ('--pronssi--pituus: 18,0 mm, leveys: 5,0 mm', 1), ('Esine leikattu 1 mm paksuisesta pronssilevystä. --pronssi--pituus: 89,0 mm, leveys, suurin: 21,0 mm, paksuus: 0,5 mm', 1), ('--pronssi--', 1), ('Katkennut kahvasta. Terän leveys 30 mm', 1), ('Hiidenkiuaslöytö. Samasta röykkiöstä palanutta luuta.', 1), ('Terän leveys 40 mm, paksuus 6 mm.', 1)]"
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 41],,41,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 42],,42,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 43],,43,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 44],,44,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 45],,45,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 46],,46,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 47],,47,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 48],,48,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 49],,49,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 50],,50,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 51],,51,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 52],,52,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 53],,53,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 54],,54,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 55],,55,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 56],,56,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 57],,57,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,[blank 58],,58,,167,0,[]
+AADA Bronze Age.xlsx,BA bronze artefacts,Photo ID,Photo ID,59,str,0,160,"[('KHMESIE 6154', 3), ('KM 2476', 3), ('KM 72_1', 2), ('KM 3502', 2), ('KM 10732_1', 2), ('KM 81', 1), ('KM 703', 1), ('KM 714', 1), ('KM 800', 1), ('KM 1108_1', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Phase,Phase,1,str,0,1,"[('BA', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Site id,Site id,2,str,0,3,"[('564010051', 68), ('x683', 2), ('423010011', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Municipality,Municipality,3,str,0,3,"[('Oulu', 68), ('Hattula', 2), ('Lieto', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Site name,Site name,4,str,0,3,"[('Hangaskangas', 68), ('Lahdentaka', 2), ('Kotokallio', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Collection,Collection,5,str,0,1,"[('KM', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Main number,Main number,6,int,0,3,"[('31379', 68), ('14534', 2), ('16731', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Subnumber,Subnumber,7,int,4,68,"[('4', 1), ('9', 1), ('12', 1), ('13', 1), ('19', 1), ('24', 1), ('26', 1), ('29', 1), ('31', 1), ('40', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 8],,8,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,p,p,9,int,0,3,"[('7200515', 68), ('6782686', 2), ('6716270', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,i,i,10,int,0,3,"[('3442572', 68), ('3356094', 2), ('3245661', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,z,z,11,int,2,2,"[('39', 68), ('45', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,m1,m1,12,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,m2,m2,13,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,m3,m3,14,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,n1,n1,15,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,n2,n2,16,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,n3,n3,17,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,n4,n4,18,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,p1,p1,19,bool,0,2,"[('True', 68), ('False', 4)]"
+AADA Bronze Age.xlsx,BA bone artefacts,p2,p2,20,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,r1,r1,21,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,r2,r2,22,bool,0,1,"[('False', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Category,Category,23,str,0,1,"[('Bone artefacts', 72)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Type,Type,24,str,0,4,"[('Bone arrowhead', 39), ('Other bone artefact', 30), ('Bone artefact', 2), ('Bone knife', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Subtype,Subtype,25,str,0,3,"[('Bone arrowhead', 40), ('Other bone artefact', 30), ('Bone knife', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Subtype (Finnish),Subtype (Finnish),26,str,0,3,"[('Luunuolenkärki', 40), ('Luuesineen katkelma', 30), ('Luuveitsi', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Certainty,Certainty,27,int,0,2,"[('1', 67), ('2', 5)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Integrity,Integrity,28,bool,0,2,"[('False', 70), ('True', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Length,Length,29,int,66,5,"[('55', 2), ('136', 1), ('99', 1), ('79', 1), ('65', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Width (mm),Width (mm),30,int,66,3,"[('11', 4), ('9', 1), ('12', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Thickness (mm),Thickness (mm),31,int,66,2,"[('4', 5), ('5', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Fragment length (mm),Fragment length (mm),32,int,29,31,"[('58', 3), ('45', 3), ('397', 2), ('20', 2), ('43', 2), ('31', 2), ('38', 2), ('22', 2), ('29', 2), ('15', 2)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Fragment width (mm),Fragment width (mm),33,int,36,14,"[('8', 6), ('6', 6), ('9', 5), ('13', 4), ('48', 2), ('11', 2), ('10', 2), ('7', 2), ('5', 2), ('14', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Fragment thickness (mm),Fragment thickness (mm),34,int,31,7,"[('4', 14), ('3', 12), ('5', 7), ('6', 4), ('22', 2), ('7', 1), ('2', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,Other notes (Finnish),Other notes (Finnish),35,str,39,8,"[('kantakatkelma', 11), ('kärkikatkelma', 8), ('Reijitetty luuesine', 5), ('Löydetty hiekkamaasta. Pronssikautisuus kunnon perusteella hyvin kyseenalainen.', 2), ('Palanut. Liimattu yhteen neljästä osasta. Kärki puuttuu. ""Kokoelmalaatikkoon kirjoitettu ""Luutikari?""', 2), ('siksak-koristelua', 2), ('siksak- ja uurreviivakoristelua', 2), ('reijitetty esine', 1)]"
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 36],,36,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 37],,37,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 38],,38,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 39],,39,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 40],,40,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 41],,41,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 42],,42,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 43],,43,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 44],,44,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,[blank 45],,45,,72,0,[]
+AADA Bronze Age.xlsx,BA bone artefacts,Photo ID,Photo ID,46,str,0,70,"[('KM 14534', 2), ('KM 16731', 2), ('KM 31379_4', 1), ('KM 31379_9', 1), ('KM 31379_12', 1), ('KM 31379_13', 1), ('KM 31379_19', 1), ('KM 31379_24', 1), ('KM 31379_26', 1), ('KM 31379_29', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Phase,Phase,1,str,0,1,"[('BA', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Site id,Site id,2,str,0,2,"[('849010009', 1), ('uusi 1880', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Municipality,Municipality,3,str,0,2,"[('Toholampi', 1), ('Paimio', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Site name,Site name,4,str,0,2,"[('Nurmela/Riihimäki', 1), ('Sähköyhtiöntie 4', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Collection,Collection,5,str,0,1,"[('KM', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Main number,Main number,6,int,0,2,"[('2678', 1), ('37946', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Subnumber,Subnumber,7,int,1,1,"[('567', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 8],,8,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,p,p,9,int,0,2,"[('7076704', 1), ('6713714', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,i,i,10,int,0,2,"[('3365179', 1), ('3262699', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,z,z,11,int,0,2,"[('92', 1), ('15', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,m1,m1,12,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,m2,m2,13,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,m3,m3,14,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,n1,n1,15,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,n2,n2,16,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,n3,n3,17,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,n4,n4,18,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,p1,p1,19,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,p2,p2,20,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,r1,r1,21,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,r2,r2,22,bool,0,1,"[('False', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Category,Category,23,str,0,1,"[('Wooden artefacts', 2)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Type,Type,24,str,0,2,"[('Wooden spoon', 1), ('Shaft of an axe', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Subtype,Subtype,25,str,0,2,"[('Wooden spoon', 1), ('Shaft of an axe', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Subtype (Finnish),Subtype (Finnish),26,str,0,2,"[('Puulusikka', 1), ('Esimaaningan kirveen varren katkelma', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,Other notes (Finnish),Other notes (Finnish),27,str,0,2,"[('Ua-18767: 2455+/-60 BP, 765-410 calBCE. Puulji mänty (Pinus silvestris)', 1), ('Löydetty pronssikirveen putkesta in situ. Julkaisematon radiohiiliajoitus (Asplund et al. in press) n. 1620-1420 calBCE', 1)]"
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 28],,28,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 29],,29,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 30],,30,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 31],,31,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 32],,32,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 33],,33,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 34],,34,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 35],,35,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 36],,36,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 37],,37,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 38],,38,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,[blank 39],,39,,2,0,[]
+AADA Bronze Age.xlsx,BA wooden artefacts,Photo ID,Photo ID,40,str,0,2,"[('KM 2678_567', 1), ('KM 37946', 1)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Phase,Phase,1,str,0,1,"[('BA', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Site id,Site id,2,str,0,2,"[('Sa 20.11', 20), ('Kö 6.16', 8)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Municipality,Municipality,3,str,0,2,"[('Saltvik', 20), ('Kökar', 8)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Site name,Site name,4,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,Collection,Collection,5,str,0,1,"[('ÅM', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Main number,Main number,6,int,0,3,"[('225', 19), ('200', 8), ('466', 1)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Subnumber,Subnumber,7,int,0,28,"[('287', 1), ('290', 1), ('319', 1), ('349', 1), ('368', 1), ('396', 1), ('459', 1), ('479', 1), ('12', 1), ('32', 1)]"
+AADA Bronze Age.xlsx,BA birch bark tar,[blank 8],,8,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,p,p,9,int,0,2,"[('6708778', 20), ('6662169', 8)]"
+AADA Bronze Age.xlsx,BA birch bark tar,i,i,10,int,0,2,"[('3122759', 20), ('3158475', 8)]"
+AADA Bronze Age.xlsx,BA birch bark tar,z,z,11,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,m1,m1,12,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,m2,m2,13,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,m3,m3,14,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,n1,n1,15,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,n2,n2,16,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,n3,n3,17,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,n4,n4,18,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,p1,p1,19,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,p2,p2,20,bool,0,1,"[('True', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,r1,r1,21,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,r2,r2,22,bool,0,1,"[('False', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Category,Category,23,str,0,1,"[('Birch bark tar', 28)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Type,Type,24,str,0,3,"[('Caulking pitch', 14), ('Chewing pitch', 9), ('Birch bark tar piece', 5)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Subtype,Subtype,25,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,Subtype (Finnish),Subtype (Finnish),26,str,0,3,"[('Hartsitiiviste', 14), ('Purupihka', 9), ('Koivutervaa', 5)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Certainty,Certainty,27,int,1,2,"[('1', 16), ('2', 11)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Integrity,Integrity,28,bool,0,2,"[('False', 25), ('True', 3)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Length (mm),Length (mm),29,int,24,4,"[('24', 1), ('17', 1), ('30', 1), ('15', 1)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Width (mm),Width (mm),30,int,24,3,"[('10', 2), ('14', 1), ('24', 1)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Thickness (mm),Thickness (mm),31,int,24,3,"[('8', 2), ('7', 1), ('17', 1)]"
+AADA Bronze Age.xlsx,BA birch bark tar,Fragment length (mm),Fragment length (mm),32,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,Fragment width (mm),Fragment width (mm),33,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,Fragment thickness (mm),Fragment thickness (mm),34,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,Other notes (Finnish),Other notes (Finnish),35,str,19,5,"[('useita kappaleita', 4), ('pallomainen kappale', 2), ('kaksi kappaletta', 1), ('mahdolliset hampaanjäljet', 1), ('pallomaisia kappaleita', 1)]"
+AADA Bronze Age.xlsx,BA birch bark tar,[blank 36],,36,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,[blank 37],,37,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,[blank 38],,38,,28,0,[]
+AADA Bronze Age.xlsx,BA birch bark tar,Photo ID,Photo ID,39,str,0,28,"[('ÅM 200_287', 1), ('ÅM 200_290', 1), ('ÅM 200_319', 1), ('ÅM 200_349', 1), ('ÅM 200_368', 1), ('ÅM 200_396', 1), ('ÅM 200_459', 1), ('ÅM 200_479', 1), ('ÅM 225_12', 1), ('ÅM 225_32', 1)]"
+AADA Bronze Age.xlsx,Periods,[blank 1],,1,str,0,11,"[('m1', 1), ('m2', 1), ('m3', 1), ('n1', 1), ('n2', 1), ('n3', 1), ('n4', 1), ('p1', 1), ('p2', 1), ('r1', 1)]"
+AADA Bronze Age.xlsx,Periods,Periods,Periods,2,str,0,11,"[('Early Mesolithic', 1), ('Middle Mesolithic', 1), ('Late Mesolithic', 1), ('Early Neolithic', 1), ('Middle Neolithic', 1), ('Late Neolithic', 1), ('Final Neolithic', 1), ('Early Bronze Age', 1), ('Late Bronze Age', 1), ('Early Iron Age', 1)]"
+AADA Bronze Age.xlsx,Periods,calBC/AD,calBC/AD,3,str,0,11,"[('8900-8200 BC', 1), ('8200-6200 BC', 1), ('6200-5100 BC', 1), ('5100-3900 BC', 1), ('3900-2900 BC', 1), ('2900-2400 BC', 1), ('2400-1900 BC', 1), ('1900-1000 BC', 1), ('1000-400 BC', 1), ('400BC-800AD', 1)]"
+AADA Bronze Age.xlsx,Periods,calBP,calBP,4,str,0,11,"[('10900-10200', 1), ('10200-8200', 1), ('8200-7100', 1), ('7100-5900', 1), ('5900-4900', 1), ('4900-4400', 1), ('4400-3900', 1), ('3900-3000', 1), ('3000-2400', 1), ('2400-1200', 1)]"
+AADA Iron Age.xlsx,IA pottery,Phase,Phase,1,str,0,1,"[('IA', 1668)]"
+AADA Iron Age.xlsx,IA pottery,Site id,Site id,2,str,0,1021,"[('400010150', 19), ('908010001', 17), ('423010001', 16), ('220010002', 15), ('734010033', 11), ('613010040', 10), ('Kaukola 18', 10), ('50010032', 10), ('680010009', 9), ('423010006', 8)]"
+AADA Iron Age.xlsx,IA pottery,Municipality,Municipality,3,str,0,140,"[('Salo', 130), ('Lieto', 77), ('Raasepori', 68), ('Turku', 66), ('Hämeenlinna', 64), ('Laitila', 55), ('Saltvik', 50), ('Sastamala', 48), ('Valkeakoski', 41), ('Eura', 40)]"
+AADA Iron Age.xlsx,IA pottery,Site name,Site name,4,str,157,888,"[('Vainionmäki', 19), ('Rapola', 17), ('Vanhalinna', 16), ('Domargård I', 15), ('Vanutehtaanmäki (1-4)', 11), ('Böle', 10), ('Kyöstälänharju', 10), ('Luistari', 10), ('Laurila', 9), ('Myllymäki', 9)]"
+AADA Iron Age.xlsx,IA pottery,Collection,Collection,5,str,0,9,"[('KM', 1284), ('TYA', 180), ('ÅM', 172), ('SatM', 22), ('TMM', 4), ('EKM', 2), ('Nyberg', 2), ('BM', 1), ('KHMESIE', 1)]"
+AADA Iron Age.xlsx,IA pottery,Main number,Main number,6,"float, int",0,1591,"[('16879', 10), ('6648', 5), ('248', 5), ('12562', 3), ('20992', 3), ('25896', 3), ('16996', 3), ('18580', 3), ('562', 3), ('658', 3)]"
+AADA Iron Age.xlsx,IA pottery,Subnumber,Subnumber,7,str,141,456,"[('1-2', 149), ('1-3', 112), ('1-4', 101), ('1-5', 68), ('1-8', 47), ('1-6', 45), ('1-7', 43), ('1-9', 27), ('1-10', 23), ('1-11', 21)]"
+AADA Iron Age.xlsx,IA pottery,p,p,8,int,5,1000,"[('6760640', 19), ('6792119', 17), ('6717351', 16), ('6663430', 15), ('6705195', 11), ('6702770', 10), ('6779166', 10), ('6787882', 10), ('6716488', 9), ('6717918', 8)]"
+AADA Iron Age.xlsx,IA pottery,i,i,9,int,5,1000,"[('3211195', 19), ('3341979', 17), ('3246141', 16), ('3312339', 15), ('3287208', 11), ('3433160', 10), ('3648664', 10), ('3238661', 10), ('3235581', 9), ('3246314', 8)]"
+AADA Iron Age.xlsx,IA pottery,z,z,10,str,338,125,"[('15', 99), ('25', 81), ('20', 72), ('85', 68), ('10', 59), ('80', 53), ('90', 46), ('35', 40), ('30', 37), ('17', 28)]"
+AADA Iron Age.xlsx,IA pottery,m1,m1,11,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,m2,m2,12,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,m3,m3,13,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,n1,n1,14,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,n2,n2,15,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,n3,n3,16,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,n4,n4,17,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,p1,p1,18,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,p2,p2,19,bool,0,1,"[('False', 1668)]"
+AADA Iron Age.xlsx,IA pottery,r1,r1,20,bool,0,2,"[('False', 1505), ('True', 163)]"
+AADA Iron Age.xlsx,IA pottery,r2,r2,21,bool,0,2,"[('True', 1505), ('False', 163)]"
+AADA Iron Age.xlsx,IA pottery,Category,Category,22,str,0,1,"[('Pottery', 1668)]"
+AADA Iron Age.xlsx,IA pottery,Type,Type,23,str,0,3,"[('Iron Age pottery', 1422), ('Morby Ware', 163), ('Carelian Ware', 83)]"
+AADA Iron Age.xlsx,IA pottery,Subtype,Subtype,24,str,0,3,"[('Iron Age pottery', 1422), ('Morby Ware', 163), ('Carelian Ware', 83)]"
+AADA Iron Age.xlsx,IA pottery,Subtype (Finnish),Subtype (Finnish),25,str,0,5,"[('rautakautinen', 1420), ('Morby', 161), ('karjalainen keramiikka', 83), ('Rautakautinen', 2), ('morby', 2)]"
+AADA Iron Age.xlsx,IA pottery,Certainty,Certainty,26,int,14,5,"[('2', 876), ('1', 704), ('3', 51), ('0', 12), ('-1', 11)]"
+AADA Iron Age.xlsx,IA pottery,Main temper (Finnish),Main temper (Finnish),27,str,370,9,"[('kivimurska', 859), ('hiekka', 427), ('sekoitteeton', 3), ('kvartsi- ja maasälpärouhe', 2), ('orgaaninen', 2), ('shamotti', 2), ('kiille, hiekka', 1), ('kiille', 1), ('kivimruska', 1)]"
+AADA Iron Age.xlsx,IA pottery,Other tempers (Finnish),Other tempers (Finnish),28,str,1618,10,"[('kivimurska', 16), ('hiekka', 10), ('orgaaninen', 7), ('shamotti', 7), ('0', 4), ('kiille', 2), ('sekoitteeton', 1), ('hiekka, orgaaninen', 1), ('orgaaninen, kiille', 1), ('hiekka, kiille', 1)]"
+AADA Iron Age.xlsx,IA pottery,Count (1-10),Count (1-10),29,bool,0,2,"[('False', 887), ('True', 781)]"
+AADA Iron Age.xlsx,IA pottery,Count (10-100),Count (10-100),30,bool,0,2,"[('False', 1260), ('True', 408)]"
+AADA Iron Age.xlsx,IA pottery,Count (>100),Count (>100),31,bool,0,2,"[('False', 1194), ('True', 474)]"
+AADA Iron Age.xlsx,IA pottery,Other notes (Finnish),Other notes (Finnish),32,str,1522,112,"[('karsta (2)', 8), ('Rautakauden kokoelmissa', 8), ('karsta (1)', 7), ('karsta', 5), ('karsta (3)', 4), ('karstaa', 3), ('kokonainen astia (1)', 2), ('karsta (11)', 2), ('pohjapala', 2), ('karsta (5)', 2)]"
+AADA Iron Age.xlsx,IA pottery detailed,Phase,Phase,1,str,0,1,"[('IA', 822)]"
+AADA Iron Age.xlsx,IA pottery detailed,Site id,Site id,2,"int, str",0,80,"[('50010032', 565), ('853010004', 27), ('979010006', 23), ('220010002', 17), ('680010008', 12), ('82010036', 11), ('1000000171', 10), ('853010016', 9), ('73010033', 9), ('912010031', 8)]"
+AADA Iron Age.xlsx,IA pottery detailed,Municipality,Municipality,3,str,0,35,"[('Eura', 570), ('Turku', 45), ('Raasepori', 25), ('Pöytyä', 23), ('Salo', 22), ('Hattula', 17), ('Raisio', 16), ('Laitila', 16), ('Hämeenlinna', 12), ('Sastamala', 8)]"
+AADA Iron Age.xlsx,IA pottery detailed,Site name,Site name,4,str,0,79,"[('Luistari', 565), ('Ristimäki I-II', 27), ('Anivehmaanmäki', 23), ('Domargård I', 17), ('Tuomala', 12), ('Myllymäki', 11), ('Kylämäki', 10), ('Kaerla Mulli', 9), ('Isoriihenmäki', 9), ('Tulonen', 8)]"
+AADA Iron Age.xlsx,IA pottery detailed,Collection,Collection,5,str,0,2,"[('KM', 821), ('HM', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Main number,Main number,6,int,0,112,"[('18000', 433), ('25480', 36), ('24740', 28), ('6746', 26), ('14196', 23), ('21634', 17), ('26695', 17), ('24388', 15), ('22346', 14), ('19000', 12)]"
+AADA Iron Age.xlsx,IA pottery detailed,Subnumber,Subnumber,7,"int, str",8,584,"[('1', 22), ('1156', 19), ('3', 12), ('2156', 12), ('1904', 11), ('2105', 11), ('2', 9), ('997', 9), ('1147', 8), ('1913', 7)]"
+AADA Iron Age.xlsx,IA pottery detailed,p,p,8,int,0,80,"[('6787882', 565), ('6715057', 27), ('6759038', 23), ('6663430', 17), ('6718440', 12), ('6788235', 11), ('6764470', 10), ('6716477', 9), ('6706469', 9), ('6821354', 8)]"
+AADA Iron Age.xlsx,IA pottery detailed,i,i,9,int,0,80,"[('3238661', 565), ('3243429', 27), ('3251588', 23), ('3312339', 17), ('3235246', 12), ('3356340', 11), ('3210650', 10), ('3240756', 9), ('3277701', 9), ('3289223', 8)]"
+AADA Iron Age.xlsx,IA pottery detailed,z,z,10,"int, str",6,45,"[('38', 565), ('20', 35), ('55', 23), ('25', 22), ('15', 22), ('82,5', 14), ('17', 12), ('42', 10), ('10', 10), ('22', 9)]"
+AADA Iron Age.xlsx,IA pottery detailed,Category,Category,11,str,0,1,"[('Pottery', 822)]"
+AADA Iron Age.xlsx,IA pottery detailed,Type,Type,12,str,0,3,"[('Iron Age pottery', 817), ('Clay daub', 3), ('Burnt clay', 2)]"
+AADA Iron Age.xlsx,IA pottery detailed,Subtype,Subtype,13,str,0,4,"[('Pottery sherd', 808), ('Pottery', 9), ('Clay daub', 3), ('Burnt clay', 2)]"
+AADA Iron Age.xlsx,IA pottery detailed,Subtype 2,Subtype 2,14,str,67,8,"[('Undecorated', 533), ('Decorated', 207), ('Morby', 7), ('Clay daub', 3), ('Burnt clay', 2), ('Dreijattu', 1), ('Sarsa-Tomitsa', 1), ('Luukonsaari', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Subtype (Finnish),Subtype (Finnish),15,str,0,5,"[('Saviastian pala', 806), ('Saviastia', 9), ('Savitiiviste', 3), ('Palanut savi', 2), ('saviastian pala', 2)]"
+AADA Iron Age.xlsx,IA pottery detailed,Certainty,Certainty,16,int,614,4,"[('1', 201), ('2', 4), ('3', 2), ('0', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Count (1-10),Count (1-10),17,bool,565,2,"[('True', 170), ('False', 87)]"
+AADA Iron Age.xlsx,IA pottery detailed,Count (10-100),Count (10-100),18,bool,565,2,"[('False', 193), ('True', 64)]"
+AADA Iron Age.xlsx,IA pottery detailed,Count (>100),Count (>100),19,bool,565,2,"[('False', 237), ('True', 20)]"
+AADA Iron Age.xlsx,IA pottery detailed,Main temper (Finnish),Main temper (Finnish),20,str,675,15,"[('kivimurska', 49), ('hiekka', 44), ('Hiekka', 22), ('Kivimurska', 14), ('kivimuru', 4), ('kvartsi', 3), ('karkeahko kivimurska', 2), ('Karkea kvartsirouhe', 2), ('Suurirakeinen kivimurska; hiekka', 1), ('Kivimurska; kivirouhe', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Other tempers (Finnish),Other tempers (Finnish),21,str,813,6,"[('hiekka', 3), ('samotti', 2), ('palanut luu', 1), ('Samotti', 1), ('Kivimurska', 1), ('asbesti', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Preroman IA,Preroman IA,22,bool,0,2,"[('False', 817), ('True', 5)]"
+AADA Iron Age.xlsx,IA pottery detailed,Early Roman IA,Early Roman IA,23,bool,0,2,"[('False', 818), ('True', 4)]"
+AADA Iron Age.xlsx,IA pottery detailed,Late Roman IA,Late Roman IA,24,bool,0,2,"[('False', 816), ('True', 6)]"
+AADA Iron Age.xlsx,IA pottery detailed,Migration period,Migration period,25,bool,0,2,"[('False', 810), ('True', 12)]"
+AADA Iron Age.xlsx,IA pottery detailed,Merovingian period,Merovingian period,26,bool,0,2,"[('False', 769), ('True', 53)]"
+AADA Iron Age.xlsx,IA pottery detailed,Viking period,Viking period,27,bool,0,2,"[('False', 700), ('True', 122)]"
+AADA Iron Age.xlsx,IA pottery detailed,Crusade period,Crusade period,28,bool,0,2,"[('False', 796), ('True', 26)]"
+AADA Iron Age.xlsx,IA pottery detailed,1100-1300,1100-1300,29,bool,0,2,"[('False', 817), ('True', 5)]"
+AADA Iron Age.xlsx,IA pottery detailed,1400-1500,1400-1500,30,bool,0,1,"[('False', 822)]"
+AADA Iron Age.xlsx,IA pottery detailed,Settlement site,Settlement site,31,bool,565,2,"[('False', 215), ('True', 42)]"
+AADA Iron Age.xlsx,IA pottery detailed,Cremation cemetery,Cremation cemetery,32,bool,565,2,"[('True', 141), ('False', 116)]"
+AADA Iron Age.xlsx,IA pottery detailed,Inhumation cemetery,Inhumation cemetery,33,bool,565,2,"[('False', 222), ('True', 35)]"
+AADA Iron Age.xlsx,IA pottery detailed,Cairn,Cairn,34,bool,565,2,"[('False', 220), ('True', 37)]"
+AADA Iron Age.xlsx,IA pottery detailed,Stray find,Stray find,35,bool,565,2,"[('False', 247), ('True', 10)]"
+AADA Iron Age.xlsx,IA pottery detailed,Hoard,Hoard,36,bool,565,1,"[('False', 257)]"
+AADA Iron Age.xlsx,IA pottery detailed,Other context,Other context,37,bool,565,2,"[('False', 241), ('True', 16)]"
+AADA Iron Age.xlsx,IA pottery detailed,Decoration,Decoration,38,bool,0,2,"[('False', 618), ('True', 204)]"
+AADA Iron Age.xlsx,IA pottery detailed,Wave motif,Wave motif,39,bool,0,2,"[('False', 784), ('True', 38)]"
+AADA Iron Age.xlsx,IA pottery detailed,Grid motif,Grid motif,40,bool,0,2,"[('False', 816), ('True', 6)]"
+AADA Iron Age.xlsx,IA pottery detailed,Cord impression,Cord impression,41,bool,0,2,"[('False', 746), ('True', 76)]"
+AADA Iron Age.xlsx,IA pottery detailed,Decoration elements (Finnish),Decoration elements (Finnish),42,str,616,145,"[('Nuorapainanne', 15), ('Nyörikoristelua', 10), ('Aaltoviiva', 9), ('Viivakoristelua', 6), ('nuorapainanne', 5), ('Ristikkoviiva', 4), ('Kolme nyöripainannetta', 4), ('Kolme laineviivaa', 4), ('Ristikkokuvio', 3), ('Koristettu osaksi kohovyöllä ja hienoilla nyöripainanteilla', 3)]"
+AADA Iron Age.xlsx,IA pottery detailed,Wall thickness 1 (mm),Wall thickness 1 (mm),43,int,655,13,"[('4', 33), ('5', 30), ('7', 26), ('8', 23), ('6', 22), ('9', 11), ('10', 10), ('12', 3), ('11', 3), ('14', 2)]"
+AADA Iron Age.xlsx,IA pottery detailed,Wall thickness 2 (mm),Wall thickness 2 (mm),44,int,748,10,"[('5', 18), ('6', 13), ('7', 13), ('8', 10), ('9', 7), ('10', 5), ('4', 3), ('13', 2), ('11', 2), ('12', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Rim thickness 1 (mm),Rim thickness 1 (mm),45,int,790,7,"[('5', 7), ('6', 7), ('4', 7), ('8', 6), ('3', 3), ('7', 1), ('11', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Rim thickness 2 (mm),Rim thickness 2 (mm),46,int,804,6,"[('4', 6), ('5', 5), ('6', 4), ('9', 1), ('8', 1), ('3', 1)]"
+AADA Iron Age.xlsx,IA pottery detailed,Other notes (Finnish),Other notes (Finnish),47,str,85,521,"[('Saviastianpala, koristelematon', 19), ('Saviastianpala, koristeeton.', 18), ('Saviastianpaloja 2 kpl, koristeettomia.', 14), ('Saviastia', 13), ('Saviastianpaloja 12 kpl, joukossa yksi naarmupintainen reunapala. Täytemaasta.', 12), ('Saviastianpaloja', 12), ('Saviastianpala', 11), ('Saviastianpaloja 11 kpl, 2 reunasta (Kt. 32/64:4).', 11), ('Saviastianpaloja 11 kpl, joista yksi reunasta. Täytemaasta.', 11), ('saviastianpaloja', 11)]"
+AADA Iron Age.xlsx,IA pottery detailed,Crust,Crust,48,bool,0,2,"[('False', 775), ('True', 47)]"
+AADA Iron Age.xlsx,IA pottery detailed,[blank 49],,49,,822,0,[]
+AADA Iron Age.xlsx,IA pottery detailed,Photo ID,Photo ID,50,str,0,729,"[('KM 18000_1156', 19), ('KM 18000_2156', 12), ('KM 18000_1904', 11), ('KM 18000_2105', 11), ('KM 18000_997', 9), ('KM 18000_1147', 7), ('KM 18000_1913', 7), ('KM 18000_1885', 5), ('KM 18000_2006', 5), ('KM 18000_1866', 4)]"
+AADA Iron Age.xlsx,IA stone tools,Phase,Phase,1,str,0,1,"[('IA', 334)]"
+AADA Iron Age.xlsx,IA stone tools,Site id,Site id,2,str,0,213,"[('uusi 8208', 28), ('uusi 8191', 24), ('uusi 8006', 18), ('uusi 8382', 9), ('uusi 8395', 7), ('kuopio134', 6), ('uusi 7985', 5), ('turku121', 4), ('uusi 8219', 4), ('uusi 7974', 4)]"
+AADA Iron Age.xlsx,IA stone tools,Municipality,Municipality,3,str,13,103,"[('Kankaanpää', 35), ('Ikaalinen', 32), ('Kokemäki', 22), ('Salo', 17), ('tuntematon', 9), ('Säkylä', 9), ('Eura', 9), ('Sastamala', 8), ('Suomi', 8), ('Raasepori', 7)]"
+AADA Iron Age.xlsx,IA stone tools,Site name,Site name,4,str,42,196,"[('?', 60), ('Paala', 6), ('Ikaalinen', 4), ('Hirvikosken kylä', 4), ('Kirkonkylä', 4), ('Riihimäki', 4), ('Kotopelto/Riihentausta', 3), ('Pirjola', 3), ('Vihteljärvi', 3), ('Hietalan kylä', 3)]"
+AADA Iron Age.xlsx,IA stone tools,Collection,Collection,5,str,0,14,"[('SatM', 144), ('KM', 129), ('KHMESIE', 15), ('Linder', 15), ('BM', 6), ('KIUR', 6), ('TMM', 5), ('Per', 4), ('TYA', 4), ('Nyberg', 2)]"
+AADA Iron Age.xlsx,IA stone tools,Main number,Main number,6,"float, int",0,227,"[('17502', 18), ('9308', 14), ('10348', 14), ('9164', 8), ('9165', 8), ('9166', 8), ('124', 6), ('21436', 6), ('9154', 5), ('10214', 5)]"
+AADA Iron Age.xlsx,IA stone tools,Subnumber,Subnumber,7,int,250,32,"[('2', 13), ('3', 13), ('1', 12), ('5', 7), ('4', 5), ('6', 3), ('43', 2), ('7', 2), ('15', 2), ('12', 2)]"
+AADA Iron Age.xlsx,IA stone tools,[blank 8],,8,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,p,p,9,int,18,206,"[('6863752', 28), ('6857492', 24), ('6803048', 19), ('7061189', 6), ('6799234', 5), ('6688045', 4), ('6866215', 4), ('6794641', 4), ('6864558', 3), ('6821980', 3)]"
+AADA Iron Age.xlsx,IA stone tools,i,i,10,int,18,207,"[('3257475', 28), ('3293013', 24), ('3250769', 19), ('3480677', 6), ('3236155', 5), ('3339371', 4), ('3290694', 4), ('3243725', 4), ('3317846', 3), ('3394289', 3)]"
+AADA Iron Age.xlsx,IA stone tools,z,z,11,"int, str",262,42,"[('80', 5), ('55', 4), ('120', 4), ('25', 4), ('20', 3), ('199', 3), ('10', 3), ('75', 3), ('60', 3), ('45', 3)]"
+AADA Iron Age.xlsx,IA stone tools,m1,m1,12,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,m2,m2,13,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,m3,m3,14,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,n1,n1,15,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,n2,n2,16,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,n3,n3,17,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,n4,n4,18,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,p1,p1,19,bool,0,1,"[('False', 334)]"
+AADA Iron Age.xlsx,IA stone tools,p2,p2,20,bool,0,2,"[('False', 333), ('True', 1)]"
+AADA Iron Age.xlsx,IA stone tools,r1,r1,21,bool,0,2,"[('False', 187), ('True', 147)]"
+AADA Iron Age.xlsx,IA stone tools,r2,r2,22,bool,0,2,"[('True', 167), ('False', 167)]"
+AADA Iron Age.xlsx,IA stone tools,Category,Category,23,str,0,1,"[('Stone artefacts', 334)]"
+AADA Iron Age.xlsx,IA stone tools,Type,Type,24,str,0,3,"[('Stone spindle whorl', 167), ('Fire-striking stone', 147), ('Grinding stone', 20)]"
+AADA Iron Age.xlsx,IA stone tools,Subtype,Subtype,25,str,20,2,"[('Spindle whorl', 167), ('Fire-striking stone', 147)]"
+AADA Iron Age.xlsx,IA stone tools,Subtype 2,Subtype 2,26,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,Subtype (Finnish),Subtype (Finnish),27,str,0,3,"[('Värttinänpyörä', 167), ('Soikea tuluskivi', 147), ('Kuutiokivi', 20)]"
+AADA Iron Age.xlsx,IA stone tools,Certainty,Certainty,28,int,20,3,"[('1', 236), ('2', 72), ('3', 6)]"
+AADA Iron Age.xlsx,IA stone tools,Subtype 2 (Finnish),Subtype 2 (Finnish),29,str,333,1,"[('Suorakaide tuluskivi', 1)]"
+AADA Iron Age.xlsx,IA stone tools,Integrity,Integrity,30,bool,0,2,"[('True', 218), ('False', 116)]"
+AADA Iron Age.xlsx,IA stone tools,Stone art (Finnish),Stone art (Finnish),31,str,35,18,"[('kvartsiitti', 93), ('kiilleliuske', 89), ('hiekkakivi', 63), ('vuolukivi', 17), ('harmaa liuske', 11), ('harmaa kivilaji', 7), ('musta liuske', 5), ('?', 2), ('kvartsi', 2), ('vaaleanruskea liuske', 2)]"
+AADA Iron Age.xlsx,IA stone tools,Length (mm),Length (mm),32,int,19,77,"[('53', 33), ('52', 20), ('67', 20), ('57', 13), ('49', 10), ('91', 10), ('89', 9), ('50', 8), ('83', 7), ('86', 7)]"
+AADA Iron Age.xlsx,IA stone tools,Width (mm),Width (mm),33,int,19,41,"[('53', 31), ('52', 28), ('45', 20), ('43', 18), ('66', 18), ('57', 17), ('48', 14), ('41', 14), ('51', 14), ('50', 11)]"
+AADA Iron Age.xlsx,IA stone tools,Thickness (mm),Thickness (mm),34,int,23,45,"[('10', 51), ('12', 23), ('62', 18), ('30', 16), ('26', 13), ('28', 13), ('13', 12), ('8', 12), ('9', 12), ('31', 10)]"
+AADA Iron Age.xlsx,IA stone tools,Fragment length (mm),Fragment length (mm),35,int,294,13,"[('0', 26), ('47', 2), ('51', 2), ('45', 1), ('46', 1), ('55', 1), ('64', 1), ('61', 1), ('39', 1), ('43', 1)]"
+AADA Iron Age.xlsx,IA stone tools,Fragment width (mm),Fragment width (mm),36,int,294,13,"[('0', 26), ('29', 2), ('51', 2), ('39', 1), ('40', 1), ('24', 1), ('43', 1), ('33', 1), ('20', 1), ('26', 1)]"
+AADA Iron Age.xlsx,IA stone tools,Fragment thickness (mm),Fragment thickness (mm),37,int,294,13,"[('0', 26), ('6', 2), ('13', 2), ('10', 1), ('27', 1), ('17', 1), ('26', 1), ('25', 1), ('11', 1), ('8', 1)]"
+AADA Iron Age.xlsx,IA stone tools,Other notes (Finnish),Other notes (Finnish),38,str,305,23,"[('tiedot kortista', 4), ('OK 2010', 3), ('nähty kortti Satakunnan museossa', 2), ('Epäsymmetrinen. Toiselle puolelle porattu reiän viereen pieni, matala kuoppa.', 1), ('Epäsymmetrinen ja osin hiomaton.', 1), ('Molemmille lappeilel porattu koristeeksi matalia kuopanteita. Reiän läpimitta 7 mm.', 1), ('Epäsymmetrinen. ""Toisella lappeella jälkiä reiän ympillä suuremman reiän poraamisesta (tekele?"".', 1), ('Reiän läpimitta jopa 19 mm. Sen ympärilel porattu neljä pientä reikää epätasaisiin välein. Reunassa tehty lovi.', 1), ('Reiän läpimitta 15 mm. Reunoissa tiheässä epäsäännöllisin välein tehtyjä lovia. Yhdelle lappeelle uurrettu rengas reiän ympärille ja lisäksi V-kirjain sekä viivoja.', 1), ('Lappeille uurrettu numroita ja kirjaimia.', 1)]"
+AADA Iron Age.xlsx,IA stone tools,[blank 39],,39,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 40],,40,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 41],,41,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 42],,42,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 43],,43,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 44],,44,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 45],,45,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 46],,46,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 47],,47,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 48],,48,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 49],,49,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 50],,50,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 51],,51,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 52],,52,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 53],,53,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,[blank 54],,54,,334,0,[]
+AADA Iron Age.xlsx,IA stone tools,Photo ID,Photo ID,55,str,0,244,"[('SatM 17502', 18), ('SatM 9308', 14), ('SatM 10348', 14), ('SatM 9164', 8), ('SatM 9165', 8), ('SatM 9166', 8), ('SatM 10214', 5), ('SatM 9154', 4), ('SatM 9299', 4), ('KM 31454_3', 3)]"
+AADA Iron Age.xlsx,IA clay,Phase,Phase,1,str,0,1,"[('IA', 195)]"
+AADA Iron Age.xlsx,IA clay,Site id,Site id,2,str,0,30,"[('220010002', 44), ('680010008', 36), ('82010036', 26), ('853010016', 16), ('635010007', 13), ('895010035', 8), ('109010030', 4), ('165010069', 4), ('944010077', 4), ('1000000179', 2)]"
+AADA Iron Age.xlsx,IA clay,Municipality,Municipality,3,str,0,18,"[('Raasepori', 46), ('Raisio', 38), ('Hattula', 29), ('Turku', 22), ('Pälkäne', 13), ('Hämeenlinna', 10), ('Uusikaupunki', 8), ('Janakkala', 6), ('Laitila', 4), ('Vöyri', 4)]"
+AADA Iron Age.xlsx,IA clay,Site name,Site name,4,str,0,30,"[('Domargård I', 44), ('Tuomala', 36), ('Myllymäki', 26), ('Kaerla Mulli', 16), ('Hylli', 13), ('Patraistenmäki (Palppa V)', 8), ('Varikkoalue 2', 4), ('Taurula', 4), ('Lövbacken', 4), ('Venno 1', 2)]"
+AADA Iron Age.xlsx,IA clay,Collection,Collection,5,str,0,1,"[('KM', 195)]"
+AADA Iron Age.xlsx,IA clay,Main number,Main number,6,int,0,37,"[('19000', 36), ('21634', 32), ('19704', 18), ('15208', 14), ('14545', 13), ('21917', 8), ('17795', 8), ('21188', 4), ('24745', 4), ('22442', 4)]"
+AADA Iron Age.xlsx,IA clay,Subnumber,Subnumber,7,int,2,90,"[('1', 6), ('34', 6), ('24', 6), ('3', 4), ('13', 4), ('4', 4), ('26', 4), ('68', 4), ('2', 4), ('10603', 4)]"
+AADA Iron Age.xlsx,IA clay,[blank 8],,8,,195,0,[]
+AADA Iron Age.xlsx,IA clay,p,p,9,int,0,30,"[('6663430', 44), ('6718440', 36), ('6788235', 26), ('6716477', 16), ('6808585', 13), ('6759587', 8), ('6768134', 4), ('6757104', 4), ('7007784', 4), ('6764758', 2)]"
+AADA Iron Age.xlsx,IA clay,i,i,10,int,0,30,"[('3312339', 44), ('3235246', 36), ('3356340', 26), ('3240756', 16), ('3354091', 13), ('3207154', 8), ('3364550', 4), ('3367519', 4), ('3260707', 4), ('3213213', 2)]"
+AADA Iron Age.xlsx,IA clay,z,z,11,str,0,22,"[('25', 50), ('17', 36), ('82,5', 26), ('22', 16), ('90', 15), ('10', 8), ('87', 7), ('85,5', 4), ('84', 4), ('15', 4)]"
+AADA Iron Age.xlsx,IA clay,Category,Category,12,str,0,1,"[('Clay artefacts', 195)]"
+AADA Iron Age.xlsx,IA clay,Type (Finnish),Type (Finnish),13,str,0,20,"[('Savikiekko', 118), ('Savikiekon kappale', 14), ('Upokas', 10), ('Valinmuotin katkelma', 8), ('Savikiekko; fragmentti', 6), ('Savikiekko; palkeiden suuosa', 4), ('Saviesine', 4), ('Värttinänpyörä', 4), ('Savikiekon katkelma', 4), ('Savikiekko; katkelma', 4)]"
+AADA Iron Age.xlsx,IA clay,Preroman IA,Preroman IA,14,bool,0,1,"[('False', 195)]"
+AADA Iron Age.xlsx,IA clay,Early Roman IA,Early Roman IA,15,bool,0,1,"[('False', 195)]"
+AADA Iron Age.xlsx,IA clay,Late Roman IA,Late Roman IA,16,bool,0,1,"[('False', 195)]"
+AADA Iron Age.xlsx,IA clay,Migration period,Migration period,17,bool,0,1,"[('False', 195)]"
+AADA Iron Age.xlsx,IA clay,Merovingian period,Merovingian period,18,bool,0,2,"[('False', 152), ('True', 43)]"
+AADA Iron Age.xlsx,IA clay,Viking period,Viking period,19,bool,0,2,"[('False', 115), ('True', 80)]"
+AADA Iron Age.xlsx,IA clay,Crusade period,Crusade period,20,bool,0,2,"[('False', 161), ('True', 34)]"
+AADA Iron Age.xlsx,IA clay,1100-1300,1100-1300,21,bool,0,2,"[('False', 181), ('True', 14)]"
+AADA Iron Age.xlsx,IA clay,1400-1500,1400-1500,22,bool,0,1,"[('False', 195)]"
+AADA Iron Age.xlsx,IA clay,Settlement site,Settlement site,23,bool,0,2,"[('True', 103), ('False', 92)]"
+AADA Iron Age.xlsx,IA clay,Cremation cemetery,Cremation cemetery,24,bool,0,2,"[('True', 101), ('False', 94)]"
+AADA Iron Age.xlsx,IA clay,Inhumation cemetery,Inhumation cemetery,25,bool,0,2,"[('False', 187), ('True', 8)]"
+AADA Iron Age.xlsx,IA clay,Stray find,Stray find,26,bool,0,2,"[('False', 181), ('True', 14)]"
+AADA Iron Age.xlsx,IA clay,Cairn,Cairn,27,bool,0,1,"[('False', 195)]"
+AADA Iron Age.xlsx,IA clay,Hoard,Hoard,28,bool,0,2,"[('False', 166), ('True', 29)]"
+AADA Iron Age.xlsx,IA clay,Other context,Other context,29,bool,0,2,"[('False', 157), ('True', 38)]"
+AADA Iron Age.xlsx,IA clay,Certainty,Certainty,30,int,2,4,"[('1', 160), ('2', 19), ('3', 12), ('0', 2)]"
+AADA Iron Age.xlsx,IA clay,Integrity,Integrity,31,bool,0,2,"[('False', 164), ('True', 31)]"
+AADA Iron Age.xlsx,IA clay,Length (mm),Length (mm),32,int,173,9,"[('105', 6), ('111', 2), ('46', 2), ('120', 2), ('129', 2), ('47', 2), ('35', 2), ('58', 2), ('96', 2)]"
+AADA Iron Age.xlsx,IA clay,Width (mm),Width (mm),33,int,176,9,"[('105', 4), ('98', 2), ('46', 2), ('119', 2), ('31', 2), ('20', 2), ('51', 2), ('60', 2), ('127', 1)]"
+AADA Iron Age.xlsx,IA clay,Thickness (mm),Thickness (mm),34,int,176,10,"[('41', 2), ('61', 2), ('12', 2), ('39', 2), ('35', 2), ('98', 2), ('150', 2), ('26', 2), ('22', 2), ('46', 1)]"
+AADA Iron Age.xlsx,IA clay,Fragment length (mm),Fragment length (mm),35,int,175,10,"[('73', 2), ('66', 2), ('27', 2), ('90', 2), ('37', 2), ('71', 2), ('86', 2), ('79', 2), ('55', 2), ('100', 2)]"
+AADA Iron Age.xlsx,IA clay,Fragment width (mm),Fragment width (mm),36,int,178,9,"[('38', 2), ('15', 2), ('69', 2), ('28', 2), ('54', 2), ('50', 2), ('57', 2), ('52', 2), ('112', 1)]"
+AADA Iron Age.xlsx,IA clay,Fragment thickness (mm),Fragment thickness (mm),37,int,186,5,"[('28', 2), ('19', 2), ('22', 2), ('25', 2), ('40', 1)]"
+AADA Iron Age.xlsx,IA clay,Other notes (Finnish),Other notes (Finnish),38,str,4,79,"[('Fragmentteja', 16), ('1 kpl fragment.', 14), ('Fragmentti', 12), ('Savikiekon kappaleita', 10), ('Katkelmallinen', 6), ('Kappaleita', 4), ('fragmentteja', 4), ('Renko, perunamaasta. Toine puoli tasainen ja se aivan palanut ja sintrantunut. Toinen puoli kupera ja sillä puolella reikä leveämpi. Siltä puolelta vain vähän tummunut, mutta ei merkkejä niin kovasta kuumuudesta.', 2), ('Pyöreä, pullea ja painava', 2), ('Katkelma. Ehkä muottiin, upokkaaseen tai valukauhaan liittyvä kpl', 2)]"
+AADA Iron Age.xlsx,IA clay,[blank 39],,39,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 40],,40,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 41],,41,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 42],,42,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 43],,43,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 44],,44,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 45],,45,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 46],,46,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 47],,47,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 48],,48,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 49],,49,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 50],,50,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 51],,51,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 52],,52,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 53],,53,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 54],,54,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 55],,55,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 56],,56,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 57],,57,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 58],,58,,195,0,[]
+AADA Iron Age.xlsx,IA clay,[blank 59],,59,,195,0,[]
+AADA Iron Age.xlsx,IA clay,Photo ID,Photo ID,60,str,0,105,"[('KM 19000_10603', 4), ('KM 14415', 2), ('KM 19168_1', 2), ('KM 19863_3', 2), ('KM 21188_32', 2), ('KM 21188_11', 2), ('KM 19284_8', 2), ('KM 16673_6', 2), ('KM 24745_128', 2), ('KM 24745_13', 2)]"
+AADA Iron Age.xlsx,IA bronze,Phase,Phase,1,str,0,1,"[('IA', 877)]"
+AADA Iron Age.xlsx,IA bronze,Site id,Site id,2,str,0,174,"[('853010004', 80), ('680010008', 79), ('734010025', 48), ('837010023', 40), ('979010006', 36), ('83010004', 35), ('73010033', 29), ('82010036', 21), ('1000000171', 17), ('980010024', 17)]"
+AADA Iron Age.xlsx,IA bronze,Municipality,Municipality,3,str,0,74,"[('Raisio', 103), ('Salo', 103), ('Turku', 99), ('Hämeenlinna', 68), ('Laitila', 47), ('Tampere', 42), ('Pöytyä', 36), ('Raasepori', 34), ('Uusikaupunki', 27), ('Hattula', 24)]"
+AADA Iron Age.xlsx,IA bronze,Site name,Site name,4,str,2,168,"[('Ristimäki I-II', 80), ('Tuomala', 79), ('Ketohaka', 48), ('Vilusenharju', 40), ('Anivehmaanmäki', 36), ('Kalomäki 2', 35), ('Isoriihenmäki', 29), ('Myllymäki', 21), ('Kylämäki', 17), ('Mikkola', 17)]"
+AADA Iron Age.xlsx,IA bronze,Collection,Collection,5,str,10,4,"[('KM', 850), ('HM', 15), ('TYA', 1), ('ÅM', 1)]"
+AADA Iron Age.xlsx,IA bronze,Main number,Main number,6,int,0,240,"[('19000', 79), ('6746', 61), ('6658', 45), ('14196', 36), ('17208', 35), ('18468', 26), ('6671', 16), ('18837', 15), ('16312', 14), ('21188', 13)]"
+AADA Iron Age.xlsx,IA bronze,Subnumber,Subnumber,7,int,7,402,"[('1', 108), ('2', 32), ('3', 20), ('5', 19), ('4', 18), ('8', 14), ('12', 12), ('9', 12), ('7', 11), ('17', 10)]"
+AADA Iron Age.xlsx,IA bronze,[blank 8],,8,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,p,p,9,int,3,171,"[('6715057', 80), ('6718440', 79), ('6705524', 48), ('6822432', 40), ('6759038', 36), ('6792971', 35), ('6706469', 29), ('6788235', 21), ('6764470', 17), ('6831452', 17)]"
+AADA Iron Age.xlsx,IA bronze,i,i,10,int,3,171,"[('3243429', 80), ('3235246', 79), ('3287453', 48), ('3333690', 40), ('3251588', 36), ('3359632', 35), ('3277701', 29), ('3356340', 21), ('3210650', 17), ('3319394', 17)]"
+AADA Iron Age.xlsx,IA bronze,z,z,11,str,68,69,"[('20', 103), ('17', 82), ('15', 57), ('120', 40), ('55', 36), ('94', 35), ('10', 32), ('42', 29), ('125', 29), ('25', 28)]"
+AADA Iron Age.xlsx,IA bronze,Category,Category,12,str,0,1,"[('Bronze artefacts', 877)]"
+AADA Iron Age.xlsx,IA bronze,Type (Finnish),Type (Finnish),13,str,0,168,"[('Solki; Tasavarsisolki', 67), ('Hevosenkenkäsolki; Nuppipäinen', 48), ('Rannerengas', 40), ('Hevosenkenkäsolki; Rullapäinen', 35), ('Hevosenkenkäsolki', 31), ('Rannerengas; Massiivinen päihin levenevä rannerengas', 31), ('Riipus; Puhkonainen riipus', 25), ('Ketjunkantaja', 19), ('Hevosenkenkäsolki; Fasettinuppinen', 19), ('Ketjunkantaja; Kaksoisspiraali', 18)]"
+AADA Iron Age.xlsx,IA bronze,Preroman IA,Preroman IA,14,bool,0,2,"[('False', 875), ('True', 2)]"
+AADA Iron Age.xlsx,IA bronze,Early Roman IA,Early Roman IA,15,bool,0,2,"[('False', 854), ('True', 23)]"
+AADA Iron Age.xlsx,IA bronze,Late Roman IA,Late Roman IA,16,bool,0,2,"[('False', 809), ('True', 68)]"
+AADA Iron Age.xlsx,IA bronze,Migration period,Migration period,17,bool,0,2,"[('False', 805), ('True', 72)]"
+AADA Iron Age.xlsx,IA bronze,Merovingian period,Merovingian period,18,bool,0,2,"[('False', 655), ('True', 222)]"
+AADA Iron Age.xlsx,IA bronze,Viking period,Viking period,19,bool,0,2,"[('True', 540), ('False', 337)]"
+AADA Iron Age.xlsx,IA bronze,Crusade period,Crusade period,20,bool,0,2,"[('False', 755), ('True', 122)]"
+AADA Iron Age.xlsx,IA bronze,1100-1300,1100-1300,21,bool,0,2,"[('False', 848), ('True', 29)]"
+AADA Iron Age.xlsx,IA bronze,1400-1500,1400-1500,22,bool,0,2,"[('False', 875), ('True', 2)]"
+AADA Iron Age.xlsx,IA bronze,Settlement site,Settlement site,23,bool,0,2,"[('False', 848), ('True', 29)]"
+AADA Iron Age.xlsx,IA bronze,Cremation cemetery,Cremation cemetery,24,bool,0,2,"[('True', 561), ('False', 316)]"
+AADA Iron Age.xlsx,IA bronze,Inhumation cemetery,Inhumation cemetery,25,bool,0,2,"[('False', 696), ('True', 181)]"
+AADA Iron Age.xlsx,IA bronze,Stray find,Stray find,26,bool,0,2,"[('False', 785), ('True', 92)]"
+AADA Iron Age.xlsx,IA bronze,Cairn,Cairn,27,bool,0,2,"[('False', 765), ('True', 112)]"
+AADA Iron Age.xlsx,IA bronze,Hoard,Hoard,28,bool,0,1,"[('False', 877)]"
+AADA Iron Age.xlsx,IA bronze,Other context,Other context,29,bool,0,2,"[('False', 864), ('True', 13)]"
+AADA Iron Age.xlsx,IA bronze,Certainty,Certainty,30,int,10,3,"[('1', 747), ('2', 93), ('3', 27)]"
+AADA Iron Age.xlsx,IA bronze,Integrity,Integrity,31,bool,0,2,"[('True', 517), ('False', 360)]"
+AADA Iron Age.xlsx,IA bronze,Length (mm),Length (mm),32,int,479,91,"[('43', 14), ('36', 12), ('45', 11), ('35', 11), ('41', 10), ('72', 10), ('58', 10), ('60', 10), ('25', 9), ('38', 9)]"
+AADA Iron Age.xlsx,IA bronze,Width (mm),Width (mm),33,int,572,73,"[('15', 13), ('39', 13), ('34', 12), ('40', 10), ('12', 9), ('55', 8), ('43', 8), ('17', 8), ('32', 8), ('42', 8)]"
+AADA Iron Age.xlsx,IA bronze,Thickness (mm),Thickness (mm),34,int,789,28,"[('3', 11), ('2', 11), ('5', 5), ('8', 5), ('4', 5), ('19', 4), ('12', 4), ('6', 4), ('7', 4), ('14', 3)]"
+AADA Iron Age.xlsx,IA bronze,Fragment length (mm),Fragment length (mm),35,int,752,66,"[('55', 6), ('36', 6), ('40', 5), ('65', 4), ('63', 4), ('14', 4), ('60', 4), ('28', 3), ('67', 3), ('32', 3)]"
+AADA Iron Age.xlsx,IA bronze,Fragment width (mm),Fragment width (mm),36,int,755,40,"[('20', 10), ('11', 8), ('5', 7), ('6', 7), ('18', 6), ('9', 6), ('7', 6), ('21', 6), ('16', 5), ('8', 5)]"
+AADA Iron Age.xlsx,IA bronze,Fragment thickness (mm),Fragment thickness (mm),37,int,825,16,"[('2', 10), ('3', 8), ('4', 6), ('6', 5), ('12', 3), ('8', 3), ('10', 3), ('5', 2), ('13', 2), ('14', 2)]"
+AADA Iron Age.xlsx,IA bronze,Other notes (Finnish),Other notes (Finnish),38,str,67,741,"[('Fragmentti', 7), ('Pieni fragmentti', 6), ('Ei nähty, Jyväskylässä. Luettelossa ei kuvaa. Luettelon mukaan symmetristä ympyrä- ja kaariviivakoristelua, leveä ripustuslenkki. Kuten nr 8', 5), ('Osin sulanut', 4), ('Polttokalmisto C.', 4), ('Hauta LXII, siksak-viivoin koristeltu', 4), ('Ei nähty, Jyväskylässä. Luettelossa ei kuvaa. Luettelon mukaan symmetristä ympyrä- ja kaariviivakoristelua, leveä ripustuslenkki. Kuten nr 4.', 3), ('Pienikokoinen', 3), ('ks hillforts', 3), ('Linkitä! Kupariraha', 3)]"
+AADA Iron Age.xlsx,IA bronze,[blank 39],,39,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 40],,40,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 41],,41,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 42],,42,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 43],,43,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 44],,44,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 45],,45,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 46],,46,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 47],,47,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 48],,48,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 49],,49,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 50],,50,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 51],,51,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 52],,52,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 53],,53,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 54],,54,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 55],,55,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 56],,56,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 57],,57,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,[blank 58],,58,,877,0,[]
+AADA Iron Age.xlsx,IA bronze,Photo ID,Photo ID,59,str,0,861,"[('HM 1243_8', 3), ('KM 17055_139', 2), ('KM 19000_4483', 2), ('KM 18837_407', 2), ('KM 6658_156', 2), ('KM 18468_1110', 2), ('KM 17208_187', 2), ('KM 14498_9', 2), ('KM 14498_1', 2), ('KM 14349_60', 2)]"
+AADA Iron Age.xlsx,IA bone,Phase,Phase,1,str,0,1,"[('IA', 98)]"
+AADA Iron Age.xlsx,IA bone,Site id,Site id,2,str,0,31,"[('82010036', 12), ('837010023', 12), ('680010008', 11), ('73010033', 11), ('980010024', 9), ('944010045', 4), ('109010023', 3), ('165010069', 3), ('853010016', 3), ('1000000167', 2)]"
+AADA Iron Age.xlsx,IA bone,Municipality,Municipality,3,str,0,22,"[('Salo', 14), ('Hattula', 12), ('Tampere', 12), ('Raisio', 11), ('Ylöjärvi', 9), ('Hämeenlinna', 6), ('Janakkala', 6), ('Vöyri', 5), ('Inari', 3), ('Turku', 3)]"
+AADA Iron Age.xlsx,IA bone,Site name,Site name,4,str,0,31,"[('Myllymäki', 12), ('Vilusenharju', 12), ('Tuomala', 11), ('Isoriihenmäki', 11), ('Mikkola', 9), ('Gulldynt', 4), ('Varikonniemi', 3), ('Taurula', 3), ('Kaerla Mulli', 3), ('Sonkkila Myllymäki', 2)]"
+AADA Iron Age.xlsx,IA bone,Collection,Collection,5,str,0,1,"[('KM', 98)]"
+AADA Iron Age.xlsx,IA bone,Main number,Main number,6,int,0,37,"[('19872', 12), ('19000', 11), ('18556', 8), ('17705', 7), ('14622', 5), ('17208', 4), ('19847', 4), ('23703', 3), ('24745', 3), ('18837', 3)]"
+AADA Iron Age.xlsx,IA bone,Subnumber,Subnumber,7,int,0,88,"[('1', 3), ('816', 2), ('327', 2), ('14', 2), ('2', 2), ('5', 2), ('734', 2), ('791', 2), ('72', 2), ('37', 1)]"
+AADA Iron Age.xlsx,IA bone,[blank 8],,8,,98,0,[]
+AADA Iron Age.xlsx,IA bone,p,p,9,int,0,31,"[('6788235', 12), ('6822432', 12), ('6718440', 11), ('6706469', 11), ('6831452', 9), ('7011211', 4), ('6768743', 3), ('6757104', 3), ('6716477', 3), ('6763500', 2)]"
+AADA Iron Age.xlsx,IA bone,i,i,10,int,0,31,"[('3356340', 12), ('3333690', 12), ('3235246', 11), ('3277701', 11), ('3319394', 9), ('3259319', 4), ('3363266', 3), ('3367519', 3), ('3240756', 3), ('3209080', 2)]"
+AADA Iron Age.xlsx,IA bone,z,z,11,str,3,20,"[('17', 16), ('120', 13), ('82,5', 12), ('42', 11), ('125', 9), ('87', 5), ('80', 4), ('86', 3), ('22', 3), ('25', 2)]"
+AADA Iron Age.xlsx,IA bone,Category,Category,12,str,0,1,"[('Bone artefact', 98)]"
+AADA Iron Age.xlsx,IA bone,Type,Type,13,str,0,12,"[('Bone comb', 41), ('Other bone artefact', 33), ('Bone spindle whorl', 13), ('Bone spoon', 3), ('Bone', 1), ('Bone pendant', 1), ('Rivet setting tool', 1), ('Bone awl', 1), ('Bone arrow point', 1), ('Bone harpoon', 1)]"
+AADA Iron Age.xlsx,IA bone,Subtype,Subtype,14,str,0,12,"[('Bone comb', 41), ('Other bone artefact', 33), ('Bone spindle whorl', 13), ('Bone spoon', 3), ('Bone', 1), ('Tooth pendant', 1), ('Rivet setting tool', 1), ('Bone awl', 1), ('Bone arrow point', 1), ('Bone harpoon', 1)]"
+AADA Iron Age.xlsx,IA bone,Subtype (Finnish),Subtype (Finnish),15,str,0,47,"[('Luuesine', 14), ('Värttinänpyörä', 8), ('Luuesineen katkelma', 7), ('Luuesine; luuesineen katkelma', 7), ('Luukampa; kampa', 6), ('Luukampa', 5), ('Luuesine; kampa', 4), ('Kampa', 3), ('Kampa; luukampa', 3), ('Luukampa; katkelma; kaksipuolinen', 2)]"
+AADA Iron Age.xlsx,IA bone,Certainty,Certainty,16,int,3,3,"[('1', 68), ('2', 22), ('3', 5)]"
+AADA Iron Age.xlsx,IA bone,Integrity,Integrity,17,bool,0,2,"[('False', 93), ('True', 5)]"
+AADA Iron Age.xlsx,IA bone,Length (mm),Length (mm),18,int,88,9,"[('25', 2), ('118', 1), ('122', 1), ('32', 1), ('104', 1), ('105', 1), ('16', 1), ('30', 1), ('9', 1)]"
+AADA Iron Age.xlsx,IA bone,Width (mm),Width (mm),19,int,88,9,"[('8', 2), ('35', 1), ('107', 1), ('30', 1), ('23', 1), ('40', 1), ('22', 1), ('9', 1), ('11', 1)]"
+AADA Iron Age.xlsx,IA bone,Thickness (mm),Thickness (mm),20,int,90,7,"[('5', 2), ('20', 1), ('12', 1), ('4', 1), ('3', 1), ('13', 1), ('6', 1)]"
+AADA Iron Age.xlsx,IA bone,Fragment length (mm),Fragment length (mm),21,int,57,24,"[('14', 7), ('11', 4), ('17', 4), ('20', 3), ('19', 2), ('10', 2), ('22', 2), ('51', 1), ('38', 1), ('12', 1)]"
+AADA Iron Age.xlsx,IA bone,Fragment width (mm),Fragment width (mm),22,int,61,19,"[('9', 5), ('10', 4), ('8', 3), ('12', 3), ('6', 3), ('23', 2), ('16', 2), ('13', 2), ('19', 2), ('17', 2)]"
+AADA Iron Age.xlsx,IA bone,Fragment thickness (mm),Fragment thickness (mm),23,int,83,10,"[('6', 3), ('4', 3), ('15', 2), ('1', 1), ('3', 1), ('2', 1), ('5', 1), ('7', 1), ('14', 1), ('20', 1)]"
+AADA Iron Age.xlsx,IA bone,Preroman IA,Preroman IA,24,bool,0,2,"[('False', 97), ('True', 1)]"
+AADA Iron Age.xlsx,IA bone,Early Roman IA,Early Roman IA,25,bool,0,2,"[('False', 97), ('True', 1)]"
+AADA Iron Age.xlsx,IA bone,Late Roman IA,Late Roman IA,26,bool,0,2,"[('False', 94), ('True', 4)]"
+AADA Iron Age.xlsx,IA bone,Migration period,Migration period,27,bool,0,2,"[('False', 94), ('True', 4)]"
+AADA Iron Age.xlsx,IA bone,Merovingian period,Merovingian period,28,bool,0,2,"[('False', 76), ('True', 22)]"
+AADA Iron Age.xlsx,IA bone,Viking period,Viking period,29,bool,0,2,"[('True', 62), ('False', 36)]"
+AADA Iron Age.xlsx,IA bone,Crusade period,Crusade period,30,bool,0,2,"[('False', 79), ('True', 19)]"
+AADA Iron Age.xlsx,IA bone,1100-1300,1100-1300,31,bool,0,2,"[('False', 95), ('True', 3)]"
+AADA Iron Age.xlsx,IA bone,1400-1500,1400-1500,32,bool,0,2,"[('False', 95), ('True', 3)]"
+AADA Iron Age.xlsx,IA bone,Settlement site,Settlement site,33,bool,0,2,"[('False', 87), ('True', 11)]"
+AADA Iron Age.xlsx,IA bone,Cremation cemetery,Cremation cemetery,34,bool,0,2,"[('True', 69), ('False', 29)]"
+AADA Iron Age.xlsx,IA bone,Inhumation cemetery,Inhumation cemetery,35,bool,0,2,"[('False', 84), ('True', 14)]"
+AADA Iron Age.xlsx,IA bone,Stray find,Stray find,36,bool,0,2,"[('False', 88), ('True', 10)]"
+AADA Iron Age.xlsx,IA bone,Hoard,Hoard,37,bool,0,1,"[('False', 98)]"
+AADA Iron Age.xlsx,IA bone,Cairn,Cairn,38,bool,0,2,"[('False', 91), ('True', 7)]"
+AADA Iron Age.xlsx,IA bone,Other context,Other context,39,bool,0,2,"[('False', 97), ('True', 1)]"
+AADA Iron Age.xlsx,IA bone,Other notes (Finnish),Other notes (Finnish),40,str,5,87,"[('Kaksipuolisen kamman kpl. Viivakoristelua.', 3), ('Pieni pala', 2), ('Viivakoristelua', 2), ('Kaksipuoleisen kamman kappaleita. Keskiosassa piste- ja viivakoristelua.', 2), ('Palanut', 2), ('Fragmentteja, häränsilmäleimoja ja viivoja, haudan 9 palaneen luun seasta. Salmo luettelossa: ""Ylioppilas P.-L. Lehtosalo löysi palat puhdistaessaan yhdeksännen haudan luunsiruja.""', 1), ('Fragmentteja, häränsilmäleimoja ja viivoja, haudan 6 palaneen luun seasta. Salmo luettelossa: ""Ylioppilas P.-L. Lehtosalo löysi palat puhdistaessaan kuudennen haudan luunsiruja.""', 1), ('Luetteloitu luukaapimena, mutta ei näy työstöjälkiä. Varmistettu Kati Salolta, jonka mukaan luonnollisesti lohjennut eläimen luu. Palamaton.', 1), ('Pieni fragmentti, viivoja. Tumma pala. Muu kama ympärillä ihan pääasiassa hist.aikaa, muutamia rk kertsuja siellä täällä.', 1), ('Pieni fragmentti. Konteksti sekoittunut.', 1)]"
+AADA Iron Age.xlsx,IA bone,[blank 41],,41,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 42],,42,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 43],,43,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 44],,44,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 45],,45,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 46],,46,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 47],,47,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 48],,48,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 49],,49,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 50],,50,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 51],,51,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 52],,52,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 53],,53,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 54],,54,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 55],,55,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 56],,56,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 57],,57,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 58],,58,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 59],,59,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 60],,60,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 61],,61,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 62],,62,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 63],,63,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 64],,64,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 65],,65,,98,0,[]
+AADA Iron Age.xlsx,IA bone,[blank 66],,66,,98,0,[]
+AADA Iron Age.xlsx,IA bone,Photo ID,Photo ID,67,str,0,96,"[('KM 21188_816', 2), ('KM 19872_734', 2), ('KM 14416_37', 1), ('KM 14416_36', 1), ('KM 14074_22', 1), ('KM 23703_922', 1), ('KM 23703_1182', 1), ('KM 23703_1932', 1), ('KM 21986_34', 1), ('KM 21986_121', 1)]"
+AADA Iron Age.xlsx,IA wooden,Phase,Phase,1,str,0,1,"[('IA', 1)]"
+AADA Iron Age.xlsx,IA wooden,Site id,Site id,2,str,0,1,"[('1000000460', 1)]"
+AADA Iron Age.xlsx,IA wooden,Municipality,Municipality,3,str,0,1,"[('Sodankylä', 1)]"
+AADA Iron Age.xlsx,IA wooden,Site name,Site name,4,str,0,1,"[('Nuulasenlehto', 1)]"
+AADA Iron Age.xlsx,IA wooden,p,p,5,int,0,1,"[('7481500', 1)]"
+AADA Iron Age.xlsx,IA wooden,i,i,6,int,0,1,"[('3476360', 1)]"
+AADA Iron Age.xlsx,IA wooden,z,z,7,str,0,1,"[('210', 1)]"
+AADA Iron Age.xlsx,IA wooden,Collection,Collection,8,str,0,1,"[('KM', 1)]"
+AADA Iron Age.xlsx,IA wooden,Main number,Main number,9,int,0,1,"[('19441', 1)]"
+AADA Iron Age.xlsx,IA wooden,Subnumber,Subnumber,10,int,0,1,"[('1', 1)]"
+AADA Iron Age.xlsx,IA wooden,[blank 11],,11,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,Category,Category,12,str,0,1,"[('Wooden artefacts', 1)]"
+AADA Iron Age.xlsx,IA wooden,Type (Finnish),Type (Finnish),13,str,0,1,"[('Suksi', 1)]"
+AADA Iron Age.xlsx,IA wooden,Preroman IA,Preroman IA,14,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Early Roman IA,Early Roman IA,15,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Late Roman IA,Late Roman IA,16,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Migration period,Migration period,17,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Merovingian period,Merovingian period,18,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Viking period,Viking period,19,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Crusade period,Crusade period,20,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,1100-1300,1100-1300,21,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,1400-1500,1400-1500,22,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Settlement site,Settlement site,23,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Cremation cemetery,Cremation cemetery,24,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Inhumation cemetery,Inhumation cemetery,25,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Stray find,Stray find,26,bool,0,1,"[('True', 1)]"
+AADA Iron Age.xlsx,IA wooden,Cairn,Cairn,27,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Hoard,Hoard,28,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Other context,Other context,29,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Certainty,Certainty,30,int,0,1,"[('3', 1)]"
+AADA Iron Age.xlsx,IA wooden,Integrity,Integrity,31,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA wooden,Length (mm),Length (mm),32,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,Width (mm),Width (mm),33,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,Thickness (mm),Thickness (mm),34,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,Fragment length (mm),Fragment length (mm),35,int,0,1,"[('630', 1)]"
+AADA Iron Age.xlsx,IA wooden,Fragment width (mm),Fragment width (mm),36,int,0,1,"[('130', 1)]"
+AADA Iron Age.xlsx,IA wooden,Fragment thickness (mm),Fragment thickness (mm),37,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,Other notes (Finnish),Other notes (Finnish),38,str,0,1,"[('Suksen kappale? Piirtokoristelua. Löytynyt metrin syvyydestä. Ei nähty, ehkä org.puolella', 1)]"
+AADA Iron Age.xlsx,IA wooden,[blank 39],,39,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 40],,40,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 41],,41,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 42],,42,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 43],,43,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 44],,44,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 45],,45,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 46],,46,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,[blank 47],,47,,1,0,[]
+AADA Iron Age.xlsx,IA wooden,Photo ID,Photo ID,48,str,0,1,"[('KM 19441 _1', 1)]"
+AADA Iron Age.xlsx,IA beads,Phase,Phase,1,str,0,1,"[('IA', 992)]"
+AADA Iron Age.xlsx,IA beads,Site id,Site id,2,str,0,105,"[('979010006', 177), ('423010002', 97), ('680010008', 86), ('680010009', 77), ('680010001', 48), ('82010036', 29), ('853010005', 27), ('895010045', 25), ('577010020', 24), ('912010007', 24)]"
+AADA Iron Age.xlsx,IA beads,Municipality,Municipality,3,str,0,40,"[('Raisio', 213), ('Pöytyä', 177), ('Lieto', 113), ('Salo', 46), ('Turku', 46), ('Sastamala', 38), ('Hämeenlinna', 37), ('Laitila', 33), ('Uusikaupunki', 32), ('Paimio', 30)]"
+AADA Iron Age.xlsx,IA beads,Site name,Site name,4,str,0,103,"[('Anivehmaanmäki', 177), ('Vanhalinnan Aittamäki', 97), ('Tuomala', 86), ('Siiri 1', 77), ('Kansakoulunmäki', 48), ('Myllymäki', 29), ('Kirkkomäki', 27), ('Pietilä', 25), ('Spurila', 24), ('Rantavainionmäki', 24)]"
+AADA Iron Age.xlsx,IA beads,Collection,Collection,5,str,0,4,"[('KM', 705), ('TYA', 278), ('HM', 5), ('SatM', 4)]"
+AADA Iron Age.xlsx,IA beads,Main number,Main number,6,int,0,160,"[('14196', 177), ('19000', 86), ('613', 47), ('14676', 47), ('597', 32), ('454', 28), ('193', 24), ('22106', 23), ('19872', 21), ('16575', 20)]"
+AADA Iron Age.xlsx,IA beads,Subnumber,Subnumber,7,int,4,572,"[('1', 24), ('5', 16), ('4', 15), ('15', 14), ('3', 14), ('2', 13), ('61', 9), ('17', 8), ('9', 8), ('25', 7)]"
+AADA Iron Age.xlsx,IA beads,[blank 8],,8,,992,0,[]
+AADA Iron Age.xlsx,IA beads,p,p,9,int,0,105,"[('6759038', 177), ('6717469', 97), ('6718440', 86), ('6716488', 77), ('6716088', 48), ('6788235', 29), ('6715213', 27), ('6758549', 25), ('6713640', 24), ('6811009', 24)]"
+AADA Iron Age.xlsx,IA beads,i,i,10,int,0,105,"[('3251588', 177), ('3246393', 97), ('3235246', 86), ('3235581', 77), ('3235776', 48), ('3356340', 29), ('3241394', 27), ('3207621', 25), ('3263640', 24), ('3286595', 24)]"
+AADA Iron Age.xlsx,IA beads,z,z,11,str,3,57,"[('55', 177), ('30', 102), ('17', 89), ('19', 77), ('15', 68), ('10', 57), ('22,5', 36), ('20', 31), ('82,5', 30), ('13', 27)]"
+AADA Iron Age.xlsx,IA beads,Category,Category,12,str,0,1,"[('Beads', 992)]"
+AADA Iron Age.xlsx,IA beads,Type,Type,13,str,0,12,"[('Glass bead', 809), ('Bronze bead', 95), ('Clay bead', 36), ('Stone bead', 26), ('Bone bead', 18), ('Bead', 2), ('Enamel bead', 1), ('Glazed clay bead', 1), ('Glass drinking horn', 1), ('Filigree bead', 1)]"
+AADA Iron Age.xlsx,IA beads,Subtype,Subtype,14,str,0,29,"[('Glass bead', 568), ('Glass bead (eye bead)', 128), ('Glass bead (serial)', 70), ('Bronze bead (serial)', 62), ('Clay bead', 35), ('Bronze bead', 31), ('Carnelian bead', 24), ('Melon glass bead', 23), ('Bone bead', 15), ('Gold-foiled glass bead', 10)]"
+AADA Iron Age.xlsx,IA beads,Type (Finnish),Type (Finnish),15,str,0,13,"[('Lasimassahelmi', 807), ('Pronssihelmi', 95), ('Savihelmi', 36), ('Kivihelmi', 26), ('Luuhelmi', 18), ('Helmi', 3), ('Emalihelmi', 1), ('Lasitettu savihelmi', 1), ('Lasihelmi', 1), ('Juomasarvi; lasia', 1)]"
+AADA Iron Age.xlsx,IA beads,Subtype (Finnish),Subtype (Finnish),16,str,653,20,"[('Sarjahelmi', 135), ('Silmähelmi', 127), ('Karneolihelmi', 24), ('Melonihelmi', 23), ('Kultafoliohelmi', 10), ('Lasimassahelmi', 3), ('Vuorikristallihelmi', 2), ('F-helmi', 2), ('Hopeafoliohelmi/Sarjahelmi', 2), ('Sarjahelmi/kultafoliohelmi', 1)]"
+AADA Iron Age.xlsx,IA beads,Certainty,Certainty,17,int,6,3,"[('1', 950), ('2', 31), ('3', 5)]"
+AADA Iron Age.xlsx,IA beads,Preroman IA,Preroman IA,18,bool,0,2,"[('False', 990), ('True', 2)]"
+AADA Iron Age.xlsx,IA beads,Early Roman IA,Early Roman IA,19,bool,0,2,"[('False', 959), ('True', 33)]"
+AADA Iron Age.xlsx,IA beads,Late Roman IA,Late Roman IA,20,bool,0,2,"[('False', 955), ('True', 37)]"
+AADA Iron Age.xlsx,IA beads,Migration period,Migration period,21,bool,0,2,"[('False', 979), ('True', 13)]"
+AADA Iron Age.xlsx,IA beads,Merovingian period,Merovingian period,22,bool,0,2,"[('False', 825), ('True', 167)]"
+AADA Iron Age.xlsx,IA beads,Viking period,Viking period,23,bool,0,2,"[('True', 763), ('False', 229)]"
+AADA Iron Age.xlsx,IA beads,Crusade period,Crusade period,24,bool,0,2,"[('False', 851), ('True', 141)]"
+AADA Iron Age.xlsx,IA beads,1100-1300,1100-1300,25,bool,0,2,"[('False', 987), ('True', 5)]"
+AADA Iron Age.xlsx,IA beads,1400-1500,1400-1500,26,bool,0,1,"[('False', 992)]"
+AADA Iron Age.xlsx,IA beads,Settlement site,Settlement site,27,bool,0,2,"[('False', 953), ('True', 39)]"
+AADA Iron Age.xlsx,IA beads,Cremation cemetery,Cremation cemetery,28,bool,0,2,"[('True', 603), ('False', 389)]"
+AADA Iron Age.xlsx,IA beads,Inhumation cemetery,Inhumation cemetery,29,bool,0,2,"[('False', 637), ('True', 355)]"
+AADA Iron Age.xlsx,IA beads,Cairn,Cairn,30,bool,0,2,"[('False', 939), ('True', 53)]"
+AADA Iron Age.xlsx,IA beads,Stray find,Stray find,31,bool,0,2,"[('False', 876), ('True', 116)]"
+AADA Iron Age.xlsx,IA beads,Hoard,Hoard,32,bool,0,1,"[('False', 992)]"
+AADA Iron Age.xlsx,IA beads,Other context,Other context,33,bool,0,2,"[('False', 986), ('True', 6)]"
+AADA Iron Age.xlsx,IA beads,Integrity,Integrity,34,bool,0,2,"[('True', 822), ('False', 170)]"
+AADA Iron Age.xlsx,IA beads,Length (mm),Length (mm),35,int,433,26,"[('10', 91), ('0', 66), ('7', 57), ('9', 52), ('8', 47), ('11', 45), ('12', 38), ('6', 35), ('13', 25), ('15', 14)]"
+AADA Iron Age.xlsx,IA beads,Width (mm),Width (mm),36,int,511,21,"[('0', 66), ('7', 64), ('8', 56), ('6', 44), ('10', 41), ('9', 41), ('5', 34), ('11', 26), ('4', 25), ('12', 23)]"
+AADA Iron Age.xlsx,IA beads,Thickness (mm),Thickness (mm),37,int,885,15,"[('0', 66), ('6', 11), ('7', 5), ('10', 5), ('8', 3), ('14', 3), ('9', 3), ('13', 2), ('11', 2), ('16', 2)]"
+AADA Iron Age.xlsx,IA beads,Fragment length (mm),Fragment length (mm),38,int,892,13,"[('0', 66), ('12', 7), ('10', 6), ('11', 5), ('8', 4), ('16', 3), ('6', 2), ('9', 2), ('17', 1), ('19', 1)]"
+AADA Iron Age.xlsx,IA beads,Fragment width (mm),Fragment width (mm),39,int,908,12,"[('0', 66), ('7', 3), ('11', 3), ('14', 2), ('16', 2), ('10', 2), ('5', 1), ('6', 1), ('12', 1), ('9', 1)]"
+AADA Iron Age.xlsx,IA beads,Fragment thickness (mm),Fragment thickness (mm),40,int,918,7,"[('0', 67), ('6', 2), ('11', 1), ('13', 1), ('5', 1), ('7', 1), ('12', 1)]"
+AADA Iron Age.xlsx,IA beads,Other notes (Finnish),Other notes (Finnish),41,"int, str",33,776,"[('H LXXI, sininen', 21), ('Hauta LXXVIII, sininen', 19), ('Hauta LXXIII, sininen', 14), ('H XLVII sininen', 14), ('Kuten :694, ei kuvattu erikseen.', 12), ('Turkoosi pieni rengasmainen', 12), ('H LIV, sininen', 12), ('H LXXIII, sininen', 11), ('Hauta LXXXII. Keltainen pohja.', 10), ('H LXVII, sininen', 6)]"
+AADA Iron Age.xlsx,IA beads,[blank 42],,42,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 43],,43,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 44],,44,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 45],,45,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 46],,46,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 47],,47,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 48],,48,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 49],,49,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 50],,50,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 51],,51,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 52],,52,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 53],,53,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 54],,54,,992,0,[]
+AADA Iron Age.xlsx,IA beads,[blank 55],,55,,992,0,[]
+AADA Iron Age.xlsx,IA beads,Photo ID,Photo ID,56,str,0,951,"[('KM 19915_15', 8), ('KM 22065_5', 8), ('KM 19915_4', 7), ('KM 20467_61', 5), ('KM 16575_33', 4), ('KM 14498_25', 4), ('KM 17055_137', 2), ('KM 16575_9', 2), ('TYA 244_281', 2), ('KM 16168_1', 2)]"
+AADA Iron Age.xlsx,IA silver,Phase,Phase,1,str,0,1,"[('IA', 83)]"
+AADA Iron Age.xlsx,IA silver,Site id,Site id,2,str,0,27,"[('680010008', 14), ('837010023', 10), ('400010252', 9), ('x728', 6), ('680010009', 5), ('853010014', 4), ('602010019', 4), ('980010024', 3), ('853010031', 3), ('853010005', 3)]"
+AADA Iron Age.xlsx,IA silver,Municipality,Municipality,3,str,0,20,"[('Raisio', 19), ('Turku', 13), ('Laitila', 10), ('Tampere', 10), ('Hollola', 6), ('Kaarina', 4), ('Ylöjärvi', 3), ('Pöytyä', 2), ('Lieto', 2), ('Vaasa', 2)]"
+AADA Iron Age.xlsx,IA silver,Site name,Site name,4,str,0,27,"[('Tuomala', 14), ('Vilusenharju', 10), ('Untamalan kirkko', 9), ('Mömmölä', 6), ('Siiri 1', 5), ('Virusmäki', 4), ('Huttalanmäki', 4), ('Mikkola', 3), ('Saramäki', 3), ('Kirkkomäki', 3)]"
+AADA Iron Age.xlsx,IA silver,Collection,Collection,5,str,0,2,"[('KM', 70), ('TYA', 13)]"
+AADA Iron Age.xlsx,IA silver,Main number,Main number,6,int,0,32,"[('19000', 14), ('17208', 10), ('15140', 9), ('16284', 6), ('6645', 4), ('334', 4), ('14196', 2), ('14318', 2), ('14622', 2), ('15189', 2)]"
+AADA Iron Age.xlsx,IA silver,Subnumber,Subnumber,7,int,1,57,"[('1', 11), ('2', 6), ('3', 6), ('4', 2), ('7', 2), ('5', 2), ('6', 2), ('2641', 2), ('226', 1), ('664', 1)]"
+AADA Iron Age.xlsx,IA silver,[blank 8],,8,,83,0,[]
+AADA Iron Age.xlsx,IA silver,p,p,9,int,0,27,"[('6718440', 14), ('6822432', 10), ('6767416', 9), ('6772875', 6), ('6716488', 5), ('6715604', 4), ('6710261', 4), ('6831452', 3), ('6718584', 3), ('6715213', 3)]"
+AADA Iron Age.xlsx,IA silver,i,i,10,int,0,27,"[('3235246', 14), ('3333690', 10), ('3209250', 9), ('3414976', 6), ('3235581', 5), ('3240847', 4), ('3254305', 4), ('3319394', 3), ('3243430', 3), ('3241394', 3)]"
+AADA Iron Age.xlsx,IA silver,z,z,11,str,16,20,"[('17', 16), ('120', 10), ('25', 5), ('19', 5), ('15', 4), ('24', 4), ('125', 3), ('13', 3), ('55', 2), ('10', 2)]"
+AADA Iron Age.xlsx,IA silver,Category,Category,12,str,0,1,"[('Silver artefact', 83)]"
+AADA Iron Age.xlsx,IA silver,Type,Type,13,str,0,16,"[('Penannular brooch', 23), ('Coin', 17), ('Coin pendant', 16), ('Mount', 7), ('Finger ring', 4), ('Cross pendant', 3), ('Arm ring', 3), ('Rod', 2), ('Braid', 1), ('Ring', 1)]"
+AADA Iron Age.xlsx,IA silver,Subtype,Subtype,14,str,0,35,"[('Silver penannular brooch with rolled terminals', 11), ('Oriental silver coin pendant', 8), ('Oriental silver coin', 7), ('Silver penannular brooch', 5), ('Heart-shaped oriental silver mount', 5), ('Silver finger ring', 4), ('Silver penannular brooch with end knobs', 4), ('Silver arm ring', 3), ('Silver coin', 3), ('German silver coin', 3)]"
+AADA Iron Age.xlsx,IA silver,Type (Finnish),Type (Finnish),15,str,0,16,"[('Hevosenkenkäsolki', 23), ('Raha', 18), ('Rahariipus', 15), ('Hela', 7), ('Sormus', 4), ('Rengas', 3), ('Krusifiksi', 2), ('Solki', 2), ('Varras', 2), ('Risti', 1)]"
+AADA Iron Age.xlsx,IA silver,Subtype (Finnish),Subtype (Finnish),16,str,0,37,"[('Hevosenkenkäsolki; rullapäinen', 11), ('Arabialainen hopearaha; rahariipus', 8), ('Arabialainen hopearaha', 7), ('Hevosenkenkäsolki', 5), ('Hela; Itämainen hela; sydämenmuotoinen', 5), ('Sormus', 4), ('Hevosenkenkäsolki; nuppipäinen', 4), ('Rannerengas', 3), ('Hopearaha', 3), ('Saksalainen hopearaha', 3)]"
+AADA Iron Age.xlsx,IA silver,Certainty,Certainty,17,int,1,3,"[('1', 76), ('2', 4), ('3', 2)]"
+AADA Iron Age.xlsx,IA silver,Preroman IA,Preroman IA,18,bool,0,1,"[('False', 83)]"
+AADA Iron Age.xlsx,IA silver,Early Roman IA,Early Roman IA,19,bool,0,1,"[('False', 83)]"
+AADA Iron Age.xlsx,IA silver,Late Roman IA,Late Roman IA,20,bool,0,1,"[('False', 83)]"
+AADA Iron Age.xlsx,IA silver,Migration period,Migration period,21,bool,0,1,"[('False', 83)]"
+AADA Iron Age.xlsx,IA silver,Merovingian period,Merovingian period,22,bool,0,1,"[('False', 83)]"
+AADA Iron Age.xlsx,IA silver,Viking period,Viking period,23,bool,0,2,"[('True', 64), ('False', 19)]"
+AADA Iron Age.xlsx,IA silver,Crusade period,Crusade period,24,bool,0,2,"[('True', 52), ('False', 31)]"
+AADA Iron Age.xlsx,IA silver,1100-1300,1100-1300,25,bool,0,2,"[('False', 73), ('True', 10)]"
+AADA Iron Age.xlsx,IA silver,1400-1500,1400-1500,26,bool,0,1,"[('False', 83)]"
+AADA Iron Age.xlsx,IA silver,Settlement site,Settlement site,27,bool,0,2,"[('False', 81), ('True', 2)]"
+AADA Iron Age.xlsx,IA silver,Cremation cemetery,Cremation cemetery,28,bool,0,2,"[('False', 59), ('True', 24)]"
+AADA Iron Age.xlsx,IA silver,Inhumation cemetery,Inhumation cemetery,29,bool,0,2,"[('False', 45), ('True', 38)]"
+AADA Iron Age.xlsx,IA silver,Cairn,Cairn,30,bool,0,1,"[('False', 83)]"
+AADA Iron Age.xlsx,IA silver,Stray find,Stray find,31,bool,0,2,"[('False', 77), ('True', 6)]"
+AADA Iron Age.xlsx,IA silver,Hoard,Hoard,32,bool,0,2,"[('False', 76), ('True', 7)]"
+AADA Iron Age.xlsx,IA silver,Other context,Other context,33,bool,0,2,"[('False', 79), ('True', 4)]"
+AADA Iron Age.xlsx,IA silver,Integrity,Integrity,34,bool,0,2,"[('True', 48), ('False', 35)]"
+AADA Iron Age.xlsx,IA silver,Length (mm),Length (mm),35,int,48,24,"[('16', 5), ('37', 3), ('18', 2), ('47', 2), ('30', 2), ('55', 2), ('25', 2), ('19', 1), ('58', 1), ('22', 1)]"
+AADA Iron Age.xlsx,IA silver,Width (mm),Width (mm),36,int,65,14,"[('50', 4), ('52', 2), ('41', 1), ('7', 1), ('36', 1), ('31', 1), ('30', 1), ('91', 1), ('35', 1), ('23', 1)]"
+AADA Iron Age.xlsx,IA silver,Thickness (mm),Thickness (mm),37,int,76,6,"[('2', 2), ('4', 1), ('7', 1), ('103', 1), ('21', 1), ('25', 1)]"
+AADA Iron Age.xlsx,IA silver,Fragment length (mm),Fragment length (mm),38,int,78,4,"[('33', 2), ('27', 1), ('75', 1), ('32', 1)]"
+AADA Iron Age.xlsx,IA silver,Fragment width (mm),Fragment width (mm),39,int,79,2,"[('4', 3), ('10', 1)]"
+AADA Iron Age.xlsx,IA silver,Fragment thickness (mm),Fragment thickness (mm),40,int,81,2,"[('2', 1), ('3', 1)]"
+AADA Iron Age.xlsx,IA silver,Other notes (Finnish),Other notes (Finnish),41,str,4,76,"[('Fragmentti', 3), ('Litteä, harjava kaari; rullat ja neulan kilpi koristeltu pisteviivoin; kahdessa osassa, neula poikki', 2), ('peisen tasavartisen kaksipuoleisen krusifiksin katkelma. Ristissä ihmishahmo kädet levällään.', 1), ('a, jossa ripustusreikä. Raha oheisen lapun mukaan Basileios II - Konstantinus VIII (976-1025).', 1), ('Kaksi koristeltua hopealevyn palaa kaarevasta esineestä, mahdollisesti rannerenkaasta. Toisessa palassa vyömäistä koristelua, jossa nuorakuviota muistuttavaa leimausta, toisessa palassa rengasleimaa, pisteviivaa ja kolmiopisteleimaa.', 1), (""H LVIII, barbaarijäljennös Nass'ibn Ahmedin samanididirhemistä AD 913-942. Lyöntipaikka tuntematon."", 1), ('Hauta LXXXII, Luettelo: Otto Adelheid, reunassa pieni reikä.', 1), ('Augsburg 1045-63', 1), ('Hyvin pieni, arvioitu kuuluvan Thordman. Ryhmään III, ajoitus mahd. 1225-1250.', 1), ('Rahassa kiinni pronssilenkki. Hauta 4, AD 996-1000 Mosulissa lyöty Husam addaulah', 1)]"
+AADA Iron Age.xlsx,IA silver,[blank 42],,42,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 43],,43,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 44],,44,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 45],,45,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 46],,46,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 47],,47,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 48],,48,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 49],,49,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 50],,50,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 51],,51,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 52],,52,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 53],,53,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 54],,54,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 55],,55,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 56],,56,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 57],,57,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 58],,58,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 59],,59,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 60],,60,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 61],,61,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 62],,62,,83,0,[]
+AADA Iron Age.xlsx,IA silver,[blank 63],,63,,83,0,[]
+AADA Iron Age.xlsx,IA silver,Photo ID,Photo ID,64,str,0,81,"[('KM 16284_1', 2), ('KM 19000_2641', 2), ('KM 6645_1', 1), ('KM 6645_2', 1), ('KM 6645_4', 1), ('KM 6645_7', 1), ('KM 14196_226', 1), ('KM 14196_664', 1), ('KM 14318_356', 1), ('KM 14318_388', 1)]"
+AADA Iron Age.xlsx,IA iron,Phase,Phase,1,str,0,1,"[('IA', 1399)]"
+AADA Iron Age.xlsx,IA iron,Site id,Site id,2,str,0,265,"[('837010023', 141), ('853010004', 76), ('1000000171', 56), ('291010007', 55), ('680010008', 53), ('980010024', 50), ('83010004', 38), ('82010036', 28), ('220010002', 24), ('979010006', 21)]"
+AADA Iron Age.xlsx,IA iron,Municipality,Municipality,3,str,0,89,"[('Tampere', 146), ('Laitila', 117), ('Turku', 101), ('Raisio', 98), ('Eura', 74), ('Kuhmoinen', 67), ('Hämeenlinna', 61), ('Raasepori', 52), ('Hattula', 51), ('Salo', 50)]"
+AADA Iron Age.xlsx,IA iron,Site name,Site name,4,str,26,249,"[('Vilusenharju', 141), ('Ristimäki I-II', 76), ('Kylämäki', 59), ('Päijälän Linnavuori', 55), ('Tuomala', 53), ('Mikkola', 50), ('Kalomäki 2', 38), ('Myllymäki', 28), ('Domargård I', 24), ('Vainionmäki', 22)]"
+AADA Iron Age.xlsx,IA iron,Collection,Collection,5,str,10,5,"[('KM', 1235), ('TYA', 78), ('HM', 49), ('ÅM', 24), ('SatM', 3)]"
+AADA Iron Age.xlsx,IA iron,Main number,Main number,6,int,0,370,"[('17208', 107), ('6746', 55), ('19000', 53), ('22445', 49), ('18556', 27), ('18468', 26), ('19901', 26), ('16312', 25), ('14196', 23), ('6658', 14)]"
+AADA Iron Age.xlsx,IA iron,Subnumber,Subnumber,7,"float, int",24,328,"[('1', 283), ('2', 90), ('3', 54), ('4', 35), ('5', 29), ('6', 27), ('9', 18), ('7', 17), ('8', 15), ('17', 15)]"
+AADA Iron Age.xlsx,IA iron,[blank 8],,8,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,p,p,9,int,4,263,"[('6822432', 141), ('6715057', 76), ('6764470', 56), ('6837283', 55), ('6718440', 53), ('6831452', 50), ('6792971', 38), ('6788235', 28), ('6663430', 24), ('6759038', 21)]"
+AADA Iron Age.xlsx,IA iron,i,i,10,int,4,263,"[('3333690', 141), ('3243429', 76), ('3210650', 56), ('3404482', 55), ('3235246', 53), ('3319394', 50), ('3359632', 38), ('3356340', 28), ('3312339', 24), ('3251588', 21)]"
+AADA Iron Age.xlsx,IA iron,z,z,11,str,119,86,"[('120', 141), ('20', 127), ('15', 99), ('25', 58), ('17', 58), ('140', 57), ('125', 50), ('94', 40), ('30', 33), ('85', 30)]"
+AADA Iron Age.xlsx,IA iron,Category,Category,12,str,0,1,"[('Iron artefact', 1399)]"
+AADA Iron Age.xlsx,IA iron,Type,Type,13,str,0,33,"[('Iron spearhead', 501), ('Iron axe', 178), ('Iron arrowhead', 125), ('Iron sword', 123), ('Fire striker', 78), ('Iron knife', 44), ('Iron artefact', 33), ('Iron bit', 29), ('Pin', 27), ('Iron part of a shield', 25)]"
+AADA Iron Age.xlsx,IA iron,Subtype,Subtype,14,str,0,112,"[('Iron axe', 169), ('Iron spearhead', 129), ('Iron arrowhead', 120), ('Iron sword', 110), ('Petersen E type iron spearhead', 92), ('Socketed iron spearhead', 74), ('Iron ango spearhead', 73), ('Fire striker', 73), ('Petersen G type iron spearhead', 33), ('Iron knife', 33)]"
+AADA Iron Age.xlsx,IA iron,Type (Finnish),Type (Finnish),15,str,0,118,"[('Kirves', 169), ('Keihäänkärki', 129), ('Nuolenkärki', 120), ('Miekka', 110), ('Keihäänkärki; Petersen E', 92), ('Keihäänkärki; Putkellinen', 74), ('Keihäänkärki; Ango', 73), ('Tulusrauta', 73), ('Keihäänkärki; Petersen G', 33), ('Keihäänkärki; Ruodollinen', 32)]"
+AADA Iron Age.xlsx,IA iron,Certainty,Certainty,16,int,41,4,"[('1', 1151), ('2', 158), ('3', 36), ('0', 13)]"
+AADA Iron Age.xlsx,IA iron,Integrity,Integrity,17,bool,0,2,"[('True', 1074), ('False', 325)]"
+AADA Iron Age.xlsx,IA iron,Length (mm),Length (mm),18,int,519,282,"[('0', 25), ('160', 11), ('158', 11), ('70', 11), ('290', 10), ('370', 10), ('103', 9), ('140', 9), ('185', 9), ('365', 9)]"
+AADA Iron Age.xlsx,IA iron,Width (mm),Width (mm),19,int,799,110,"[('25', 31), ('0', 26), ('31', 19), ('21', 19), ('28', 17), ('36', 16), ('20', 15), ('35', 15), ('38', 15), ('23', 14)]"
+AADA Iron Age.xlsx,IA iron,Thickness (mm),Thickness (mm),20,int,1135,46,"[('0', 28), ('4', 22), ('5', 20), ('6', 17), ('9', 16), ('7', 12), ('15', 9), ('37', 8), ('13', 8), ('8', 8)]"
+AADA Iron Age.xlsx,IA iron,Fragment length (mm),Fragment length (mm),21,int,1255,68,"[('0', 28), ('255', 4), ('280', 3), ('80', 3), ('41', 3), ('170', 3), ('122', 3), ('90', 3), ('95', 3), ('93', 3)]"
+AADA Iron Age.xlsx,IA iron,Fragment width (mm),Fragment width (mm),22,int,1287,41,"[('0', 28), ('40', 7), ('22', 6), ('45', 5), ('16', 4), ('32', 4), ('29', 4), ('27', 3), ('14', 3), ('21', 3)]"
+AADA Iron Age.xlsx,IA iron,Fragment thickness (mm),Fragment thickness (mm),23,int,1317,19,"[('0', 35), ('6', 7), ('8', 6), ('4', 5), ('3', 5), ('17', 5), ('5', 2), ('52', 2), ('7', 2), ('20', 2)]"
+AADA Iron Age.xlsx,IA iron,Preroman IA,Preroman IA,24,bool,0,1,"[('False', 1399)]"
+AADA Iron Age.xlsx,IA iron,Early Roman IA,Early Roman IA,25,bool,0,2,"[('False', 1370), ('True', 29)]"
+AADA Iron Age.xlsx,IA iron,Late Roman IA,Late Roman IA,26,bool,0,2,"[('False', 1357), ('True', 42)]"
+AADA Iron Age.xlsx,IA iron,Migration period,Migration period,27,bool,0,2,"[('False', 1335), ('True', 64)]"
+AADA Iron Age.xlsx,IA iron,Merovingian period,Merovingian period,28,bool,0,2,"[('False', 948), ('True', 451)]"
+AADA Iron Age.xlsx,IA iron,Viking period,Viking period,29,bool,0,2,"[('True', 839), ('False', 560)]"
+AADA Iron Age.xlsx,IA iron,Crusade period,Crusade period,30,bool,0,2,"[('False', 1116), ('True', 283)]"
+AADA Iron Age.xlsx,IA iron,1100-1300,1100-1300,31,bool,0,2,"[('False', 1353), ('True', 46)]"
+AADA Iron Age.xlsx,IA iron,1400-1500,1400-1500,32,bool,0,2,"[('False', 1393), ('True', 6)]"
+AADA Iron Age.xlsx,IA iron,Settlement site,Settlement site,33,bool,0,2,"[('False', 1343), ('True', 56)]"
+AADA Iron Age.xlsx,IA iron,Cremation cemetery,Cremation cemetery,34,bool,0,2,"[('False', 798), ('True', 601)]"
+AADA Iron Age.xlsx,IA iron,Inhumation cemetery,Inhumation cemetery,35,bool,0,2,"[('False', 1044), ('True', 355)]"
+AADA Iron Age.xlsx,IA iron,Stray find,Stray find,36,bool,0,2,"[('False', 1062), ('True', 337)]"
+AADA Iron Age.xlsx,IA iron,Cairn,Cairn,37,bool,0,2,"[('False', 1286), ('True', 113)]"
+AADA Iron Age.xlsx,IA iron,Hoard,Hoard,38,bool,0,2,"[('False', 1397), ('True', 2)]"
+AADA Iron Age.xlsx,IA iron,Other context,Other context,39,bool,0,2,"[('False', 1330), ('True', 69)]"
+AADA Iron Age.xlsx,IA iron,Other notes (Finnish),Other notes (Finnish),40,str,255,687,"[('Katkelma', 10), ('Tarkista hillfortsista tyypittely', 10), ('Kahdessa osassa', 8), ('Hauta 2', 7), ('Linkitä!', 6), ('Hauta/kuoppa 22', 6), ('Mutkalle taivutettu; kahvaton', 6), ('Hauta III', 6), ('Tarkista tyyppi Taavilta', 6), ('Turun yliopistossa', 6)]"
+AADA Iron Age.xlsx,IA iron,[blank 41],,41,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 42],,42,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 43],,43,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 44],,44,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 45],,45,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 46],,46,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 47],,47,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 48],,48,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 49],,49,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 50],,50,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 51],,51,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 52],,52,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 53],,53,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 54],,54,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 55],,55,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 56],,56,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 57],,57,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 58],,58,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 59],,59,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 60],,60,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 61],,61,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 62],,62,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,[blank 63],,63,,1399,0,[]
+AADA Iron Age.xlsx,IA iron,Photo ID,Photo ID,64,str,0,904,"[('KM 16312_103', 4), ('KM 16312_229', 4), ('KM 17208_168', 4), ('KM 17208_611', 4), ('KM 19000_1763', 4), ('KM 19000_3070', 4), ('KM 16272_2', 3), ('22029_1', 2), ('22079_2', 2), ('22079_3', 2)]"
+AADA Iron Age.xlsx,IA amber,Phase,Phase,1,str,0,1,"[('IA', 1)]"
+AADA Iron Age.xlsx,IA amber,Site id,Site id,2,str,0,1,"[('979010006', 1)]"
+AADA Iron Age.xlsx,IA amber,Municipality,Municipality,3,str,0,1,"[('Pöytyä', 1)]"
+AADA Iron Age.xlsx,IA amber,Site name,Site name,4,str,0,1,"[('Anivehmaanmäki', 1)]"
+AADA Iron Age.xlsx,IA amber,Collection,Collection,5,str,0,1,"[('KM', 1)]"
+AADA Iron Age.xlsx,IA amber,Main number,Main number,6,int,0,1,"[('14196', 1)]"
+AADA Iron Age.xlsx,IA amber,Subnumber,Subnumber,7,int,0,1,"[('123', 1)]"
+AADA Iron Age.xlsx,IA amber,p,p,8,int,0,1,"[('6759038', 1)]"
+AADA Iron Age.xlsx,IA amber,i,i,9,int,0,1,"[('3251588', 1)]"
+AADA Iron Age.xlsx,IA amber,z,z,10,str,0,1,"[('55', 1)]"
+AADA Iron Age.xlsx,IA amber,Category,Category,11,str,0,1,"[('Amber artefacts', 1)]"
+AADA Iron Age.xlsx,IA amber,Type (Finnish),Type (Finnish),12,str,0,1,"[('Meripihkariipus', 1)]"
+AADA Iron Age.xlsx,IA amber,Preroman IA,Preroman IA,13,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Early Roman IA,Early Roman IA,14,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Late Roman IA,Late Roman IA,15,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Migration period,Migration period,16,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Merovingian period,Merovingian period,17,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Viking period,Viking period,18,bool,0,1,"[('True', 1)]"
+AADA Iron Age.xlsx,IA amber,Crusade period,Crusade period,19,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,1100-1300,1100-1300,20,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,1400-1500,1400-1500,21,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Settlement site,Settlement site,22,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Cremation cemetery,Cremation cemetery,23,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Inhumation cemetery,Inhumation cemetery,24,bool,0,1,"[('True', 1)]"
+AADA Iron Age.xlsx,IA amber,Stray find,Stray find,25,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Cairn,Cairn,26,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Hoard,Hoard,27,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Other context,Other context,28,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Certainty,Certainty,29,int,0,1,"[('1', 1)]"
+AADA Iron Age.xlsx,IA amber,Integrity,Integrity,30,bool,0,1,"[('False', 1)]"
+AADA Iron Age.xlsx,IA amber,Length (mm),Length (mm),31,,1,0,[]
+AADA Iron Age.xlsx,IA amber,Width (mm),Width (mm),32,,1,0,[]
+AADA Iron Age.xlsx,IA amber,Thickness (mm),Thickness (mm),33,,1,0,[]
+AADA Iron Age.xlsx,IA amber,Fragment length (mm),Fragment length (mm),34,int,0,1,"[('15', 1)]"
+AADA Iron Age.xlsx,IA amber,Fragment width (mm),Fragment width (mm),35,int,0,1,"[('9', 1)]"
+AADA Iron Age.xlsx,IA amber,Fragment thickness (mm),Fragment thickness (mm),36,,1,0,[]
+AADA Iron Age.xlsx,IA amber,Other notes (Finnish),Other notes (Finnish),37,str,0,1,"[('Hauta LI, pitkänomainen, katkennut', 1)]"
+AADA Iron Age.xlsx,IA amber,[blank 38],,38,,1,0,[]
+AADA Iron Age.xlsx,IA amber,[blank 39],,39,,1,0,[]
+AADA Iron Age.xlsx,IA amber,[blank 40],,40,,1,0,[]
+AADA Iron Age.xlsx,IA amber,[blank 41],,41,,1,0,[]
+AADA Iron Age.xlsx,IA amber,Photo ID,Photo ID,42,str,0,1,"[('KM 14196_123', 1)]"

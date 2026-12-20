@@ -1,0 +1,244 @@
+@prefix aada: <https://w3id.org/aada-kg/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix geo1: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+aada:Amber a owl:Class ;
+    rdfs:label "Amber"@en ;
+    rdfs:comment "An artefact from the selected Stone Age amber sheet."@en ;
+    rdfs:subClassOf aada:Artefact ;
+    owl:disjointWith aada:BronzeObject,
+        aada:IronArtefact,
+        aada:SilverGoldArtefact .
+
+aada:Bead a owl:Class ;
+    rdfs:label "Bead"@en ;
+    rdfs:comment "An Iron Age bead whose material can vary."@en ;
+    rdfs:subClassOf aada:Artefact .
+
+aada:FoundAtSiteArtefact a owl:Class ;
+    rdfs:label "Found At Site Artefact"@en ;
+    rdfs:comment "An artefact with a recorded find site and only archaeological-site fillers."@en ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( aada:Artefact [ a owl:Restriction ;
+                        owl:onProperty aada:foundAt ;
+                        owl:someValuesFrom aada:ArchaeologicalSite ] [ a owl:Restriction ;
+                        owl:allValuesFrom aada:ArchaeologicalSite ;
+                        owl:onProperty aada:foundAt ] ) ] .
+
+aada:IronAgeBronzeArtefact a owl:Class ;
+    rdfs:label "Iron Age Bronze Artefact"@en ;
+    rdfs:comment "A BronzeObject with Iron Age among its phases."@en ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( aada:BronzeObject [ a owl:Restriction ;
+                        owl:hasValue <https://w3id.org/aada-kg/period/IronAge> ;
+                        owl:onProperty aada:hasPhase ] ) ] .
+
+aada:NonMetalArtefact a owl:Class ;
+    rdfs:label "Non Metal Artefact"@en ;
+    rdfs:comment "An artefact whose membership in the metal union is logically excluded."@en ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( aada:Artefact [ a owl:Class ;
+                        owl:complementOf aada:MetalArtefact ] ) ] .
+
+aada:PhotographedArtefact a owl:Class ;
+    rdfs:label "Photographed Artefact"@en ;
+    rdfs:comment "An artefact with at least one Photograph reference."@en ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( aada:Artefact [ a owl:Restriction ;
+                        owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass aada:Photograph ;
+                        owl:onProperty aada:hasPhoto ] ) ] .
+
+aada:StoneTool a owl:Class ;
+    rdfs:label "Stone Tool"@en ;
+    rdfs:comment "A stone artefact from the selected Stone Age stone sheet."@en ;
+    rdfs:subClassOf aada:Artefact ;
+    owl:disjointWith aada:BronzeObject,
+        aada:IronArtefact,
+        aada:SilverGoldArtefact .
+
+aada:artefactTypeLabel a owl:DatatypeProperty ;
+    rdfs:label "artefact Type Label"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range xsd:string .
+
+aada:certainty a owl:DatatypeProperty ;
+    rdfs:label "certainty"@en ;
+    rdfs:domain aada:TypeIdentification ;
+    rdfs:range xsd:integer .
+
+aada:collectionNumber a owl:DatatypeProperty ;
+    rdfs:label "collection Number"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf dcterms:identifier .
+
+aada:hasMaterial a owl:ObjectProperty ;
+    rdfs:label "has Material"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:Material .
+
+aada:hasSubPeriod a owl:ObjectProperty ;
+    rdfs:label "has Sub Period"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:SubPeriod .
+
+aada:heldBy a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "held By"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:Museum .
+
+aada:identifiedAs a owl:ObjectProperty ;
+    rdfs:label "identified As"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:TypeIdentification .
+
+aada:latitude a owl:DatatypeProperty ;
+    rdfs:label "latitude"@en ;
+    rdfs:domain aada:ArchaeologicalSite ;
+    rdfs:range xsd:decimal ;
+    rdfs:subPropertyOf geo1:lat .
+
+aada:locatedInMunicipality a owl:ObjectProperty ;
+    rdfs:label "located In Municipality"@en ;
+    rdfs:domain aada:ArchaeologicalSite ;
+    rdfs:range aada:Municipality .
+
+aada:longitude a owl:DatatypeProperty ;
+    rdfs:label "longitude"@en ;
+    rdfs:domain aada:ArchaeologicalSite ;
+    rdfs:range xsd:decimal ;
+    rdfs:subPropertyOf geo1:long .
+
+aada:ontology a owl:Ontology ;
+    rdfs:label "AADA Knowledge Graph"@en .
+
+aada:partOfCollection a owl:ObjectProperty ;
+    rdfs:label "part Of Collection"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:Collection .
+
+aada:photoId a owl:DatatypeProperty ;
+    rdfs:label "photo Id"@en ;
+    rdfs:domain aada:Photograph ;
+    rdfs:range xsd:string .
+
+aada:siteId a owl:DatatypeProperty ;
+    rdfs:label "site Id"@en ;
+    rdfs:domain aada:ArchaeologicalSite ;
+    rdfs:range xsd:string .
+
+aada:siteName a owl:DatatypeProperty ;
+    rdfs:label "site Name"@en ;
+    rdfs:domain aada:ArchaeologicalSite ;
+    rdfs:range xsd:string .
+
+dcterms:identifier a owl:DatatypeProperty .
+
+geo1:lat a owl:DatatypeProperty .
+
+geo1:long a owl:DatatypeProperty .
+
+aada:Collection a owl:Class ;
+    rdfs:label "Collection"@en ;
+    rdfs:comment "A catalogue accession group identified within a museum."@en .
+
+aada:Material a owl:Class ;
+    rdfs:label "Material"@en ;
+    rdfs:comment "A material concept used to describe artefact composition."@en .
+
+aada:MetalArtefact a owl:Class ;
+    rdfs:label "Metal Artefact"@en ;
+    rdfs:comment "A member of at least one of the three designated metal artefact classes."@en ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( aada:BronzeObject aada:IronArtefact aada:SilverGoldArtefact ) ] .
+
+aada:Municipality a owl:Class ;
+    rdfs:label "Municipality"@en ;
+    rdfs:comment "A municipality or historical local administrative area as identified in AADA."@en .
+
+aada:Museum a owl:Class ;
+    rdfs:label "Museum"@en ;
+    rdfs:comment "An institution represented by a documented collection signum."@en .
+
+aada:SubPeriod a owl:Class ;
+    rdfs:label "Sub Period"@en ;
+    rdfs:comment "A finer chronological designation recorded by a source flag."@en .
+
+aada:hasPhase a owl:ObjectProperty ;
+    rdfs:label "has Phase"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:Period .
+
+aada:hasPhoto a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has Photo"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:Photograph .
+
+aada:TypeIdentification a owl:Class ;
+    rdfs:label "Type Identification"@en ;
+    rdfs:comment "A typological assignment and its optional certainty for one artefact."@en .
+
+aada:foundAt a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "found At"@en ;
+    rdfs:domain aada:Artefact ;
+    rdfs:range aada:ArchaeologicalSite .
+
+<https://w3id.org/aada-kg/period/BronzeAge> a owl:NamedIndividual,
+        aada:Period ;
+    rdfs:label "Bronze Age"@en ;
+    rdfs:comment "1900–500 calBC"@en .
+
+<https://w3id.org/aada-kg/period/StoneAge> a owl:NamedIndividual,
+        aada:Period ;
+    rdfs:label "Stone Age"@en ;
+    rdfs:comment "8900–1900 calBC"@en .
+
+aada:IronArtefact a owl:Class ;
+    rdfs:label "Iron Artefact"@en ;
+    rdfs:comment "An artefact classified by the selected Iron Age iron sheet."@en ;
+    rdfs:subClassOf aada:Artefact .
+
+aada:Photograph a owl:Class ;
+    rdfs:label "Photograph"@en ;
+    rdfs:comment "An artefact-specific reference to source photographic documentation."@en .
+
+aada:SilverGoldArtefact a owl:Class ;
+    rdfs:label "Silver Gold Artefact"@en ;
+    rdfs:comment "An entry in the Iron Age silver and gold category."@en ;
+    rdfs:subClassOf aada:Artefact .
+
+<https://w3id.org/aada-kg/period/IronAge> a owl:NamedIndividual,
+        aada:Period ;
+    rdfs:label "Iron Age"@en ;
+    rdfs:comment "500 calBC–1300 calAD"@en .
+
+aada:BronzeObject a owl:Class ;
+    rdfs:label "Bronze Object"@en ;
+    rdfs:comment "A bronze artefact from the selected Bronze or Iron Age bronze sheets."@en ;
+    rdfs:subClassOf aada:Artefact .
+
+aada:Period a owl:Class ;
+    rdfs:label "Period"@en ;
+    rdfs:comment "One of the three broad periods of Finnish prehistory used in AADA."@en ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( <https://w3id.org/aada-kg/period/StoneAge> <https://w3id.org/aada-kg/period/BronzeAge> <https://w3id.org/aada-kg/period/IronAge> ) ] .
+
+aada:ArchaeologicalSite a owl:Class ;
+    rdfs:label "Archaeological Site"@en ;
+    rdfs:comment "A source-identified archaeological find location."@en .
+
+aada:Artefact a owl:Class ;
+    rdfs:label "Artefact"@en ;
+    rdfs:comment "A selected single-artefact collection entry in AADA."@en .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( <https://w3id.org/aada-kg/period/StoneAge> <https://w3id.org/aada-kg/period/BronzeAge> <https://w3id.org/aada-kg/period/IronAge> ) .
+

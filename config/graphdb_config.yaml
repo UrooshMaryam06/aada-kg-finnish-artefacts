@@ -1,0 +1,4 @@
+endpoint: http://localhost:7200/repositories/aada
+repository: aada
+timeout_seconds: 90
+ruleset: owl2-rl

@@ -1,0 +1,1270 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+rdf:HTML a rdfs:Datatype ;
+    owl:sameAs rdf:HTML .
+
+rdf:PlainLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:PlainLiteral .
+
+rdf:XMLLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:XMLLiteral .
+
+rdf:first owl:sameAs rdf:first .
+
+rdf:langString a rdfs:Datatype ;
+    owl:sameAs rdf:langString .
+
+() owl:sameAs () .
+
+rdf:rest owl:sameAs rdf:rest .
+
+rdf:type owl:sameAs rdf:type .
+
+rdfs:Literal a rdfs:Datatype ;
+    owl:sameAs rdfs:Literal .
+
+rdfs:comment a owl:AnnotationProperty ;
+    owl:sameAs rdfs:comment .
+
+rdfs:domain owl:sameAs rdfs:domain .
+
+rdfs:isDefinedBy a owl:AnnotationProperty ;
+    owl:sameAs rdfs:isDefinedBy .
+
+rdfs:label a owl:AnnotationProperty ;
+    owl:sameAs rdfs:label .
+
+rdfs:range owl:sameAs rdfs:range .
+
+rdfs:seeAlso a owl:AnnotationProperty ;
+    owl:sameAs rdfs:seeAlso .
+
+rdfs:subClassOf owl:sameAs rdfs:subClassOf .
+
+rdfs:subPropertyOf owl:sameAs rdfs:subPropertyOf .
+
+xsd:NCName a rdfs:Datatype ;
+    owl:sameAs xsd:NCName .
+
+xsd:NMTOKEN a rdfs:Datatype ;
+    owl:sameAs xsd:NMTOKEN .
+
+xsd:Name a rdfs:Datatype ;
+    owl:sameAs xsd:Name .
+
+xsd:anyURI a rdfs:Datatype ;
+    owl:sameAs xsd:anyURI .
+
+xsd:base64Binary a rdfs:Datatype ;
+    owl:sameAs xsd:base64Binary .
+
+xsd:boolean a rdfs:Datatype ;
+    owl:sameAs xsd:boolean .
+
+xsd:byte a rdfs:Datatype ;
+    owl:sameAs xsd:byte .
+
+xsd:date a rdfs:Datatype ;
+    owl:sameAs xsd:date .
+
+xsd:dateTime a rdfs:Datatype ;
+    owl:sameAs xsd:dateTime .
+
+xsd:dateTimeStamp a rdfs:Datatype ;
+    owl:sameAs xsd:dateTimeStamp .
+
+xsd:double a rdfs:Datatype ;
+    owl:sameAs xsd:double .
+
+xsd:float a rdfs:Datatype ;
+    owl:sameAs xsd:float .
+
+xsd:hexBinary a rdfs:Datatype ;
+    owl:sameAs xsd:hexBinary .
+
+xsd:int a rdfs:Datatype ;
+    owl:sameAs xsd:int .
+
+xsd:language a rdfs:Datatype ;
+    owl:sameAs xsd:language .
+
+xsd:long a rdfs:Datatype ;
+    owl:sameAs xsd:long .
+
+xsd:negativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:negativeInteger .
+
+xsd:nonPositiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonPositiveInteger .
+
+xsd:normalizedString a rdfs:Datatype ;
+    owl:sameAs xsd:normalizedString .
+
+xsd:positiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:positiveInteger .
+
+xsd:short a rdfs:Datatype ;
+    owl:sameAs xsd:short .
+
+xsd:time a rdfs:Datatype ;
+    owl:sameAs xsd:time .
+
+xsd:token a rdfs:Datatype ;
+    owl:sameAs xsd:token .
+
+xsd:unsignedByte a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedByte .
+
+xsd:unsignedInt a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedInt .
+
+xsd:unsignedLong a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedLong .
+
+xsd:unsignedShort a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedShort .
+
+owl:AllDifferent owl:sameAs owl:AllDifferent .
+
+owl:DatatypeProperty owl:sameAs owl:DatatypeProperty .
+
+owl:FunctionalProperty owl:sameAs owl:FunctionalProperty .
+
+owl:InverseFunctionalProperty owl:sameAs owl:InverseFunctionalProperty .
+
+owl:NamedIndividual owl:sameAs owl:NamedIndividual .
+
+owl:ObjectProperty owl:sameAs owl:ObjectProperty .
+
+owl:Ontology owl:sameAs owl:Ontology .
+
+owl:Restriction owl:sameAs owl:Restriction .
+
+owl:allValuesFrom owl:sameAs owl:allValuesFrom .
+
+owl:backwardCompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:backwardCompatibleWith .
+
+owl:complementOf owl:sameAs owl:complementOf .
+
+owl:deprecated a owl:AnnotationProperty ;
+    owl:sameAs owl:deprecated .
+
+owl:disjointWith owl:sameAs owl:disjointWith .
+
+owl:distinctMembers owl:sameAs owl:distinctMembers .
+
+owl:equivalentClass owl:sameAs owl:equivalentClass .
+
+owl:equivalentProperty owl:sameAs owl:equivalentProperty .
+
+owl:hasValue owl:sameAs owl:hasValue .
+
+owl:incompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:incompatibleWith .
+
+owl:intersectionOf owl:sameAs owl:intersectionOf .
+
+owl:minQualifiedCardinality owl:sameAs owl:minQualifiedCardinality .
+
+owl:onClass owl:sameAs owl:onClass .
+
+owl:onProperty owl:sameAs owl:onProperty .
+
+owl:oneOf owl:sameAs owl:oneOf .
+
+owl:priorVersion a owl:AnnotationProperty ;
+    owl:sameAs owl:priorVersion .
+
+owl:sameAs owl:sameAs owl:sameAs .
+
+owl:someValuesFrom owl:sameAs owl:someValuesFrom .
+
+owl:unionOf owl:sameAs owl:unionOf .
+
+owl:versionInfo a owl:AnnotationProperty ;
+    owl:sameAs owl:versionInfo .
+
+<https://w3id.org/aada-kg/artefact/KM_11943_1> a _:n025df1b4e9834d9b82147de9199522a1b2,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    dcterms:identifier "KM 11943:1"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_11943_1> .
+
+<https://w3id.org/aada-kg/artefact/KM_14532> a _:n025df1b4e9834d9b82147de9199522a1b19,
+        _:n025df1b4e9834d9b82147de9199522a1b2,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    dcterms:identifier "KM 14532"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_14532> .
+
+<https://w3id.org/aada-kg/artefact/KM_20648_2> a _:n025df1b4e9834d9b82147de9199522a1b2,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    dcterms:identifier "KM 20648:2"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_20648_2> .
+
+<https://w3id.org/aada-kg/artefact/KM_21965_1> a _:n025df1b4e9834d9b82147de9199522a1b19,
+        _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b7,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/IronAgeBronzeArtefact>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    dcterms:identifier "KM 21965:1"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_21965_1> .
+
+<https://w3id.org/aada-kg/artefact/KM_21967_1> a _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    dcterms:identifier "KM 21967:1"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_21967_1> .
+
+<https://w3id.org/aada-kg/artefact/KM_22020_17> a _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    dcterms:identifier "KM 22020:17"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_22020_17> .
+
+<https://w3id.org/aada-kg/artefact/KM_452> a _:n025df1b4e9834d9b82147de9199522a1b2,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    dcterms:identifier "KM 452"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_452> .
+
+<https://w3id.org/aada-kg/artefact/KM_6645_1> a _:n025df1b4e9834d9b82147de9199522a1b19,
+        _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    dcterms:identifier "KM 6645:1"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/KM_6645_1> .
+
+<https://w3id.org/aada-kg/artefact/TMM_12960_1> a _:n025df1b4e9834d9b82147de9199522a1b2,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    dcterms:identifier "TMM 12960:1"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/TMM_12960_1> .
+
+<https://w3id.org/aada-kg/artefact/TYA_331_939> a _:n025df1b4e9834d9b82147de9199522a1b2,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    dcterms:identifier "TYA 331:939"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/TYA_331_939> .
+
+<https://w3id.org/aada-kg/artefact/row~ia-iron-2> a _:n025df1b4e9834d9b82147de9199522a1b19,
+        _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    dcterms:identifier "22029:1"^^xsd:string ;
+    owl:sameAs <https://w3id.org/aada-kg/artefact/row~ia-iron-2> .
+
+<https://w3id.org/aada-kg/collection/KM_11943> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_11943> .
+
+<https://w3id.org/aada-kg/collection/KM_14532> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_14532> .
+
+<https://w3id.org/aada-kg/collection/KM_20648> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_20648> .
+
+<https://w3id.org/aada-kg/collection/KM_21965> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_21965> .
+
+<https://w3id.org/aada-kg/collection/KM_21967> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_21967> .
+
+<https://w3id.org/aada-kg/collection/KM_22020> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_22020> .
+
+<https://w3id.org/aada-kg/collection/KM_452> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_452> .
+
+<https://w3id.org/aada-kg/collection/KM_6645> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/KM_6645> .
+
+<https://w3id.org/aada-kg/collection/TMM_12960> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/TMM_12960> .
+
+<https://w3id.org/aada-kg/collection/TYA_331> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/collection/TYA_331> .
+
+<https://w3id.org/aada-kg/identification/KM_11943_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_11943_1> .
+
+<https://w3id.org/aada-kg/identification/KM_14532> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_14532> .
+
+<https://w3id.org/aada-kg/identification/KM_20648_2> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_20648_2> .
+
+<https://w3id.org/aada-kg/identification/KM_21965_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_21965_1> .
+
+<https://w3id.org/aada-kg/identification/KM_21967_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_21967_1> .
+
+<https://w3id.org/aada-kg/identification/KM_22020_17> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_22020_17> .
+
+<https://w3id.org/aada-kg/identification/KM_452> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_452> .
+
+<https://w3id.org/aada-kg/identification/KM_6645_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/KM_6645_1> .
+
+<https://w3id.org/aada-kg/identification/TMM_12960_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/TMM_12960_1> .
+
+<https://w3id.org/aada-kg/identification/TYA_331_939> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/TYA_331_939> .
+
+<https://w3id.org/aada-kg/identification/row~ia-iron-2> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/identification/row~ia-iron-2> .
+
+<https://w3id.org/aada-kg/material/Amber> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/material/Amber> .
+
+<https://w3id.org/aada-kg/material/Bronze> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/material/Bronze> .
+
+<https://w3id.org/aada-kg/material/Gold> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/material/Gold> .
+
+<https://w3id.org/aada-kg/material/Iron> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/material/Iron> .
+
+<https://w3id.org/aada-kg/material/Silver> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/material/Silver> .
+
+<https://w3id.org/aada-kg/material/Stone> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/material/Stone> .
+
+<https://w3id.org/aada-kg/municipality/Kemi%C3%B6nsaari> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Kemi%C3%B6nsaari> .
+
+<https://w3id.org/aada-kg/municipality/Kuhmoinen> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Kuhmoinen> .
+
+<https://w3id.org/aada-kg/municipality/Kurikka> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Kurikka> .
+
+<https://w3id.org/aada-kg/municipality/Lahti> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Lahti> .
+
+<https://w3id.org/aada-kg/municipality/Laitila> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Laitila> .
+
+<https://w3id.org/aada-kg/municipality/Raasepori> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Raasepori> .
+
+<https://w3id.org/aada-kg/municipality/Sastamala> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Sastamala> .
+
+<https://w3id.org/aada-kg/municipality/Tohmaj%C3%A4rvi> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Tohmaj%C3%A4rvi> .
+
+<https://w3id.org/aada-kg/municipality/Turku> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/municipality/Turku> .
+
+<https://w3id.org/aada-kg/museum/KM> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/museum/KM> .
+
+<https://w3id.org/aada-kg/museum/TMM> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/museum/TMM> .
+
+<https://w3id.org/aada-kg/museum/TYA> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/museum/TYA> .
+
+<https://w3id.org/aada-kg/ontology> owl:sameAs <https://w3id.org/aada-kg/ontology> .
+
+<https://w3id.org/aada-kg/period/BronzeAge> a _:n025df1b4e9834d9b82147de9199522a1b23,
+        owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/period/BronzeAge> .
+
+<https://w3id.org/aada-kg/period/IronAge> a _:n025df1b4e9834d9b82147de9199522a1b23,
+        owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/period/IronAge> .
+
+<https://w3id.org/aada-kg/period/StoneAge> a _:n025df1b4e9834d9b82147de9199522a1b23,
+        owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/period/StoneAge> .
+
+<https://w3id.org/aada-kg/photo/KM_11943_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_11943_1> .
+
+<https://w3id.org/aada-kg/photo/KM_14532> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_14532> .
+
+<https://w3id.org/aada-kg/photo/KM_20648_2> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_20648_2> .
+
+<https://w3id.org/aada-kg/photo/KM_21965_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_21965_1> .
+
+<https://w3id.org/aada-kg/photo/KM_21967_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_21967_1> .
+
+<https://w3id.org/aada-kg/photo/KM_22020_17> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_22020_17> .
+
+<https://w3id.org/aada-kg/photo/KM_452> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_452> .
+
+<https://w3id.org/aada-kg/photo/KM_6645_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/KM_6645_1> .
+
+<https://w3id.org/aada-kg/photo/TMM_12960_1> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/TMM_12960_1> .
+
+<https://w3id.org/aada-kg/photo/TYA_331_939> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/TYA_331_939> .
+
+<https://w3id.org/aada-kg/photo/row~ia-iron-2> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/photo/row~ia-iron-2> .
+
+<https://w3id.org/aada-kg/site/1000000104> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/1000000104> .
+
+<https://w3id.org/aada-kg/site/1000000118> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/1000000118> .
+
+<https://w3id.org/aada-kg/site/164010020> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/164010020> ;
+    ns1:lat 62.3758224 ;
+    ns1:long 22.8274949 .
+
+<https://w3id.org/aada-kg/site/220040000> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/220040000> ;
+    ns1:lat 60.076831 ;
+    ns1:long 23.6788897 .
+
+<https://w3id.org/aada-kg/site/291010007> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/291010007> .
+
+<https://w3id.org/aada-kg/site/398010021> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/398010021> .
+
+<https://w3id.org/aada-kg/site/848010003> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/848010003> .
+
+<https://w3id.org/aada-kg/site/853010014> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/853010014> .
+
+<https://w3id.org/aada-kg/site/853010022> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/853010022> .
+
+<https://w3id.org/aada-kg/site/a579> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/a579> .
+
+<https://w3id.org/aada-kg/site/turku203> a owl:Thing ;
+    owl:sameAs <https://w3id.org/aada-kg/site/turku203> .
+
+"1"^^xsd:nonNegativeInteger a xsd:decimal,
+        xsd:integer,
+        xsd:nonNegativeInteger ;
+    owl:sameAs "1"^^xsd:nonNegativeInteger .
+
+1 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 1 .
+
+"1000000104"^^xsd:string a xsd:string ;
+    owl:sameAs "1000000104"^^xsd:string .
+
+"1000000118"^^xsd:string a xsd:string ;
+    owl:sameAs "1000000118"^^xsd:string .
+
+"164010020"^^xsd:string a xsd:string ;
+    owl:sameAs "164010020"^^xsd:string .
+
+"220040000"^^xsd:string a xsd:string ;
+    owl:sameAs "220040000"^^xsd:string .
+
+"22029_1"^^xsd:string a xsd:string ;
+    owl:sameAs "22029_1"^^xsd:string .
+
+"291010007"^^xsd:string a xsd:string ;
+    owl:sameAs "291010007"^^xsd:string .
+
+"398010021"^^xsd:string a xsd:string ;
+    owl:sameAs "398010021"^^xsd:string .
+
+"848010003"^^xsd:string a xsd:string ;
+    owl:sameAs "848010003"^^xsd:string .
+
+"853010014"^^xsd:string a xsd:string ;
+    owl:sameAs "853010014"^^xsd:string .
+
+"853010022"^^xsd:string a xsd:string ;
+    owl:sameAs "853010022"^^xsd:string .
+
+"Amber" owl:sameAs "Amber" .
+
+"Amber piece" owl:sameAs "Amber piece" .
+
+"Amber piece"^^xsd:string a xsd:string ;
+    owl:sameAs "Amber piece"^^xsd:string .
+
+"Bronze" owl:sameAs "Bronze" .
+
+"Bronze axe"^^xsd:string a xsd:string ;
+    owl:sameAs "Bronze axe"^^xsd:string .
+
+"Bronze axe / Palstave" owl:sameAs "Bronze axe / Palstave" .
+
+"Cross pendant"^^xsd:string a xsd:string ;
+    owl:sameAs "Cross pendant"^^xsd:string .
+
+"Cross pendant / Silver crucifix pendant" owl:sameAs "Cross pendant / Silver crucifix pendant" .
+
+"Glass bead"^^xsd:string a xsd:string ;
+    owl:sameAs "Glass bead"^^xsd:string .
+
+"Glass bead" owl:sameAs "Glass bead" .
+
+"Glass bead / Glass bead (eye bead)" owl:sameAs "Glass bead / Glass bead (eye bead)" .
+
+"Gold" owl:sameAs "Gold" .
+
+"Hevosenkenkäsolki" owl:sameAs "Hevosenkenkäsolki" .
+
+"Hevosenkenkäsolki"^^xsd:string a xsd:string ;
+    owl:sameAs "Hevosenkenkäsolki"^^xsd:string .
+
+"Iron" owl:sameAs "Iron" .
+
+"Iron spearhead"^^xsd:string a xsd:string ;
+    owl:sameAs "Iron spearhead"^^xsd:string .
+
+"Iron spearhead / Petersen M type iron spearhead" owl:sameAs "Iron spearhead / Petersen M type iron spearhead" .
+
+"Jokiniemi"^^xsd:string a xsd:string ;
+    owl:sameAs "Jokiniemi"^^xsd:string .
+
+"KM 11943" owl:sameAs "KM 11943" .
+
+"KM 11943_1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 11943_1"^^xsd:string .
+
+"KM 14532" owl:sameAs "KM 14532" .
+
+"KM 20648" owl:sameAs "KM 20648" .
+
+"KM 20648_2"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 20648_2"^^xsd:string .
+
+"KM 21965" owl:sameAs "KM 21965" .
+
+"KM 21965_1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 21965_1"^^xsd:string .
+
+"KM 21967" owl:sameAs "KM 21967" .
+
+"KM 21967_1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 21967_1"^^xsd:string .
+
+"KM 22020" owl:sameAs "KM 22020" .
+
+"KM 22020_17"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 22020_17"^^xsd:string .
+
+"KM 452" owl:sameAs "KM 452" .
+
+"KM 6645" owl:sameAs "KM 6645" .
+
+"KM 6645_1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 6645_1"^^xsd:string .
+
+"Kemiönsaari" owl:sameAs "Kemiönsaari" .
+
+"Kotirinne"^^xsd:string a xsd:string ;
+    owl:sameAs "Kotirinne"^^xsd:string .
+
+"Kuhmoinen" owl:sameAs "Kuhmoinen" .
+
+"Kurikka" owl:sameAs "Kurikka" .
+
+"Lahti" owl:sameAs "Lahti" .
+
+"Laitila" owl:sameAs "Laitila" .
+
+"Landsbroström"^^xsd:string a xsd:string ;
+    owl:sameAs "Landsbroström"^^xsd:string .
+
+"Laulaja"^^xsd:string a xsd:string ;
+    owl:sameAs "Laulaja"^^xsd:string .
+
+"National Museum of Finland" owl:sameAs "National Museum of Finland" .
+
+"Other stone artefact"^^xsd:string a xsd:string ;
+    owl:sameAs "Other stone artefact"^^xsd:string .
+
+"Other stone artefact / Whetstone pendant" owl:sameAs "Other stone artefact / Whetstone pendant" .
+
+"Paakkolanmäki 1"^^xsd:string a xsd:string ;
+    owl:sameAs "Paakkolanmäki 1"^^xsd:string .
+
+"Päijälän Linnavuori"^^xsd:string a xsd:string ;
+    owl:sameAs "Päijälän Linnavuori"^^xsd:string .
+
+"Pärkö"^^xsd:string a xsd:string ;
+    owl:sameAs "Pärkö"^^xsd:string .
+
+"Raasepori" owl:sameAs "Raasepori" .
+
+"Sastamala" owl:sameAs "Sastamala" .
+
+"Silver" owl:sameAs "Silver" .
+
+"Soukainen"^^xsd:string a xsd:string ;
+    owl:sameAs "Soukainen"^^xsd:string .
+
+"Stone" owl:sameAs "Stone" .
+
+"Stone chisel"^^xsd:string a xsd:string ;
+    owl:sameAs "Stone chisel"^^xsd:string .
+
+"Stone chisel / Double chisel" owl:sameAs "Stone chisel / Double chisel" .
+
+"Stone shaft-hole axe"^^xsd:string a xsd:string ;
+    owl:sameAs "Stone shaft-hole axe"^^xsd:string .
+
+"Stone shaft-hole axe / Battle axe" owl:sameAs "Stone shaft-hole axe / Battle axe" .
+
+"Stone spearhead"^^xsd:string a xsd:string ;
+    owl:sameAs "Stone spearhead"^^xsd:string .
+
+"Stone spearhead / Leaf-shaped slate spearhead" owl:sameAs "Stone spearhead / Leaf-shaped slate spearhead" .
+
+"Stora Ängeskär"^^xsd:string a xsd:string ;
+    owl:sameAs "Stora Ängeskär"^^xsd:string .
+
+"TMM 12960" owl:sameAs "TMM 12960" .
+
+"TMM 12960_1"^^xsd:string a xsd:string ;
+    owl:sameAs "TMM 12960_1"^^xsd:string .
+
+"TYA 331" owl:sameAs "TYA 331" .
+
+"TYA 331_939"^^xsd:string a xsd:string ;
+    owl:sameAs "TYA 331_939"^^xsd:string .
+
+"Tohmajärvi" owl:sameAs "Tohmajärvi" .
+
+"Turku" owl:sameAs "Turku" .
+
+"Turku Museum Centre" owl:sameAs "Turku Museum Centre" .
+
+"Tyrvää"^^xsd:string a xsd:string ;
+    owl:sameAs "Tyrvää"^^xsd:string .
+
+"University of Turku Archaeology" owl:sameAs "University of Turku Archaeology" .
+
+"Virusmäki"^^xsd:string a xsd:string ;
+    owl:sameAs "Virusmäki"^^xsd:string .
+
+"a579"^^xsd:string a xsd:string ;
+    owl:sameAs "a579"^^xsd:string .
+
+"turku203"^^xsd:string a xsd:string ;
+    owl:sameAs "turku203"^^xsd:string .
+
+"1900–500 calBC"@en owl:sameAs "1900–500 calBC"@en .
+
+"500 calBC–1300 calAD"@en owl:sameAs "500 calBC–1300 calAD"@en .
+
+"8900–1900 calBC"@en owl:sameAs "8900–1900 calBC"@en .
+
+"A BronzeObject with Iron Age among its phases."@en owl:sameAs "A BronzeObject with Iron Age among its phases."@en .
+
+"A bronze artefact from the selected Bronze or Iron Age bronze sheets."@en owl:sameAs "A bronze artefact from the selected Bronze or Iron Age bronze sheets."@en .
+
+"A catalogue accession group identified within a museum."@en owl:sameAs "A catalogue accession group identified within a museum."@en .
+
+"A finer chronological designation recorded by a source flag."@en owl:sameAs "A finer chronological designation recorded by a source flag."@en .
+
+"A material concept used to describe artefact composition."@en owl:sameAs "A material concept used to describe artefact composition."@en .
+
+"A member of at least one of the three designated metal artefact classes."@en owl:sameAs "A member of at least one of the three designated metal artefact classes."@en .
+
+"A municipality or historical local administrative area as identified in AADA."@en owl:sameAs "A municipality or historical local administrative area as identified in AADA."@en .
+
+"A selected single-artefact collection entry in AADA."@en owl:sameAs "A selected single-artefact collection entry in AADA."@en .
+
+"A source-identified archaeological find location."@en owl:sameAs "A source-identified archaeological find location."@en .
+
+"A stone artefact from the selected Stone Age stone sheet."@en owl:sameAs "A stone artefact from the selected Stone Age stone sheet."@en .
+
+"A typological assignment and its optional certainty for one artefact."@en owl:sameAs "A typological assignment and its optional certainty for one artefact."@en .
+
+"AADA Knowledge Graph"@en owl:sameAs "AADA Knowledge Graph"@en .
+
+"Amber"@en owl:sameAs "Amber"@en .
+
+"An Iron Age bead whose material can vary."@en owl:sameAs "An Iron Age bead whose material can vary."@en .
+
+"An artefact classified by the selected Iron Age iron sheet."@en owl:sameAs "An artefact classified by the selected Iron Age iron sheet."@en .
+
+"An artefact from the selected Stone Age amber sheet."@en owl:sameAs "An artefact from the selected Stone Age amber sheet."@en .
+
+"An artefact whose membership in the metal union is logically excluded."@en owl:sameAs "An artefact whose membership in the metal union is logically excluded."@en .
+
+"An artefact with a recorded find site and only archaeological-site fillers."@en owl:sameAs "An artefact with a recorded find site and only archaeological-site fillers."@en .
+
+"An artefact with at least one Photograph reference."@en owl:sameAs "An artefact with at least one Photograph reference."@en .
+
+"An artefact-specific reference to source photographic documentation."@en owl:sameAs "An artefact-specific reference to source photographic documentation."@en .
+
+"An entry in the Iron Age silver and gold category."@en owl:sameAs "An entry in the Iron Age silver and gold category."@en .
+
+"An institution represented by a documented collection signum."@en owl:sameAs "An institution represented by a documented collection signum."@en .
+
+"Archaeological Site"@en owl:sameAs "Archaeological Site"@en .
+
+"Artefact"@en owl:sameAs "Artefact"@en .
+
+"Bead"@en owl:sameAs "Bead"@en .
+
+"Bronze Age"@en owl:sameAs "Bronze Age"@en .
+
+"Bronze Object"@en owl:sameAs "Bronze Object"@en .
+
+"Collection"@en owl:sameAs "Collection"@en .
+
+"Found At Site Artefact"@en owl:sameAs "Found At Site Artefact"@en .
+
+"Iron Age"@en owl:sameAs "Iron Age"@en .
+
+"Iron Age Bronze Artefact"@en owl:sameAs "Iron Age Bronze Artefact"@en .
+
+"Iron Artefact"@en owl:sameAs "Iron Artefact"@en .
+
+"Material"@en owl:sameAs "Material"@en .
+
+"Metal Artefact"@en owl:sameAs "Metal Artefact"@en .
+
+"Municipality"@en owl:sameAs "Municipality"@en .
+
+"Museum"@en owl:sameAs "Museum"@en .
+
+"Non Metal Artefact"@en owl:sameAs "Non Metal Artefact"@en .
+
+"One of the three broad periods of Finnish prehistory used in AADA."@en owl:sameAs "One of the three broad periods of Finnish prehistory used in AADA."@en .
+
+"Period"@en owl:sameAs "Period"@en .
+
+"Photograph"@en owl:sameAs "Photograph"@en .
+
+"Photographed Artefact"@en owl:sameAs "Photographed Artefact"@en .
+
+"Silver Gold Artefact"@en owl:sameAs "Silver Gold Artefact"@en .
+
+"Stone Age"@en owl:sameAs "Stone Age"@en .
+
+"Stone Tool"@en owl:sameAs "Stone Tool"@en .
+
+"Sub Period"@en owl:sameAs "Sub Period"@en .
+
+"Type Identification"@en owl:sameAs "Type Identification"@en .
+
+"artefact Type Label"@en owl:sameAs "artefact Type Label"@en .
+
+"certainty"@en owl:sameAs "certainty"@en .
+
+"collection Number"@en owl:sameAs "collection Number"@en .
+
+"found At"@en owl:sameAs "found At"@en .
+
+"has Material"@en owl:sameAs "has Material"@en .
+
+"has Phase"@en owl:sameAs "has Phase"@en .
+
+"has Photo"@en owl:sameAs "has Photo"@en .
+
+"has Sub Period"@en owl:sameAs "has Sub Period"@en .
+
+"held By"@en owl:sameAs "held By"@en .
+
+"identified As"@en owl:sameAs "identified As"@en .
+
+"latitude"@en owl:sameAs "latitude"@en .
+
+"located In Municipality"@en owl:sameAs "located In Municipality"@en .
+
+"longitude"@en owl:sameAs "longitude"@en .
+
+"part Of Collection"@en owl:sameAs "part Of Collection"@en .
+
+"photo Id"@en owl:sameAs "photo Id"@en .
+
+"site Id"@en owl:sameAs "site Id"@en .
+
+"site Name"@en owl:sameAs "site Name"@en .
+
+xsd:nonNegativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonNegativeInteger .
+
+22.8274949 a xsd:decimal ;
+    owl:sameAs 22.8274949 .
+
+23.6788897 a xsd:decimal ;
+    owl:sameAs 23.6788897 .
+
+60.076831 a xsd:decimal ;
+    owl:sameAs 60.076831 .
+
+62.3758224 a xsd:decimal ;
+    owl:sameAs 62.3758224 .
+
+"22029:1"^^xsd:string a xsd:string ;
+    owl:sameAs "22029:1"^^xsd:string .
+
+"KM 11943:1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 11943:1"^^xsd:string .
+
+"KM 14532"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 14532"^^xsd:string .
+
+"KM 20648:2"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 20648:2"^^xsd:string .
+
+"KM 21965:1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 21965:1"^^xsd:string .
+
+"KM 21967:1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 21967:1"^^xsd:string .
+
+"KM 22020:17"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 22020:17"^^xsd:string .
+
+"KM 452"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 452"^^xsd:string .
+
+"KM 6645:1"^^xsd:string a xsd:string ;
+    owl:sameAs "KM 6645:1"^^xsd:string .
+
+"TMM 12960:1"^^xsd:string a xsd:string ;
+    owl:sameAs "TMM 12960:1"^^xsd:string .
+
+"TYA 331:939"^^xsd:string a xsd:string ;
+    owl:sameAs "TYA 331:939"^^xsd:string .
+
+dcterms:identifier rdfs:subPropertyOf dcterms:identifier ;
+    owl:equivalentProperty dcterms:identifier ;
+    owl:sameAs dcterms:identifier .
+
+xsd:integer a rdfs:Datatype ;
+    owl:sameAs xsd:integer .
+
+owl:Class owl:sameAs owl:Class .
+
+owl:Nothing a owl:Class ;
+    rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b1,
+        _:n025df1b4e9834d9b82147de9199522a1b11,
+        _:n025df1b4e9834d9b82147de9199522a1b12,
+        _:n025df1b4e9834d9b82147de9199522a1b15,
+        _:n025df1b4e9834d9b82147de9199522a1b16,
+        _:n025df1b4e9834d9b82147de9199522a1b19,
+        _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b23,
+        _:n025df1b4e9834d9b82147de9199522a1b3,
+        _:n025df1b4e9834d9b82147de9199522a1b7,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Nothing,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Amber>,
+        <https://w3id.org/aada-kg/ArchaeologicalSite>,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/Bead>,
+        <https://w3id.org/aada-kg/BronzeObject>,
+        <https://w3id.org/aada-kg/Collection>,
+        <https://w3id.org/aada-kg/FoundAtSiteArtefact>,
+        <https://w3id.org/aada-kg/IronAgeBronzeArtefact>,
+        <https://w3id.org/aada-kg/IronArtefact>,
+        <https://w3id.org/aada-kg/Material>,
+        <https://w3id.org/aada-kg/MetalArtefact>,
+        <https://w3id.org/aada-kg/Municipality>,
+        <https://w3id.org/aada-kg/Museum>,
+        <https://w3id.org/aada-kg/NonMetalArtefact>,
+        <https://w3id.org/aada-kg/Period>,
+        <https://w3id.org/aada-kg/Photograph>,
+        <https://w3id.org/aada-kg/PhotographedArtefact>,
+        <https://w3id.org/aada-kg/SilverGoldArtefact>,
+        <https://w3id.org/aada-kg/StoneTool>,
+        <https://w3id.org/aada-kg/SubPeriod>,
+        <https://w3id.org/aada-kg/TypeIdentification> ;
+    owl:equivalentClass owl:Nothing ;
+    owl:sameAs owl:Nothing .
+
+ns1:lat rdfs:subPropertyOf ns1:lat ;
+    owl:equivalentProperty ns1:lat ;
+    owl:sameAs ns1:lat .
+
+ns1:long rdfs:subPropertyOf ns1:long ;
+    owl:equivalentProperty ns1:long ;
+    owl:sameAs ns1:long .
+
+<https://w3id.org/aada-kg/artefactTypeLabel> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/artefactTypeLabel> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/artefactTypeLabel> ;
+    owl:sameAs <https://w3id.org/aada-kg/artefactTypeLabel> .
+
+<https://w3id.org/aada-kg/certainty> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/certainty> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/certainty> ;
+    owl:sameAs <https://w3id.org/aada-kg/certainty> .
+
+<https://w3id.org/aada-kg/collectionNumber> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/collectionNumber> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/collectionNumber> ;
+    owl:sameAs <https://w3id.org/aada-kg/collectionNumber> .
+
+<https://w3id.org/aada-kg/foundAt> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/foundAt> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/foundAt> ;
+    owl:sameAs <https://w3id.org/aada-kg/foundAt> .
+
+<https://w3id.org/aada-kg/hasMaterial> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/hasMaterial> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/hasMaterial> ;
+    owl:sameAs <https://w3id.org/aada-kg/hasMaterial> .
+
+<https://w3id.org/aada-kg/hasPhase> rdfs:domain owl:Thing ;
+    rdfs:range _:n025df1b4e9834d9b82147de9199522a1b23,
+        owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/hasPhase> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/hasPhase> ;
+    owl:sameAs <https://w3id.org/aada-kg/hasPhase> .
+
+<https://w3id.org/aada-kg/hasPhoto> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/hasPhoto> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/hasPhoto> ;
+    owl:sameAs <https://w3id.org/aada-kg/hasPhoto> .
+
+<https://w3id.org/aada-kg/hasSubPeriod> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/hasSubPeriod> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/hasSubPeriod> ;
+    owl:sameAs <https://w3id.org/aada-kg/hasSubPeriod> .
+
+<https://w3id.org/aada-kg/heldBy> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/heldBy> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/heldBy> ;
+    owl:sameAs <https://w3id.org/aada-kg/heldBy> .
+
+<https://w3id.org/aada-kg/identifiedAs> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/identifiedAs> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/identifiedAs> ;
+    owl:sameAs <https://w3id.org/aada-kg/identifiedAs> .
+
+<https://w3id.org/aada-kg/latitude> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/latitude> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/latitude> ;
+    owl:sameAs <https://w3id.org/aada-kg/latitude> .
+
+<https://w3id.org/aada-kg/locatedInMunicipality> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/locatedInMunicipality> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/locatedInMunicipality> ;
+    owl:sameAs <https://w3id.org/aada-kg/locatedInMunicipality> .
+
+<https://w3id.org/aada-kg/longitude> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/longitude> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/longitude> ;
+    owl:sameAs <https://w3id.org/aada-kg/longitude> .
+
+<https://w3id.org/aada-kg/partOfCollection> rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/partOfCollection> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/partOfCollection> ;
+    owl:sameAs <https://w3id.org/aada-kg/partOfCollection> .
+
+<https://w3id.org/aada-kg/photoId> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/photoId> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/photoId> ;
+    owl:sameAs <https://w3id.org/aada-kg/photoId> .
+
+<https://w3id.org/aada-kg/siteId> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/siteId> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/siteId> ;
+    owl:sameAs <https://w3id.org/aada-kg/siteId> .
+
+<https://w3id.org/aada-kg/siteName> rdfs:domain owl:Thing ;
+    rdfs:subPropertyOf <https://w3id.org/aada-kg/siteName> ;
+    owl:equivalentProperty <https://w3id.org/aada-kg/siteName> ;
+    owl:sameAs <https://w3id.org/aada-kg/siteName> .
+
+<https://w3id.org/aada-kg/Amber> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Amber> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Amber> ;
+    owl:sameAs <https://w3id.org/aada-kg/Amber> .
+
+<https://w3id.org/aada-kg/ArchaeologicalSite> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/ArchaeologicalSite> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/ArchaeologicalSite> ;
+    owl:sameAs <https://w3id.org/aada-kg/ArchaeologicalSite> .
+
+<https://w3id.org/aada-kg/Bead> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Bead> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Bead> ;
+    owl:sameAs <https://w3id.org/aada-kg/Bead> .
+
+<https://w3id.org/aada-kg/Collection> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Collection> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Collection> ;
+    owl:sameAs <https://w3id.org/aada-kg/Collection> .
+
+<https://w3id.org/aada-kg/IronArtefact> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b19,
+        owl:Thing,
+        <https://w3id.org/aada-kg/IronArtefact>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/IronArtefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/IronArtefact> .
+
+<https://w3id.org/aada-kg/Material> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Material> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Material> ;
+    owl:sameAs <https://w3id.org/aada-kg/Material> .
+
+<https://w3id.org/aada-kg/Municipality> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Municipality> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Municipality> ;
+    owl:sameAs <https://w3id.org/aada-kg/Municipality> .
+
+<https://w3id.org/aada-kg/Museum> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Museum> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Museum> ;
+    owl:sameAs <https://w3id.org/aada-kg/Museum> .
+
+<https://w3id.org/aada-kg/Photograph> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Photograph> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Photograph> ;
+    owl:sameAs <https://w3id.org/aada-kg/Photograph> .
+
+<https://w3id.org/aada-kg/SilverGoldArtefact> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b19,
+        owl:Thing,
+        <https://w3id.org/aada-kg/MetalArtefact>,
+        <https://w3id.org/aada-kg/SilverGoldArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/SilverGoldArtefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/SilverGoldArtefact> .
+
+<https://w3id.org/aada-kg/StoneTool> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/StoneTool> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/StoneTool> ;
+    owl:sameAs <https://w3id.org/aada-kg/StoneTool> .
+
+<https://w3id.org/aada-kg/SubPeriod> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/SubPeriod> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/SubPeriod> ;
+    owl:sameAs <https://w3id.org/aada-kg/SubPeriod> .
+
+<https://w3id.org/aada-kg/TypeIdentification> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/TypeIdentification> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/TypeIdentification> ;
+    owl:sameAs <https://w3id.org/aada-kg/TypeIdentification> .
+
+<https://w3id.org/aada-kg/BronzeObject> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b19,
+        owl:Thing,
+        <https://w3id.org/aada-kg/BronzeObject>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/BronzeObject> ;
+    owl:sameAs <https://w3id.org/aada-kg/BronzeObject> .
+
+<https://w3id.org/aada-kg/FoundAtSiteArtefact> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b1,
+        _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b3,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/FoundAtSiteArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/FoundAtSiteArtefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/FoundAtSiteArtefact> .
+
+<https://w3id.org/aada-kg/NonMetalArtefact> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b11,
+        _:n025df1b4e9834d9b82147de9199522a1b12,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/NonMetalArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/NonMetalArtefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/NonMetalArtefact> .
+
+<https://w3id.org/aada-kg/Period> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b23,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Period> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Period> ;
+    owl:sameAs <https://w3id.org/aada-kg/Period> .
+
+<https://w3id.org/aada-kg/PhotographedArtefact> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b15,
+        _:n025df1b4e9834d9b82147de9199522a1b16,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/PhotographedArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/PhotographedArtefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/PhotographedArtefact> .
+
+xsd:decimal a rdfs:Datatype ;
+    owl:disjointWith xsd:string ;
+    owl:sameAs xsd:decimal .
+
+<https://w3id.org/aada-kg/IronAgeBronzeArtefact> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b19,
+        _:n025df1b4e9834d9b82147de9199522a1b7,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/BronzeObject>,
+        <https://w3id.org/aada-kg/IronAgeBronzeArtefact>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/IronAgeBronzeArtefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/IronAgeBronzeArtefact> .
+
+owl:AnnotationProperty owl:sameAs owl:AnnotationProperty .
+
+<https://w3id.org/aada-kg/MetalArtefact> rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b19,
+        owl:Thing,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/MetalArtefact> .
+
+<https://w3id.org/aada-kg/Artefact> rdfs:subClassOf owl:Thing,
+        <https://w3id.org/aada-kg/Artefact> ;
+    owl:equivalentClass <https://w3id.org/aada-kg/Artefact> ;
+    owl:sameAs <https://w3id.org/aada-kg/Artefact> .
+
+rdfs:Datatype owl:sameAs rdfs:Datatype .
+
+xsd:string a rdfs:Datatype ;
+    owl:sameAs xsd:string .
+
+owl:Thing a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass owl:Thing ;
+    owl:sameAs owl:Thing .
+
+_:n025df1b4e9834d9b82147de9199522a1b10 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b10 .
+
+_:n025df1b4e9834d9b82147de9199522a1b13 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b13 .
+
+_:n025df1b4e9834d9b82147de9199522a1b14 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b14 .
+
+_:n025df1b4e9834d9b82147de9199522a1b17 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b17 .
+
+_:n025df1b4e9834d9b82147de9199522a1b18 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b18 .
+
+_:n025df1b4e9834d9b82147de9199522a1b20 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b20 .
+
+_:n025df1b4e9834d9b82147de9199522a1b21 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b21 .
+
+_:n025df1b4e9834d9b82147de9199522a1b22 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b22 .
+
+_:n025df1b4e9834d9b82147de9199522a1b24 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b24 .
+
+_:n025df1b4e9834d9b82147de9199522a1b25 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b25 .
+
+_:n025df1b4e9834d9b82147de9199522a1b26 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b26 .
+
+_:n025df1b4e9834d9b82147de9199522a1b27 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b27 .
+
+_:n025df1b4e9834d9b82147de9199522a1b28 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b28 .
+
+_:n025df1b4e9834d9b82147de9199522a1b29 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b29 .
+
+_:n025df1b4e9834d9b82147de9199522a1b30 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b30 .
+
+_:n025df1b4e9834d9b82147de9199522a1b4 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b4 .
+
+_:n025df1b4e9834d9b82147de9199522a1b5 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b5 .
+
+_:n025df1b4e9834d9b82147de9199522a1b6 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b6 .
+
+_:n025df1b4e9834d9b82147de9199522a1b9 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b9 .
+
+_:n025df1b4e9834d9b82147de9199522a1b16 owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b16 .
+
+_:n025df1b4e9834d9b82147de9199522a1b1 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b1,
+        _:n025df1b4e9834d9b82147de9199522a1b2,
+        _:n025df1b4e9834d9b82147de9199522a1b3,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/FoundAtSiteArtefact> ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b1,
+        <https://w3id.org/aada-kg/FoundAtSiteArtefact> ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b1 .
+
+_:n025df1b4e9834d9b82147de9199522a1b11 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b11,
+        _:n025df1b4e9834d9b82147de9199522a1b12,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/NonMetalArtefact> ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b11,
+        <https://w3id.org/aada-kg/NonMetalArtefact> ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b11 .
+
+_:n025df1b4e9834d9b82147de9199522a1b15 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b15,
+        _:n025df1b4e9834d9b82147de9199522a1b16,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/PhotographedArtefact> ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b15,
+        <https://w3id.org/aada-kg/PhotographedArtefact> ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b15 .
+
+_:n025df1b4e9834d9b82147de9199522a1b12 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b12,
+        owl:Thing ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b12 ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b12 .
+
+_:n025df1b4e9834d9b82147de9199522a1b3 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b3 ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b3 ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b3 .
+
+_:n025df1b4e9834d9b82147de9199522a1b7 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b19,
+        _:n025df1b4e9834d9b82147de9199522a1b7,
+        _:n025df1b4e9834d9b82147de9199522a1b8,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Artefact>,
+        <https://w3id.org/aada-kg/BronzeObject>,
+        <https://w3id.org/aada-kg/IronAgeBronzeArtefact>,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b7,
+        <https://w3id.org/aada-kg/IronAgeBronzeArtefact> ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b7 .
+
+_:n025df1b4e9834d9b82147de9199522a1b23 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b23,
+        owl:Thing,
+        <https://w3id.org/aada-kg/Period> ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b23,
+        <https://w3id.org/aada-kg/Period> ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b23 .
+
+_:n025df1b4e9834d9b82147de9199522a1b8 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b8 ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b8 ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b8 .
+
+_:n025df1b4e9834d9b82147de9199522a1b19 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b19,
+        owl:Thing,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b19,
+        <https://w3id.org/aada-kg/MetalArtefact> ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b19 .
+
+_:n025df1b4e9834d9b82147de9199522a1b2 rdfs:subClassOf _:n025df1b4e9834d9b82147de9199522a1b2 ;
+    owl:equivalentClass _:n025df1b4e9834d9b82147de9199522a1b2 ;
+    owl:sameAs _:n025df1b4e9834d9b82147de9199522a1b2 .
+

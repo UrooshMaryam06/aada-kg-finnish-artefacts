@@ -1,0 +1,125 @@
+
+D:\GIKI\KPR Project>setlocal
+
+D:\GIKI\KPR Project>cd /d D:\GIKI\KPR Project\.deps\protege\Protege-5.6.9\ 
+
+D:\GIKI\KPR Project\.deps\protege\Protege-5.6.9>jre\bin\java -XX:CompileCommand=exclude,javax/swing/text/GlyphView,getBreakSpot -DentityExpansionLimit=100000000 -Dlogback.configurationFile=conf/logback-win.xml -Dfile.encoding=utf-8 -Dorg.protege.plugin.dir=plugins -classpath bundles/guava.jar;bundles/logback-classic.jar;bundles/logback-core.jar;bundles/slf4j-api.jar;bundles/glassfish-corba-orb.jar;bundles/org.apache.felix.main.jar;bundles/maven-artifact.jar;bundles/protege-launcher.jar org.protege.osgi.framework.Launcher "D:\GIKI\KPR Project\ontology\aada_sample.owl" 
+CompileCommand: exclude javax/swing/text/GlyphView.getBreakSpot
+******************************************************************************** 
+**                                  Protege                                   ** 
+******************************************************************************** 
+ 
+----------------- Initialising and Starting the OSGi Framework ----------------- 
+FrameworkFactory Class: org.apache.felix.framework.FrameworkFactory 
+ 
+The OSGi framework has been initialised 
+------------------------------- Starting Bundles ------------------------------- 
+Starting bundle org.protege.common 
+Starting bundle org.eclipse.equinox.common 
+Starting bundle org.eclipse.equinox.supplement 
+Starting bundle org.eclipse.equinox.registry 
+Starting bundle org.protege.editor.core.application 
+Starting bundle org.objectweb.asm.tree.analysis 
+Starting bundle org.objectweb.asm.tree 
+Starting bundle org.objectweb.asm.util 
+Starting bundle org.objectweb.asm 
+Starting bundle org.apache.commons.commons-io 
+Starting bundle org.glassfish.corba.glassfish-corba-omgapi 
+Starting bundle com.google.guava 
+Starting bundle jakarta.activation-api 
+Starting bundle com.googlecode.javaewah.JavaEWAH 
+Starting bundle jaxb-api 
+Starting bundle com.sun.xml.bind.jaxb-core 
+Starting bundle com.sun.xml.bind.jaxb-impl 
+Starting bundle org.jsr-305 
+Starting bundle jul.to.slf4j 
+Starting bundle log4j.over.slf4j 
+Starting bundle ch.qos.logback.classic 
+Starting bundle ch.qos.logback.core 
+Starting bundle org.glassfish.external.management-api 
+Starting bundle org.apache.felix.main 
+Starting bundle org.apache.servicemix.bundles.javax-inject 
+Starting bundle org.eclipse.equinox.common 
+Starting bundle org.eclipse.equinox.registry 
+Starting bundle org.eclipse.equinox.supplement 
+Starting bundle org.eclipse.jgit 
+Starting bundle org.semanticweb.owl.owlapi 
+Starting bundle org.glassfish.pfl.pfl-basic 
+Starting bundle org.glassfish.pfl.pfl-dynamic 
+Starting bundle org.glassfish.pfl.pfl-tf 
+Starting bundle org.protege.common 
+Starting bundle org.protege.editor.core.application 
+Starting bundle org.protege.editor.owl 
+Starting bundle slf4j.api 
+Starting bundle cellfie 
+Starting bundle code-generation 
+Starting bundle org.semanticweb.elk 
+Starting bundle existentialquery 
+Starting bundle uk.ac.manchester.cs.owl.explanation 
+Starting bundle org.protege.ontograf 
+Starting bundle org.coode.dlquery 
+Starting bundle org.semanticweb.hermit 
+Starting bundle org.coode.browser 
+Starting bundle org.coode.owlviz 
+Starting bundle org.protege.owl.rdf 
+Starting bundle org.protege.editor.owl.rdf 
+Starting bundle swrltab-plugin 
+The OSGi framework has been started 
+ 
+------------------------------------ Protege ----------------------------------- 
+Protege Desktop 
+Version 5.6.9, Build  
+ 
+ 
+----------------------------------- Platform ----------------------------------- 
+Java: JVM 11.0.25+9  Memory: 6366M 
+Language: en, Country: US 
+Framework: Apache Software Foundation (1.9)  
+OS: win32 (10.0.0) 
+Processor: x86-64
+ 
+ 
+------------------------------------ Plugins ----------------------------------- 
+Plugin: Cellfie Protege 5.0+ Plugin (2.1.0) 
+Plugin: OWL Code Generation Plug-in (2.0.0) 
+Plugin: ELK Reasoner Protege Plug-in (0.6.0) 
+Plugin: Existential Query (2.0.0) 
+Plugin: Explanation Workbench (3.0.1) 
+Plugin: OntoGraf (2.0.3) 
+Plugin: DL Query (4.0.1) 
+Plugin: HermiT Reasoner (1.4.3.456) 
+Plugin: Browser View (OWLDoc) (3.0.3) 
+Plugin: OWLViz (5.0.3) 
+Plugin: OWLAPI RDF Library (3.0.1) 
+Plugin: SPARQL Query Plugin (3.0.0) 
+Plugin: SWRLTab Plugin (2.0.10) 
+ 
+Processing command line argument: D:\GIKI\KPR Project\ontology\aada_sample.owl 
+------------------------------- Auto-update Check ------------------------------ 
+Creating and setting up (default) editor kit for file:/D:/GIKI/KPR%20Project/ontology/aada_sample.owl 
+Auto-update last performed: Thu Dec 17 11:37:00 PKT 2026 
+Auto-update has been performed today.  Not performing it again. 
+OWL API Version: 4.5.29.2024-05-13T12:11:03Z 
+ 
+------------------------------- Loading Ontology ------------------------------- 
+Loading ontology from file:/D:/GIKI/KPR%20Project/ontology/aada_sample.owl 
+Notice: root element does not have an xml:base. Relative IRIs will be resolved against file:/D:/GIKI/KPR%20Project/ontology/aada_sample.owl 
+Finished loading file:/D:/GIKI/KPR%20Project/ontology/aada_sample.owl 
+Loading for ontology and imports closure successfully completed in 312 ms 
+ 
+OBO Foundry registry loaded: 269 entries 
+[IdRanges] Updating entity creation preferences 
+---------------------------- Disposing of Workspace ---------------------------- 
+Saved tab state for 'Entities' tab 
+Saved tab state for 'DL Query' tab 
+Saved tab state for 'Active ontology' tab 
+Saved tab state for 'Individuals by class' tab 
+Saved workspace 
+Disposed of 'Entities' tab 
+Disposed of 'DL Query' tab 
+Disposed of 'Active ontology' tab 
+Disposed of 'Individuals by class' tab 
+Disposed of workspace 
+ 
+----------------------- Shutting down Protege ----------------------- 
+Cleaning up temporary directories 

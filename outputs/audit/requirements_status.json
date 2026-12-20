@@ -1,0 +1,307 @@
+{
+  "completed_utc": "2026-12-20T12:08:49.151366+00:00",
+  "summary": {
+    "Done": 29,
+    "Partial": 4,
+    "Missing": 0
+  },
+  "rows": [
+    {
+      "id": "DATA-01",
+      "area": "Data",
+      "requirement": "Seven selected sheets reconcile to 33,660 records",
+      "implementation": "config/dataset_config.yaml; src/aada_kg/dataset.py",
+      "evidence": "outputs/statistics/subset_counts.csv; evidence/verification/submission_audit.json",
+      "status": "Done",
+      "fix_applied": "Preserved the seven-sheet scope and exact source totals."
+    },
+    {
+      "id": "DATA-02",
+      "area": "Data",
+      "requirement": "Every catalogue key has exactly one artefact URI",
+      "implementation": "src/aada_kg/dataset.py::assign_identifiers; src/aada_kg/conversion.py::build_assertions",
+      "evidence": "outputs/statistics/reconciliation.json; outputs/statistics/uri_collisions.csv",
+      "status": "Done",
+      "fix_applied": "Added collision suffixes to duplicate catalogue keys."
+    },
+    {
+      "id": "DATA-03",
+      "area": "Data",
+      "requirement": "KKJ to WGS84 coordinates are validated",
+      "implementation": "src/aada_kg/dataset.py::coordinate_pair",
+      "evidence": "outputs/statistics/coordinate_registry_check.csv",
+      "status": "Done",
+      "fix_applied": "Added regional bounds and registry round-trip checks."
+    },
+    {
+      "id": "DATA-04",
+      "area": "Data",
+      "requirement": "String siteIds, museum normalization and source constraints",
+      "implementation": "src/aada_kg/dataset.py::normalize_record",
+      "evidence": "outputs/statistics/preprocessing_issues.csv; tests/test_project.py",
+      "status": "Done",
+      "fix_applied": "Normalized TMM/TMK, strings, certainty and shared-photo handling."
+    },
+    {
+      "id": "OWL-01",
+      "area": "Ontology",
+      "requirement": "Exactly 21 classes and 16 core/5 defined",
+      "implementation": "src/aada_kg/ontology.py::build_schema",
+      "evidence": "ontology/aada_tbox.owl; evidence/verification/submission_audit.json",
+      "status": "Done",
+      "fix_applied": "Generated and verified all core and defined classes."
+    },
+    {
+      "id": "OWL-02",
+      "area": "Ontology",
+      "requirement": "Period, metal, complement and cardinality axioms",
+      "implementation": "src/aada_kg/ontology.py::build_schema",
+      "evidence": "tests/test_project.py; tests/test_followup.py",
+      "status": "Done",
+      "fix_applied": "Kept Bead out of the metal/non-metal partition."
+    },
+    {
+      "id": "OWL-03",
+      "area": "Ontology",
+      "requirement": "Nine object and eight datatype properties",
+      "implementation": "src/aada_kg/ontology.py::OBJECT_PROPERTIES; DATA_PROPERTIES",
+      "evidence": "evidence/verification/submission_audit.json",
+      "status": "Done",
+      "fix_applied": "Preserved domains, ranges and characteristics."
+    },
+    {
+      "id": "M3-01",
+      "area": "M3",
+      "requirement": "T-Box and sample OWL files with at least ten annotated individuals",
+      "implementation": "src/aada_kg/ontology.py; src/aada_kg/conversion.py",
+      "evidence": "ontology/aada_tbox.owl; ontology/aada_sample.owl; data/samples/sample_annotations.csv",
+      "status": "Done",
+      "fix_applied": "Produced both OWL files and retained at least ten sample annotations."
+    },
+    {
+      "id": "RL-01",
+      "area": "Reasoning",
+      "requirement": "OWL-RL closure is reproducible",
+      "implementation": "src/aada_kg/reasoning.py::owlrl_run",
+      "evidence": "outputs/reasoning/owlrl_full_closure.ttl; owlrl_full_metrics.json",
+      "status": "Done",
+      "fix_applied": "Saved closure and inference metrics."
+    },
+    {
+      "id": "HERM-01",
+      "area": "Reasoning",
+      "requirement": "HermiT consistency and semantic fixtures",
+      "implementation": "src/aada_kg/reasoning.py::hermit_run",
+      "evidence": "outputs/reasoning/hermit_sample.log; tests/fixtures",
+      "status": "Done",
+      "fix_applied": "Exported sample results and inconsistent/open-world fixtures."
+    },
+    {
+      "id": "HERM-02",
+      "area": "Reasoning",
+      "requirement": "Full-corpus HermiT realization",
+      "implementation": "src/aada_kg/reasoning.py::hermit_run",
+      "evidence": "outputs/reasoning/hermit_full_attempt.txt",
+      "status": "Partial",
+      "fix_applied": "Recorded the timeout and retained OWL-RL plus sample HermiT evidence."
+    },
+    {
+      "id": "CQ-01",
+      "area": "Competency queries",
+      "requirement": "CQ1-CQ8 execute and match pandas",
+      "implementation": "src/aada_kg/querying.py::local_queries",
+      "evidence": "outputs/query_results/full/query_validation.csv",
+      "status": "Done",
+      "fix_applied": "Rendered parameterized SPARQL and compared normalized pandas values."
+    },
+    {
+      "id": "CQ-02",
+      "area": "Competency queries",
+      "requirement": "CQ9-CQ11 federated evidence",
+      "implementation": "src/aada_kg/linking.py::federation",
+      "evidence": "outputs/query_results/federation/execution.json",
+      "status": "Done",
+      "fix_applied": "Saved cached live endpoint joins and execution outcomes."
+    },
+    {
+      "id": "LINK-01",
+      "area": "Linking",
+      "requirement": "owl:sameAs museums/municipalities and skos:exactMatch periods/materials",
+      "implementation": "src/aada_kg/linking.py::reviewed_mapping",
+      "evidence": "data/external/link_review.csv; outputs/rdf/aada_external_links.ttl",
+      "status": "Done",
+      "fix_applied": "Separated verified identity/exact-match review rules."
+    },
+    {
+      "id": "LINK-02",
+      "area": "Linking",
+      "requirement": "Exactly 21 reviewed external links",
+      "implementation": "src/aada_kg/linking.py::link",
+      "evidence": "data/external/verified_links.csv",
+      "status": "Done",
+      "fix_applied": "Produced an RDF ledger and unresolved/rejected exports."
+    },
+    {
+      "id": "LINK-03",
+      "area": "Linking",
+      "requirement": "Six material individuals",
+      "implementation": "src/aada_kg/conversion.py::build_assertions",
+      "evidence": "data/external/coverage.json",
+      "status": "Done",
+      "fix_applied": "Generated Stone, Amber, Bronze, Iron, Silver and Gold concepts."
+    },
+    {
+      "id": "GRAPHDB-01",
+      "area": "GraphDB",
+      "requirement": "Repository configuration, import and SPARQL execution",
+      "implementation": "src/aada_kg/graphdb.py; graphdb/aada-repository.ttl",
+      "evidence": "outputs/query_results/graphdb/execution.json",
+      "status": "Partial",
+      "fix_applied": "Prepared repository templates and a separate named-graph evidence runner."
+    },
+    {
+      "id": "VIS-01",
+      "area": "Visualizations",
+      "requirement": "Proposal T-Box and corpus figures",
+      "implementation": "src/aada_kg/visualization.py",
+      "evidence": "outputs/visualizations/*.png",
+      "status": "Done",
+      "fix_applied": "Rendered ten generated project figures."
+    },
+    {
+      "id": "DOC-01",
+      "area": "Documentation",
+      "requirement": "Attribution, licensing and provenance",
+      "implementation": "README.md; docs/REFERENCES.md",
+      "evidence": "docs/REFERENCES.md; docs/LIMITATIONS.md",
+      "status": "Done",
+      "fix_applied": "Recorded Scientific Data, Zenodo, CC note and source attribution."
+    },
+    {
+      "id": "DOC-02",
+      "area": "Documentation",
+      "requirement": "Final reflection and reproduction instructions",
+      "implementation": "README.md",
+      "evidence": "docs/REFLECTION.md",
+      "status": "Done",
+      "fix_applied": "Added the final reflection document."
+    },
+    {
+      "id": "M2-01",
+      "area": "M2",
+      "requirement": "Domain description and evidence that AADA is not already linked data",
+      "implementation": "docs/PROPOSAL_ANALYSIS.md; docs/REFERENCES.md",
+      "evidence": "KRR_TEAM6_PROJECT.pdf; docs/PROPOSAL_ANALYSIS.md",
+      "status": "Done",
+      "fix_applied": "Retained the proposal's historical source checks and external references."
+    },
+    {
+      "id": "M2-02",
+      "area": "M2",
+      "requirement": "Selected subset analysis and documented data-quality caveats",
+      "implementation": "docs/DATASET_AUDIT.md; docs/LIMITATIONS.md",
+      "evidence": "outputs/statistics/dataset_inventory.csv; config/dataset_config.yaml",
+      "status": "Done",
+      "fix_applied": "Recorded the seven-sheet scope, KKJ conversion, historical municipality and coverage caveats."
+    },
+    {
+      "id": "M2-03",
+      "area": "M2",
+      "requirement": "Eleven competency questions with classes and properties",
+      "implementation": "queries/local; queries/federated",
+      "evidence": "queries; outputs/query_results/query_validation.csv",
+      "status": "Done",
+      "fix_applied": "Maintained eight local and three federated query definitions."
+    },
+    {
+      "id": "M2-04",
+      "area": "M2",
+      "requirement": "Conceptual model diagram and ontology schema",
+      "implementation": "src/aada_kg/ontology.py; src/aada_kg/visualization.py",
+      "evidence": "outputs/visualizations/01_tbox.png; ontology/aada_tbox.owl",
+      "status": "Done",
+      "fix_applied": "Generated the proposal T-Box figure and 21-class schema."
+    },
+    {
+      "id": "M2-05",
+      "area": "M2",
+      "requirement": "Seed Wikidata identifiers with review decisions",
+      "implementation": "src/aada_kg/linking.py::reviewed_mapping",
+      "evidence": "data/external/link_review.csv; data/external/verified_links.csv; data/external/rejected_links.csv",
+      "status": "Done",
+      "fix_applied": "Kept reviewed, rejected and non-loaded identities distinct from asserted RDF links."
+    },
+    {
+      "id": "M3-02",
+      "area": "M3",
+      "requirement": "Python sample conversion and documented modelling decisions",
+      "implementation": "src/aada_kg/conversion.py; docs/MODELLING_DECISIONS.md",
+      "evidence": "data/samples/manual_sample.ttl; docs/MODELLING_DECISIONS.md",
+      "status": "Done",
+      "fix_applied": "Preserved the hand-authored sample graph and modelling rationale."
+    },
+    {
+      "id": "M3-03",
+      "area": "M3",
+      "requirement": "HermiT sample consistency and semantic fixtures",
+      "implementation": "src/aada_kg/reasoning.py::hermit_run",
+      "evidence": "outputs/reasoning/hermit_sample_metrics.json; tests/fixtures",
+      "status": "Done",
+      "fix_applied": "Recorded the consistent OWL 2 DL sample and its semantic expectations."
+    },
+    {
+      "id": "PROTEGE-01",
+      "area": "M3 / Protégé",
+      "requirement": "Protégé GUI screenshots for ontology editing and reasoning demonstration",
+      "implementation": "docs/PROTEGE_DEMONSTRATION.md",
+      "evidence": "docs/PROTEGE_DEMONSTRATION.md; screenshot files not present",
+      "status": "Partial",
+      "fix_applied": "CLI HermiT sample evidence exists; Protégé GUI screenshots remain unrecorded."
+    },
+    {
+      "id": "M4-01",
+      "area": "M4",
+      "requirement": "Full selected-corpus RDF conversion and validated deliverables",
+      "implementation": "src/aada_kg/conversion.py; src/aada_kg/validation.py",
+      "evidence": "outputs/rdf/aada_combined.ttl; outputs/validation/full_validation.json",
+      "status": "Done",
+      "fix_applied": "Converted and checked the complete selected corpus."
+    },
+    {
+      "id": "M4-02",
+      "area": "M4",
+      "requirement": "Wikidata and DBpedia links with federated query evidence",
+      "implementation": "src/aada_kg/linking.py",
+      "evidence": "data/external/verified_links.csv; outputs/query_results/federation/execution.json",
+      "status": "Done",
+      "fix_applied": "Saved the reviewed link ledger and three federated result sets."
+    },
+    {
+      "id": "M4-03",
+      "area": "M4",
+      "requirement": "GraphDB repository and all competency queries executed in Python and GraphDB",
+      "implementation": "src/aada_kg/graphdb.py; graphdb/aada-repository.ttl",
+      "evidence": "outputs/query_results/graphdb/execution.json",
+      "status": "Partial",
+      "fix_applied": "Python execution is recorded; live GraphDB preflight has not succeeded."
+    },
+    {
+      "id": "M4-04",
+      "area": "M4",
+      "requirement": "Closed-world CQ6 contrasted with open-world OWL reasoning",
+      "implementation": "src/aada_kg/reasoning.py; queries/local/cq06_metal_status.rq",
+      "evidence": "outputs/reasoning/hermit_sample_metrics.json; outputs/reasoning/hermit_open_world_fixture.log",
+      "status": "Done",
+      "fix_applied": "Sample HermiT and local CQ6 evidence are available; full-corpus HermiT remains separately partial."
+    },
+    {
+      "id": "M4-05",
+      "area": "M4",
+      "requirement": "Ten project visualizations and a final reflection",
+      "implementation": "src/aada_kg/visualization.py; docs/REFLECTION.md",
+      "evidence": "outputs/visualizations; docs/REFLECTION.md",
+      "status": "Done",
+      "fix_applied": "Generated the figure set and recorded the project reflection."
+    }
+  ]
+}

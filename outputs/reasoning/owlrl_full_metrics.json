@@ -1,0 +1,14 @@
+{
+  "asserted": 684058,
+  "closure": 1287067,
+  "inferred": 603009,
+  "seconds": 416.51582410000265,
+  "nonreflexive_sameas": 0,
+  "classes": {
+    "MetalArtefact": 2526,
+    "NonMetalArtefact": 0,
+    "IronAgeBronzeArtefact": 877,
+    "PhotographedArtefact": 0,
+    "FoundAtSiteArtefact": 0
+  }
+}

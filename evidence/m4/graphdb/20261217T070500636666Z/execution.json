@@ -1,0 +1,26 @@
+{
+  "endpoint": "http://127.0.0.1:7200/repositories/aada",
+  "started_utc": "2026-12-17T07:05:00.636867+00:00",
+  "initialize": true,
+  "municipality": "Turku",
+  "bounds": [
+    60,
+    61,
+    21,
+    25
+  ],
+  "queries": [],
+  "imports": [],
+  "configuration_template": "aada-repository-9.ttl",
+  "workbench": {
+    "url": "http://127.0.0.1:7200/",
+    "http_status": 200,
+    "content_type": "text/html;charset=UTF-8"
+  },
+  "execution_error": {
+    "status": "HTTP failure 500",
+    "http_status": 500,
+    "detail": "Internal Server Error (HTTP status 500)\r\n"
+  },
+  "finished_utc": "2026-12-17T07:05:01.395034+00:00"
+}

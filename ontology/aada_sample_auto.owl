@@ -1,0 +1,893 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:aada="https://w3id.org/aada-kg/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:nodeID="min-photo">
+    <owl:onClass rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/hasPhoto"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_21967_1">
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_21967_1"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glass bead</aada:artefactTypeLabel>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_21967"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 21967:1</aada:collectionNumber>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/398010021"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/Viking%20period"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Bead"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_21967_1"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Amber">
+    <rdfs:label xml:lang="en">Amber</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/IronArtefact"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/SilverGoldArtefact"/>
+    <rdfs:comment xml:lang="en">An artefact from the selected Stone Age amber sheet.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="NonMetalArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="NonMetalArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_452">
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stone shaft-hole axe</aada:artefactTypeLabel>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_452"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n3"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 452</aada:collectionNumber>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/StoneTool"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_452"/>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/a579"/>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_452"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Stone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_6645_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SilverGoldArtefact"/>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_6645_1"/>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_6645"/>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Silver"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 6645:1</aada:collectionNumber>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/Viking%20period"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/Crusade%20period"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/853010014"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_6645_1"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cross pendant</aada:artefactTypeLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/material/Stone">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Material"/>
+    <rdfs:label>Stone</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/period/BronzeAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Period"/>
+    <rdfs:label xml:lang="en">Bronze Age</rdfs:label>
+    <rdfs:comment xml:lang="en">1900–500 calBC</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Lahti">
+    <rdfs:label>Lahti</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/220040000">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">220040000</aada:siteId>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Raasepori"/>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Landsbroström</aada:siteName>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.076831</aada:latitude>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23.6788897</aada:longitude>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6163bfe21ca64d31a48dd3ac024cf0c0">
+    <rdf:first rdf:nodeID="iron-age"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/row~ia-iron-2">
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22029_1</aada:photoId>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/853010022">
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22.3238218</aada:longitude>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kotirinne</aada:siteName>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Turku"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">853010022</aada:siteId>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.4782925</aada:latitude>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/1000000104">
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.8536088</aada:latitude>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Laitila"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21.6757866</aada:longitude>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pärkö</aada:siteName>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1000000104</aada:siteId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/853010014">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22.2832195</aada:longitude>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Turku"/>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Virusmäki</aada:siteName>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">853010014</aada:siteId>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.4676443</aada:latitude>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/material/Bronze">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Material"/>
+    <rdfs:label>Bronze</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/SubPeriod">
+    <rdfs:comment xml:lang="en">A finer chronological designation recorded by a source flag.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Sub Period</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/IronArtefact">
+    <rdfs:comment xml:lang="en">An artefact classified by the selected Iron Age iron sheet.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Iron Artefact</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefactTypeLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">artefact Type Label</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_14532">
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_14532"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_14532"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bronze axe</aada:artefactTypeLabel>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 14532</aada:collectionNumber>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/220040000"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/p1"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/BronzeAge"/>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Bronze"/>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_14532"/>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/164010020">
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Kurikka"/>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laulaja</aada:siteName>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">164010020</aada:siteId>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">62.3758224</aada:latitude>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22.8274949</aada:longitude>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasPhase">
+    <rdfs:label xml:lang="en">has Phase</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Period"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_22020_17">
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_22020"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 22020:17</aada:collectionNumber>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/1000000118"/>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_22020_17"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_22020_17"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Bead"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/Merovingian%20period"/>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glass bead</aada:artefactTypeLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/row~ia-iron-2">
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/row~ia-iron-2"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22029:1</aada:collectionNumber>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/291010007"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/Viking%20period"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Iron"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/IronArtefact"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Iron spearhead</aada:artefactTypeLabel>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/row~ia-iron-2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_21965_1">
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_21965_1"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hevosenkenkäsolki</aada:artefactTypeLabel>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 21965:1</aada:collectionNumber>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Bronze"/>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_21965_1"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_21965"/>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/1000000104"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="iron-age">
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/hasPhase"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:hasValue rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/TypeIdentification">
+    <rdfs:comment xml:lang="en">A typological assignment and its optional certainty for one artefact.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Type Identification</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/a579">
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">61.3546855</aada:latitude>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tyrvää</aada:siteName>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Sastamala"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22.9190319</aada:longitude>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a579</aada:siteId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/TYA_331_939">
+    <rdfs:label>Amber piece</rdfs:label>
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Collection">
+    <rdfs:label xml:lang="en">Collection</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A catalogue accession group identified within a museum.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="some-site">
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/foundAt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_14532">
+    <rdfs:label>KM 14532</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/398010021">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">398010021</aada:siteId>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25.7777954</aada:longitude>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paakkolanmäki 1</aada:siteName>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">61.0134407</aada:latitude>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Lahti"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/museum/TYA">
+    <rdfs:label>University of Turku Archaeology</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Museum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/latitude">
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:label xml:lang="en">latitude</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#lat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/certainty">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <rdfs:label xml:lang="en">certainty</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/longitude">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#long"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">longitude</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/ArchaeologicalSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A source-identified archaeological find location.</rdfs:comment>
+    <rdfs:label xml:lang="en">Archaeological Site</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Laitila">
+    <rdfs:label>Laitila</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="periods-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <rdf:rest rdf:nodeID="Nadb27603c171459e9f7af92383ffbdbe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9b763a105cf453a93621e3088454110">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="metal-complement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_20648">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+    <rdfs:label>KM 20648</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="NonMetalArtefact-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdf:rest rdf:nodeID="Nb9b763a105cf453a93621e3088454110"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="FoundAtSiteArtefact-list">
+    <rdf:rest rdf:nodeID="N6a1e6501b03f4baba6936eb8815c51d1"/>
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_452">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 452</aada:photoId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/TMM_12960_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdfs:label>Other stone artefact / Whetstone pendant</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a1e6501b03f4baba6936eb8815c51d1">
+    <rdf:rest rdf:nodeID="Ne42d6ec007fd433b8cec68cbb20588e0"/>
+    <rdf:first rdf:nodeID="some-site"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Sastamala">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label>Sastamala</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/museum/KM">
+    <rdfs:label>National Museum of Finland</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Museum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Artefact">
+    <rdfs:label xml:lang="en">Artefact</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A selected single-artefact collection entry in AADA.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/m2">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>m2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_20648_2">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdfs:label>Stone spearhead / Leaf-shaped slate spearhead</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/material/Gold">
+    <rdfs:label>Gold</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/m3">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>m3</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/848010003">
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30.2974948</aada:longitude>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Tohmaj%C3%A4rvi"/>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jokiniemi</aada:siteName>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">62.2001224</aada:latitude>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">848010003</aada:siteId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/r1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>r1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_21965_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 21965_1</aada:photoId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_452">
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdfs:label>Stone shaft-hole axe / Battle axe</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_11943_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <rdfs:label>Stone chisel / Double chisel</rdfs:label>
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na950f32f022b49a98363ad1ea7b2d612">
+    <rdf:first rdf:nodeID="min-photo"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="PhotographedArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="PhotographedArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_14532">
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 14532</aada:photoId>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_11943_1">
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_11943"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_11943_1"/>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/848010003"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n2"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n1"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/m3"/>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_11943_1"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 11943:1</aada:collectionNumber>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Stone"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/StoneTool"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stone chisel</aada:artefactTypeLabel>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Museum">
+    <rdfs:comment xml:lang="en">An institution represented by a documented collection signum.</rdfs:comment>
+    <rdfs:label xml:lang="en">Museum</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/material/Amber">
+    <rdfs:label>Amber</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/TMM_12960_1">
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/r1"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n3"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n2"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/r2"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n1"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/p2"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/p1"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n4"/>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/TMM_12960"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TMM 12960:1</aada:collectionNumber>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Stone"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/StoneTool"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/TMM_12960_1"/>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/turku203"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/TMM_12960_1"/>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/TMM"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Other stone artefact</aada:artefactTypeLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/locatedInMunicipality">
+    <rdfs:label xml:lang="en">located In Municipality</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/IronAgeBronzeArtefact">
+    <rdfs:comment xml:lang="en">A BronzeObject with Iron Age among its phases.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Iron Age Bronze Artefact</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="IronAgeBronzeArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/NonMetalArtefact">
+    <rdfs:comment xml:lang="en">An artefact whose membership in the metal union is logically excluded.</rdfs:comment>
+    <rdfs:label xml:lang="en">Non Metal Artefact</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="NonMetalArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/TYA_331">
+    <rdfs:label>TYA 331</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/FoundAtSiteArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="FoundAtSiteArtefact"/>
+    <rdfs:comment xml:lang="en">An artefact with a recorded find site and only archaeological-site fillers.</rdfs:comment>
+    <rdfs:label xml:lang="en">Found At Site Artefact</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="IronAgeBronzeArtefact-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <rdf:rest rdf:nodeID="N6163bfe21ca64d31a48dd3ac024cf0c0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Kuhmoinen">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label>Kuhmoinen</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5805c98b8f2f472ebbed87a312d5fdcc">
+    <rdf:rest rdf:nodeID="Nb683146f31a245709eefee88821cded3"/>
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/BronzeAge"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/turku203">
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">59.891755</aada:latitude>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stora Ängeskär</aada:siteName>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22.4115872</aada:longitude>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Kemi%C3%B6nsaari"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">turku203</aada:siteId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/MetalArtefact">
+    <owl:equivalentClass rdf:nodeID="metals"/>
+    <rdfs:label xml:lang="en">Metal Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">A member of at least one of the three designated metal artefact classes.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_21967_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 21967_1</aada:photoId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/period/IronAge">
+    <rdfs:comment xml:lang="en">500 calBC–1300 calAD</rdfs:comment>
+    <rdfs:label xml:lang="en">Iron Age</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Period"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/PhotographedArtefact">
+    <rdfs:comment xml:lang="en">An artefact with at least one Photograph reference.</rdfs:comment>
+    <rdfs:label xml:lang="en">Photographed Artefact</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="PhotographedArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/p2">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>p2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/StoneTool">
+    <rdfs:comment xml:lang="en">A stone artefact from the selected Stone Age stone sheet.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/SilverGoldArtefact"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/IronArtefact"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:label xml:lang="en">Stone Tool</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="IronAgeBronzeArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="IronAgeBronzeArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Kurikka">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label>Kurikka</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Kemi%C3%B6nsaari">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label>Kemiönsaari</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/museum/TMM">
+    <rdfs:label>Turku Museum Centre</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Museum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_14532">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <rdfs:label>Bronze axe / Palstave</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/TYA_331_939">
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TYA 331_939</aada:photoId>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_21967_1">
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <rdfs:label>Glass bead / Glass bead (eye bead)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_452">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+    <rdfs:label>KM 452</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/KM_20648_2">
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 20648:2</aada:collectionNumber>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/KM"/>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/KM_20648_2"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/StoneTool"/>
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/m2"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stone spearhead</aada:artefactTypeLabel>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/KM_20648"/>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Stone"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/164010020"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/KM_20648_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_6645">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+    <rdfs:label>KM 6645</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="periods">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="periods-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="distinct-periods">
+    <owl:distinctMembers rdf:nodeID="distinct-list"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_11943_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 11943_1</aada:photoId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_11943">
+    <rdfs:label>KM 11943</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_6645_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdfs:label>Cross pendant / Silver crucifix pendant</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/TMM_12960_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TMM 12960_1</aada:photoId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/Merovingian%20period">
+    <rdfs:label>Merovingian period</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefact/TYA_331_939">
+    <aada:hasSubPeriod rdf:resource="https://w3id.org/aada-kg/subperiod/n4"/>
+    <aada:partOfCollection rdf:resource="https://w3id.org/aada-kg/collection/TYA_331"/>
+    <aada:artefactTypeLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amber piece</aada:artefactTypeLabel>
+    <aada:identifiedAs rdf:resource="https://w3id.org/aada-kg/identification/TYA_331_939"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Amber"/>
+    <aada:hasPhoto rdf:resource="https://w3id.org/aada-kg/photo/TYA_331_939"/>
+    <aada:hasPhase rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <aada:hasMaterial rdf:resource="https://w3id.org/aada-kg/material/Amber"/>
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/site/853010022"/>
+    <aada:collectionNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TYA 331:939</aada:collectionNumber>
+    <aada:heldBy rdf:resource="https://w3id.org/aada-kg/museum/TYA"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/p1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>p1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Photograph">
+    <rdfs:comment xml:lang="en">An artefact-specific reference to source photographic documentation.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Photograph</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/Crusade%20period">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>Crusade period</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="only-sites">
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/foundAt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identifiedAs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">identified As</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/1000000118">
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Laitila"/>
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1000000118</aada:siteId>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21.6906042</aada:longitude>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.9148036</aada:latitude>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Soukainen</aada:siteName>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/siteName">
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:label xml:lang="en">site Name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Bead">
+    <rdfs:label xml:lang="en">Bead</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">An Iron Age bead whose material can vary.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/partOfCollection">
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Collection"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">part Of Collection</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Municipality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A municipality or historical local administrative area as identified in AADA.</rdfs:comment>
+    <rdfs:label xml:lang="en">Municipality</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasSubPeriod">
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has Sub Period</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Turku">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label>Turku</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/heldBy">
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Museum"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">held By</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5473b216e484f30b88636f86d891f2c">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/SilverGoldArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/n3">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>n3</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_22020_17">
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdfs:label>Glass bead</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne42d6ec007fd433b8cec68cbb20588e0">
+    <rdf:first rdf:nodeID="only-sites"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_20648_2">
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 20648_2</aada:photoId>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Period">
+    <owl:equivalentClass rdf:nodeID="periods"/>
+    <rdfs:comment xml:lang="en">One of the three broad periods of Finnish prehistory used in AADA.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/n1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>n1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/material/Silver">
+    <rdfs:label>Silver</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collectionNumber">
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/identifier"/>
+    <rdfs:label xml:lang="en">collection Number</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/row~ia-iron-2">
+    <rdfs:label>Iron spearhead / Petersen M type iron spearhead</rdfs:label>
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="PhotographedArtefact-list">
+    <rdf:rest rdf:nodeID="Na950f32f022b49a98363ad1ea7b2d612"/>
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/SilverGoldArtefact">
+    <rdfs:label xml:lang="en">Silver Gold Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">An entry in the Iron Age silver and gold category.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identification/KM_21965_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <aada:certainty rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</aada:certainty>
+    <rdfs:label>Hevosenkenkäsolki</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/Viking%20period">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>Viking period</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Material">
+    <rdfs:comment xml:lang="en">A material concept used to describe artefact composition.</rdfs:comment>
+    <rdfs:label xml:lang="en">Material</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="metals">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="metals-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_21967">
+    <rdfs:label>KM 21967</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/n4">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>n4</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasPhoto">
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <rdfs:label xml:lang="en">has Photo</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naad3659f92704cd98c6c065479d8c320">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="metal-complement">
+    <owl:complementOf rdf:resource="https://w3id.org/aada-kg/MetalArtefact"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/period/StoneAge">
+    <rdfs:label xml:lang="en">Stone Age</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Period"/>
+    <rdfs:comment xml:lang="en">8900–1900 calBC</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/BronzeObject">
+    <rdfs:label xml:lang="en">Bronze Object</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A bronze artefact from the selected Bronze or Iron Age bronze sheets.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/siteId">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">site Id</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Tohmaj%C3%A4rvi">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label>Tohmajärvi</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photoId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">photo Id</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/n2">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>n2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_22020">
+    <rdfs:label>KM 22020</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nadb27603c171459e9f7af92383ffbdbe">
+    <rdf:rest rdf:nodeID="Naad3659f92704cd98c6c065479d8c320"/>
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/BronzeAge"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="metals-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <rdf:rest rdf:nodeID="N3162567d00414ac38301c4e36993d22d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasMaterial">
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Material"/>
+    <rdfs:label xml:lang="en">has Material</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/material/Iron">
+    <rdfs:label>Iron</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/site/291010007">
+    <aada:siteId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">291010007</aada:siteId>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">61.6311436</aada:latitude>
+    <aada:siteName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Päijälän Linnavuori</aada:siteName>
+    <aada:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25.1954437</aada:longitude>
+    <aada:locatedInMunicipality rdf:resource="https://w3id.org/aada-kg/municipality/Kuhmoinen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_6645_1">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 6645_1</aada:photoId>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photo/KM_22020_17">
+    <aada:photoId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KM 22020_17</aada:photoId>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/foundAt">
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">found At</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3162567d00414ac38301c4e36993d22d">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/IronArtefact"/>
+    <rdf:rest rdf:nodeID="Na5473b216e484f30b88636f86d891f2c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/subperiod/r2">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label>r2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#lat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="distinct-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <rdf:rest rdf:nodeID="N5805c98b8f2f472ebbed87a312d5fdcc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="FoundAtSiteArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="FoundAtSiteArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/TMM_12960">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+    <rdfs:label>TMM 12960</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/ontology">
+    <rdfs:label xml:lang="en">AADA Knowledge Graph</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/municipality/Raasepori">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label>Raasepori</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb683146f31a245709eefee88821cded3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collection/KM_21965">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Collection"/>
+    <rdfs:label>KM 21965</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#long">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:aada="https://w3id.org/aada-kg/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/FoundAtSiteArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Found At Site Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">An artefact with a recorded find site and only archaeological-site fillers.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="FoundAtSiteArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/StoneTool">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Stone Tool</rdfs:label>
+    <rdfs:comment xml:lang="en">A stone artefact from the selected Stone Age stone sheet.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/IronArtefact"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/SilverGoldArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/TypeIdentification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Type Identification</rdfs:label>
+    <rdfs:comment xml:lang="en">A typological assignment and its optional certainty for one artefact.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd568c818e0624824bb0ae27f2f586a6c">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/BronzeAge"/>
+    <rdf:rest rdf:nodeID="N0ac70e7f758f43358f4ea4cc7b0a9fda"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/period/IronAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Period"/>
+    <rdfs:label xml:lang="en">Iron Age</rdfs:label>
+    <rdfs:comment xml:lang="en">500 calBC–1300 calAD</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasSubPeriod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/SubPeriod"/>
+    <rdfs:label xml:lang="en">has Sub Period</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="distinct-periods">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="distinct-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/locatedInMunicipality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Municipality"/>
+    <rdfs:label xml:lang="en">located In Municipality</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/BronzeObject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Bronze Object</rdfs:label>
+    <rdfs:comment xml:lang="en">A bronze artefact from the selected Bronze or Iron Age bronze sheets.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/longitude">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">longitude</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#long"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/ArchaeologicalSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Archaeological Site</rdfs:label>
+    <rdfs:comment xml:lang="en">A source-identified archaeological find location.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/PhotographedArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Photographed Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">An artefact with at least one Photograph reference.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="PhotographedArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/period/StoneAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Period"/>
+    <rdfs:label xml:lang="en">Stone Age</rdfs:label>
+    <rdfs:comment xml:lang="en">8900–1900 calBC</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/period/BronzeAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Period"/>
+    <rdfs:label xml:lang="en">Bronze Age</rdfs:label>
+    <rdfs:comment xml:lang="en">1900–500 calBC</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0ac70e7f758f43358f4ea4cc7b0a9fda">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N063b3862b3834d7fa43f0d16d0c8e4c8">
+    <rdf:first rdf:nodeID="iron-age"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/siteName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">site Name</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Collection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Collection</rdfs:label>
+    <rdfs:comment xml:lang="en">A catalogue accession group identified within a museum.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/artefactTypeLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">artefact Type Label</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/photoId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">photo Id</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/collectionNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">collection Number</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/identifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="some-site">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/foundAt"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/heldBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Museum"/>
+    <rdfs:label xml:lang="en">held By</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Material"/>
+    <rdfs:label xml:lang="en">has Material</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/latitude">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">latitude</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#lat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Amber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Amber</rdfs:label>
+    <rdfs:comment xml:lang="en">An artefact from the selected Stone Age amber sheet.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/IronArtefact"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/aada-kg/SilverGoldArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N12640530bd914745bd91ad912fcbc700">
+    <rdf:first rdf:nodeID="metal-complement"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="metals">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="metals-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/SubPeriod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Sub Period</rdfs:label>
+    <rdfs:comment xml:lang="en">A finer chronological designation recorded by a source flag.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/SilverGoldArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Silver Gold Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">An entry in the Iron Age silver and gold category.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="min-photo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/hasPhoto"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Municipality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Municipality</rdfs:label>
+    <rdfs:comment xml:lang="en">A municipality or historical local administrative area as identified in AADA.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/certainty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">certainty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/siteId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">site Id</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/fixture/site">
+    <aada:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.0</aada:latitude>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32655842e06b484b993f5a521ead4063">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/SilverGoldArtefact"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/fixture/artefact">
+    <aada:foundAt rdf:resource="https://w3id.org/aada-kg/fixture/site"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/fixture/without-site">
+    <rdf:type rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/identifiedAs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/TypeIdentification"/>
+    <rdfs:label xml:lang="en">identified As</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndcf549a81332407ba55806b3a3ef981e">
+    <rdf:first rdf:nodeID="only-sites"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/foundAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+    <rdfs:label xml:lang="en">found At</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="metals-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <rdf:rest rdf:nodeID="N44b32ea594474338aaff5471760e469f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="periods">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="periods-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="NonMetalArtefact-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdf:rest rdf:nodeID="N12640530bd914745bd91ad912fcbc700"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="FoundAtSiteArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="FoundAtSiteArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">AADA Knowledge Graph</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasPhoto">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Photograph"/>
+    <rdfs:label xml:lang="en">has Photo</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="NonMetalArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="NonMetalArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/MetalArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Metal Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">A member of at least one of the three designated metal artefact classes.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="metals"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Museum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Museum</rdfs:label>
+    <rdfs:comment xml:lang="en">An institution represented by a documented collection signum.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea5f69b4c5b44d69a23196f035346e09">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/BronzeAge"/>
+    <rdf:rest rdf:nodeID="N12509eb8113844e38389abde175365af"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="only-sites">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/foundAt"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/aada-kg/ArchaeologicalSite"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="FoundAtSiteArtefact-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdf:rest rdf:nodeID="N0d77d6b794c3439aa61f1af7cc304486"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="IronAgeBronzeArtefact-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/BronzeObject"/>
+    <rdf:rest rdf:nodeID="N063b3862b3834d7fa43f0d16d0c8e4c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Bead">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Bead</rdfs:label>
+    <rdfs:comment xml:lang="en">An Iron Age bead whose material can vary.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/partOfCollection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Collection"/>
+    <rdfs:label xml:lang="en">part Of Collection</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="PhotographedArtefact-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdf:rest rdf:nodeID="N5c0830e88d844e01988c6ef78e3cbcc4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d77d6b794c3439aa61f1af7cc304486">
+    <rdf:first rdf:nodeID="some-site"/>
+    <rdf:rest rdf:nodeID="Ndcf549a81332407ba55806b3a3ef981e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N12509eb8113844e38389abde175365af">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/hasPhase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+    <rdfs:range rdf:resource="https://w3id.org/aada-kg/Period"/>
+    <rdfs:label xml:lang="en">has Phase</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Material">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Material</rdfs:label>
+    <rdfs:comment xml:lang="en">A material concept used to describe artefact composition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/IronAgeBronzeArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Iron Age Bronze Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">A BronzeObject with Iron Age among its phases.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="IronAgeBronzeArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Period">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Period</rdfs:label>
+    <rdfs:comment xml:lang="en">One of the three broad periods of Finnish prehistory used in AADA.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="periods"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="iron-age">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/aada-kg/hasPhase"/>
+    <owl:hasValue rdf:resource="https://w3id.org/aada-kg/period/IronAge"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Artefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">A selected single-artefact collection entry in AADA.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="periods-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <rdf:rest rdf:nodeID="Nea5f69b4c5b44d69a23196f035346e09"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/Photograph">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Photograph</rdfs:label>
+    <rdfs:comment xml:lang="en">An artefact-specific reference to source photographic documentation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="metal-complement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="https://w3id.org/aada-kg/MetalArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="PhotographedArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="PhotographedArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/NonMetalArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Non Metal Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">An artefact whose membership in the metal union is logically excluded.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="NonMetalArtefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="distinct-list">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/period/StoneAge"/>
+    <rdf:rest rdf:nodeID="Nd568c818e0624824bb0ae27f2f586a6c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#lat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/aada-kg/IronArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Iron Artefact</rdfs:label>
+    <rdfs:comment xml:lang="en">An artefact classified by the selected Iron Age iron sheet.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/aada-kg/Artefact"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N44b32ea594474338aaff5471760e469f">
+    <rdf:first rdf:resource="https://w3id.org/aada-kg/IronArtefact"/>
+    <rdf:rest rdf:nodeID="N32655842e06b484b993f5a521ead4063"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c0830e88d844e01988c6ef78e3cbcc4">
+    <rdf:first rdf:nodeID="min-photo"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="IronAgeBronzeArtefact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="IronAgeBronzeArtefact-list"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#long">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

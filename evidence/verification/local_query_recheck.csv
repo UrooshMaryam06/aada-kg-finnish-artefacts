@@ -1,0 +1,9 @@
+query,rows,rdflib_seconds,live_matches_pandas,saved_matches_pandas
+cq01,877,0.0866,True,True
+cq02,76,6.0776,True,True
+cq03,41,3.2396,True,True
+cq04,718,0.0986,True,True
+cq05,33660,2.9406,True,True
+cq06,33660,21.7001,True,True
+cq07,26952,6.6983,True,True
+cq08,2447,5.9893,True,True

@@ -1,0 +1,18 @@
+doi: 10.5281/zenodo.10437704
+version: v1
+archive_url: https://zenodo.org/records/10846809/files/AADA-DATA/AADA-DATABase-v1.zip
+mirror_url: https://codeload.github.com/AADA-DATA/AADA-DATABase/legacy.zip/refs/tags/v1
+archive_md5: 0086204ba367632ffcafd04ef1c87bab
+supplied_root: AADA-DATA-AADA-DATABase-c7ff1c1
+workbooks:
+  StoneAge: AADA Stone Age/AADA Stone Age.xlsx
+  BronzeAge: AADA Bronze Age/AADA Bronze Age.xlsx
+  IronAge: AADA Iron Age/AADA Iron Age.xlsx
+sheets:
+  SA_stone: [StoneAge, StoneTool, sa-stone, 29126]
+  SA_amber: [StoneAge, Amber, sa-amber, 1016]
+  BA bronze artefacts: [BronzeAge, BronzeObject, ba-bronze, 167]
+  IA bronze: [IronAge, BronzeObject, ia-bronze, 877]
+  IA iron: [IronAge, IronArtefact, ia-iron, 1399]
+  IA silver: [IronAge, SilverGoldArtefact, ia-silver, 83]
+  IA beads: [IronAge, Bead, ia-beads, 992]

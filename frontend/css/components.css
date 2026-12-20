@@ -1,0 +1,14 @@
+.table-panel { padding: 0 14px 14px; }
+.table-panel .pagination { padding: 12px 0 0; }
+.empty-cell { text-align:center;color:var(--muted);padding:24px; }
+.uri { overflow-wrap:anywhere; }
+.relation-list { display:grid;grid-template-columns:minmax(150px,.35fr) 1fr;gap:6px 12px; }
+.relation-list dt { color:var(--muted); }
+.relation-list dd { margin:0;overflow-wrap:anywhere; }
+.figure-card a { color:var(--accent); }
+.result-meta { display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:8px 0; }
+.subtle { color:var(--muted);font-size:12px; }
+.pass { color:var(--good);font-weight:650; }
+.fail { color:var(--bad);font-weight:650; }
+.partial-note { padding:10px;border-left:3px solid var(--warn);background:var(--surface-muted); }
+.callout { padding:12px;background:var(--surface-muted);border:1px solid var(--line); }

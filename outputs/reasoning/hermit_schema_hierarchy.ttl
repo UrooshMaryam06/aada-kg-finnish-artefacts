@@ -1,0 +1,46 @@
+@prefix aada: <https://w3id.org/aada-kg/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+aada:Amber rdfs:subClassOf aada:NonMetalArtefact .
+
+aada:ArchaeologicalSite rdfs:subClassOf owl:Thing .
+
+aada:Bead rdfs:subClassOf aada:Artefact .
+
+aada:Collection rdfs:subClassOf owl:Thing .
+
+aada:FoundAtSiteArtefact rdfs:subClassOf aada:Artefact .
+
+aada:IronAgeBronzeArtefact rdfs:subClassOf aada:BronzeObject .
+
+aada:IronArtefact rdfs:subClassOf aada:MetalArtefact .
+
+aada:Material rdfs:subClassOf owl:Thing .
+
+aada:Municipality rdfs:subClassOf owl:Thing .
+
+aada:Museum rdfs:subClassOf owl:Thing .
+
+aada:Period rdfs:subClassOf owl:Thing .
+
+aada:Photograph rdfs:subClassOf owl:Thing .
+
+aada:PhotographedArtefact rdfs:subClassOf aada:Artefact .
+
+aada:SilverGoldArtefact rdfs:subClassOf aada:MetalArtefact .
+
+aada:StoneTool rdfs:subClassOf aada:NonMetalArtefact .
+
+aada:SubPeriod rdfs:subClassOf owl:Thing .
+
+aada:TypeIdentification rdfs:subClassOf owl:Thing .
+
+aada:BronzeObject rdfs:subClassOf aada:MetalArtefact .
+
+aada:NonMetalArtefact rdfs:subClassOf aada:Artefact .
+
+aada:MetalArtefact rdfs:subClassOf aada:Artefact .
+
+aada:Artefact rdfs:subClassOf owl:Thing .
+

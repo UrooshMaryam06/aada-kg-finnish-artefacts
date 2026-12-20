@@ -1,0 +1,43 @@
+{
+  "head": {
+    "vars": [
+      "entity",
+      "location",
+      "coordinates"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1418136"
+        },
+        "location": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1757"
+        },
+        "coordinates": {
+          "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+          "type": "literal",
+          "value": "Point(24.93156068 60.1749794)"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18346797"
+        },
+        "location": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q38511"
+        },
+        "coordinates": {
+          "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+          "type": "literal",
+          "value": "Point(22.2666303 60.4518126)"
+        }
+      }
+    ]
+  }
+}

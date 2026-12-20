@@ -1,0 +1,12 @@
+{
+  "cq01": {
+    "direct_count": 1,
+    "inferred_count": 1,
+    "equal": true
+  },
+  "cq05": {
+    "direct_count": 11,
+    "inferred_count": 11,
+    "equal": true
+  }
+}

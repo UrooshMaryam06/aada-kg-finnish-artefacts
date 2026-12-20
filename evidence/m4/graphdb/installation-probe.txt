@@ -1,0 +1,1 @@
+Vendor archive file length at probe: 112160768 bytes. HEAD: HTTP 200 and declared length 210524790. Range probe: 114331 of 1048576 bytes, timeout after 40.004 seconds. Publisher Maven URL: timeout after 15.009 seconds with 0 bytes.

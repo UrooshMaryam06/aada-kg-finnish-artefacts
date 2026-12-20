@@ -1,0 +1,10 @@
+PREFIX aada: <https://w3id.org/aada-kg/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?artefact WHERE {
+  ?artefact rdf:type/rdfs:subClassOf* aada:Artefact .
+  FILTER NOT EXISTS {
+    ?artefact rdf:type/rdfs:subClassOf* aada:MetalArtefact .
+  }
+}
