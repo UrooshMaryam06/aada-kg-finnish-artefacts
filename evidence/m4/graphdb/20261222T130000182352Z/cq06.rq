@@ -1,0 +1,14 @@
+PREFIX aada: <https://w3id.org/aada-kg/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+
+SELECT DISTINCT ?artefact ?status WHERE {
+  ?artefact rdf:type/rdfs:subClassOf* aada:Artefact .
+  BIND(EXISTS { ?artefact rdf:type/rdfs:subClassOf* aada:MetalArtefact } AS ?metal)
+  BIND(EXISTS { ?artefact rdf:type/rdfs:subClassOf* aada:NonMetalArtefact } AS ?nonmetal)
+  BIND(IF(?metal, "Inferred metal", IF(?nonmetal, "Inferred non-metal", "Unclassified")) AS ?status)
+} ORDER BY ?artefact

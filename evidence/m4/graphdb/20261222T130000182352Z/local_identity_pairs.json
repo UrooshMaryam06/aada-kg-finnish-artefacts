@@ -1,0 +1,11 @@
+{
+  "head": {
+    "vars": [
+      "left",
+      "right"
+    ]
+  },
+  "results": {
+    "bindings": []
+  }
+}

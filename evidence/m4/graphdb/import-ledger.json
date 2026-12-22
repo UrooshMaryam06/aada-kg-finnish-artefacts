@@ -3,5 +3,10 @@
     "asserted": "3d2474bd368383d758b3499f5ea48760d2beb59f4011f1cc796417bcb9f96fef",
     "external-links": "4265300722c82abc385e0edd8ec18937b99a882b1c457da8c849913208e0aa2c",
     "hermit-taxonomy": "f2c51eb055a546b07cca9ab3d08b3e2f59d167a3f3cf65b675ea695ef3ca3840"
+  },
+  "http://localhost:7203/repositories/aada": {
+    "asserted": "3d2474bd368383d758b3499f5ea48760d2beb59f4011f1cc796417bcb9f96fef",
+    "external-links": "4265300722c82abc385e0edd8ec18937b99a882b1c457da8c849913208e0aa2c",
+    "hermit-taxonomy": "f2c51eb055a546b07cca9ab3d08b3e2f59d167a3f3cf65b675ea695ef3ca3840"
   }
 }
