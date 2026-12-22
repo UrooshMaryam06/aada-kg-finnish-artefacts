@@ -1,0 +1,628 @@
+{
+  "head": {
+    "vars": [
+      "museum",
+      "period",
+      "artefactCount"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/%C3%85M"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/IronAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "25"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/%C3%85M"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "157"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/BM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "217"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/EKM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "48"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/HM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/IronAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "69"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Hal"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "97"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/K%C3%B6y"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/KARTT%2FVI"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/KHMESIE"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/BronzeAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/KHMESIE"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "722"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/KIUR"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "90"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/KM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/BronzeAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "149"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/KM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/IronAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2860"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/KM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "24276"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Kank"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Karv"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Keik"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Kiik"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "11"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Koke"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "30"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Kul"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Lap"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Lauri%20Nautelan%20kok"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Lavi"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Linder"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "397"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Linder%2FTMM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Noor"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Noormarkun%20kotiseututalo"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Nyberg"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Per"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "91"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/PerL"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Punk"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/SHH"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/BronzeAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/SII"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "14"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/SatM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/BronzeAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "12"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/SatM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/IronAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/SatM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3143"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/Suod"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/TMM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/BronzeAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/TMM"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "574"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/TYA"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/IronAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "370"
+        }
+      },
+      {
+        "museum": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/museum/TYA"
+        },
+        "period": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/period/StoneAge"
+        },
+        "artefactCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "207"
+        }
+      }
+    ]
+  }
+}

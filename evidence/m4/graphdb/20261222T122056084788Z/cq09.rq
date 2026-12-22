@@ -1,0 +1,17 @@
+PREFIX aada: <https://w3id.org/aada-kg/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+
+SELECT DISTINCT ?municipality ?entity ?population WHERE {
+  ?artefact aada:hasPhase <https://w3id.org/aada-kg/period/StoneAge> ;
+            aada:foundAt/aada:locatedInMunicipality ?municipality .
+  ?municipality a aada:Municipality ; owl:sameAs ?entity .
+  FILTER (STRSTARTS(STR(?entity), "http://www.wikidata.org/entity/"))
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?entity wdt:P1082 ?population .
+  }
+} ORDER BY ?municipality ?population

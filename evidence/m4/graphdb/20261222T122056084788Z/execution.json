@@ -1,0 +1,345 @@
+{
+  "endpoint": "http://localhost:7202/repositories/aada",
+  "started_utc": "2026-12-22T12:20:56.085001+00:00",
+  "initialize": false,
+  "municipality": "Turku",
+  "bounds": [
+    60,
+    61,
+    21,
+    25
+  ],
+  "queries": [
+    {
+      "query": "cq01",
+      "started_utc": "2026-12-22T12:21:01.340508+00:00",
+      "status": "success",
+      "rows": 877,
+      "seconds": 0.017218500026501715,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq02",
+      "started_utc": "2026-12-22T12:21:01.391287+00:00",
+      "status": "success",
+      "rows": 76,
+      "seconds": 0.09171920001972467,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq03",
+      "started_utc": "2026-12-22T12:21:01.485948+00:00",
+      "status": "success",
+      "rows": 41,
+      "seconds": 0.07227469998179004,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq04",
+      "started_utc": "2026-12-22T12:21:01.560774+00:00",
+      "status": "success",
+      "rows": 718,
+      "seconds": 0.013300899998284876,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq05",
+      "started_utc": "2026-12-22T12:21:01.605718+00:00",
+      "status": "success",
+      "rows": 33660,
+      "seconds": 0.5276030999957584,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq06",
+      "started_utc": "2026-12-22T12:21:02.420352+00:00",
+      "status": "success",
+      "rows": 33660,
+      "classifications": {
+        "Inferred non-metal": 30142,
+        "Inferred metal": 2526,
+        "Unclassified": 992
+      },
+      "seconds": 14.478094800026156,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq07",
+      "started_utc": "2026-12-22T12:21:17.214217+00:00",
+      "status": "success",
+      "rows": 26952,
+      "seconds": 0.4663062999607064,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq08",
+      "started_utc": "2026-12-22T12:21:17.953733+00:00",
+      "status": "success",
+      "rows": 2447,
+      "seconds": 0.18445830000564456,
+      "pandas_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "query": "cq09",
+      "started_utc": "2026-12-22T12:21:18.192309+00:00",
+      "status": "HTTP failure 500",
+      "http_status": 500,
+      "detail": "Query evaluation error: org.eclipse.rdf4j.query.QueryEvaluationException: Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119. (HTTP status 500)\r\n",
+      "seconds": 0.6699114000075497
+    },
+    {
+      "query": "cq10",
+      "started_utc": "2026-12-22T12:21:18.862198+00:00",
+      "status": "HTTP failure 500",
+      "http_status": 500,
+      "detail": "Query evaluation error: org.eclipse.rdf4j.query.QueryEvaluationException: Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119. (HTTP status 500)\r\n",
+      "seconds": 2.2554069999605417
+    },
+    {
+      "query": "cq11",
+      "started_utc": "2026-12-22T12:21:21.117343+00:00",
+      "status": "success",
+      "rows": 6,
+      "seconds": 13.418913499976043,
+      "cached_python_comparison": {
+        "equal": true,
+        "duplicates": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    }
+  ],
+  "imports": [],
+  "configuration_template": "aada-repository.ttl",
+  "workbench": {
+    "url": "http://localhost:7202/",
+    "http_status": 200,
+    "content_type": "text/html;charset=UTF-8"
+  },
+  "repository": {
+    "created": false,
+    "configuration": {
+      "id": "aada",
+      "title": "AADA Knowledge Graph",
+      "type": "free",
+      "sesameType": "graphdb:FreeSailRepository",
+      "location": "",
+      "params": {
+        "queryTimeout": {
+          "label": "Query timeout (seconds)",
+          "name": "queryTimeout",
+          "value": "0"
+        },
+        "cacheSelectNodes": {
+          "label": "Cache select nodes",
+          "name": "cacheSelectNodes",
+          "value": "true"
+        },
+        "rdfsSubClassReasoning": {
+          "label": "RDFS subClass reasoning",
+          "name": "rdfsSubClassReasoning",
+          "value": "true"
+        },
+        "undefinedTargetValidatesAllSubjects": {
+          "label": "Validate subjects when target is undefined",
+          "name": "undefinedTargetValidatesAllSubjects",
+          "value": "false"
+        },
+        "validationEnabled": {
+          "label": "Enable the SHACL validation",
+          "name": "validationEnabled",
+          "value": "true"
+        },
+        "parallelValidation": {
+          "label": "Run parallel validation",
+          "name": "parallelValidation",
+          "value": "true"
+        },
+        "checkForInconsistencies": {
+          "label": "Enable consistency checks",
+          "name": "checkForInconsistencies",
+          "value": "true"
+        },
+        "performanceLogging": {
+          "label": "Log the execution time per shape",
+          "name": "performanceLogging",
+          "value": "false"
+        },
+        "disableSameAs": {
+          "label": "Disable owl:sameAs",
+          "name": "disableSameAs",
+          "value": "true"
+        },
+        "entityIndexSize": {
+          "label": "Entity index size",
+          "name": "entityIndexSize",
+          "value": "10000000"
+        },
+        "dashDataShapes": {
+          "label": "DASH data shapes extensions",
+          "name": "dashDataShapes",
+          "value": "true"
+        },
+        "queryLimitResults": {
+          "label": "Limit query results",
+          "name": "queryLimitResults",
+          "value": "0"
+        },
+        "throwQueryEvaluationExceptionOnTimeout": {
+          "label": "Throw exception on query timeout",
+          "name": "throwQueryEvaluationExceptionOnTimeout",
+          "value": "false"
+        },
+        "storageFolder": {
+          "label": "Storage folder",
+          "name": "storageFolder",
+          "value": "storage"
+        },
+        "enablePredicateList": {
+          "label": "Enable predicate list index",
+          "name": "enablePredicateList",
+          "value": "true"
+        },
+        "logValidationPlans": {
+          "label": "Log the executed validation plans",
+          "name": "logValidationPlans",
+          "value": "false"
+        },
+        "imports": {
+          "label": "Imported RDF files(';' delimited)",
+          "name": "imports",
+          "value": ""
+        },
+        "isShacl": {
+          "label": "Enable SHACL validation",
+          "name": "isShacl",
+          "value": "false"
+        },
+        "inMemoryLiteralProperties": {
+          "label": "Cache literal language tags",
+          "name": "inMemoryLiteralProperties",
+          "value": "true"
+        },
+        "ruleset": {
+          "label": "Ruleset",
+          "name": "ruleset",
+          "value": "owl2-rl"
+        },
+        "readOnly": {
+          "label": "Read-only",
+          "name": "readOnly",
+          "value": "false"
+        },
+        "ignoreNoShapesLoadedException": {
+          "label": "Ignore no shapes loaded exception",
+          "name": "ignoreNoShapesLoadedException",
+          "value": "false"
+        },
+        "enableLiteralIndex": {
+          "label": "Enable literal index",
+          "name": "enableLiteralIndex",
+          "value": "true"
+        },
+        "defaultNS": {
+          "label": "Default namespaces for imports(';' delimited)",
+          "name": "defaultNS",
+          "value": ""
+        },
+        "enableContextIndex": {
+          "label": "Enable context index",
+          "name": "enableContextIndex",
+          "value": "false"
+        },
+        "baseURL": {
+          "label": "Base URL",
+          "name": "baseURL",
+          "value": "http://example.org/owlim#"
+        },
+        "logValidationViolations": {
+          "label": "Log validation violations",
+          "name": "logValidationViolations",
+          "value": "false"
+        },
+        "globalLogValidationExecution": {
+          "label": "Log every execution step of the SHACL validation",
+          "name": "globalLogValidationExecution",
+          "value": "false"
+        },
+        "entityIdSize": {
+          "label": "Entity ID size",
+          "name": "entityIdSize",
+          "value": "32"
+        },
+        "repositoryType": {
+          "label": "Repository type",
+          "name": "repositoryType",
+          "value": "file-repository"
+        },
+        "eclipseRdf4jShaclExtensions": {
+          "label": "RDF4J SHACL extensions",
+          "name": "eclipseRdf4jShaclExtensions",
+          "value": "true"
+        }
+      }
+    }
+  },
+  "server_version": "{\"productType\":\"free\",\"productVersion\":\"9.8.1\",\"sesame\":\"3.6.3\",\"Workbench\":\"1.8.0\",\"connectors\":\"15.0.0\"}",
+  "preflight": {
+    "status": "success"
+  },
+  "statistics": {
+    "explicit_queryable": 684099,
+    "implicit_queryable": 1297272,
+    "distinct_artefacts": 33660,
+    "nonreflexive_local_identity_pairs": 0,
+    "explicit_property_conflicts": {
+      "foundAt": 0,
+      "heldBy": 0,
+      "hasPhoto": 0
+    },
+    "consistency": "inspect repository configuration and checked import status"
+  },
+  "absence_of_metal_rows": 31134,
+  "finished_utc": "2026-12-22T12:21:43.229859+00:00",
+  "all_queries_verified": false
+}

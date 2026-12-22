@@ -1,0 +1,97 @@
+{
+  "head": {
+    "vars": [
+      "material",
+      "entity",
+      "description"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "material": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/material/Amber"
+        },
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amber"
+        },
+        "description": {
+          "type": "literal",
+          "value": "fossilized tree resin"
+        }
+      },
+      {
+        "material": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/material/Bronze"
+        },
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Bronze"
+        },
+        "description": {
+          "type": "literal",
+          "value": "metal alloy"
+        }
+      },
+      {
+        "material": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/material/Gold"
+        },
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Gold"
+        },
+        "description": {
+          "type": "literal",
+          "value": "chemical element with symbol Au and atomic number 79"
+        }
+      },
+      {
+        "material": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/material/Iron"
+        },
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Iron"
+        },
+        "description": {
+          "type": "literal",
+          "value": "chemical element with symbol Fe and atomic number 26"
+        }
+      },
+      {
+        "material": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/material/Silver"
+        },
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Silver"
+        },
+        "description": {
+          "type": "literal",
+          "value": "chemical element with symbol Ag and atomic number 47"
+        }
+      },
+      {
+        "material": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/material/Stone"
+        },
+        "entity": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Rock_(geology)"
+        },
+        "description": {
+          "type": "literal",
+          "value": "naturally occurring solid aggregate of one or more minerals or mineraloids"
+        }
+      }
+    ]
+  }
+}
