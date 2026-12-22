@@ -1,0 +1,4319 @@
+{
+  "head": {
+    "vars": [
+      "artefact"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KHMESIE_2324"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_10299"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_10352"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12116"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_184"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_200"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_263"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_283"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_324"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_340"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_361"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_365"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_391"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_420"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_423"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_434"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_435"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_474"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_505"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_523"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_524"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12686_525"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_112"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_152"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_193"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_200"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_201"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_241"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_321"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_324"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_330"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_36"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_382"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_39"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_401"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_406"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_435"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_52"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_55"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_12882_65"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13056"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13073_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1022"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1033"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1055"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1061"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1083"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1145"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1162"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_117"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1259"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1275"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1291"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1302"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1350"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1373"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1521"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1542"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1545"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1547"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1692"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1762"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1769"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1775"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1848"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1849"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1866"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1928"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_1941"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_212"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_214"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_230"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_253"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_254"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_277"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_300"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_487"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_537"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_578"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_650"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_659"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_675"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_75"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_768"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_783"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_820"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_878"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13075_911"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_13573_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14251"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_107"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_108"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_110"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_12"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_47"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_51"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_60~ia-bronze-623"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_60~ia-bronze-624"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_64"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_65"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_66"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_67"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_68"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_8"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_89"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_90"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14349_95"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14472_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14472_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14472_27"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14472_8"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14527"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_14784_58"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15165_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15189_121"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15189_124~ia-iron-335"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15189_124~ia-iron-336"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15189_136"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15189_142~ia-iron-337"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15189_142~ia-iron-338"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15189_143"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_152"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_154"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_155~ia-bronze-711"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_155~ia-bronze-712"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_159"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_160~ia-iron-343"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_160~ia-iron-344"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_162"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_164"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_166"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_167"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_67~ia-iron-341"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15208_67~ia-iron-342"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15285_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15286_1~ia-iron-349"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15286_1~ia-iron-350"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15289_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15289_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15355"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15355_20"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15396_10"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15396_125"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15396_129"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15396_134"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15396_135"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15396_32"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15611_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15628"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15629"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15741"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15804"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15807_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15807_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15807_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_15807_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_16523"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_16889_183"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_17007"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_17041_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_1749"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_100"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_111"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_113"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_121"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_125"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_128"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_151"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_166"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_210"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_218"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_220"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_224"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_27"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_32"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_88"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_90~ia-beads-683"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_90~ia-bronze-702"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19272_96"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19433_33"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19433_34~ia-iron-933"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19433_34~ia-iron-934"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19444_50"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19444_51"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19444_54"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19444_63"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19444_64"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19444_71~ia-iron-936"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19444_71~ia-iron-937"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19705_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_30"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_304"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_305"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_314"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_376"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_377"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_465"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_466"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_493"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_501"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_631"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_675"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_84"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_19808_851"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20070"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20120_110"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20120_221"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20120_526"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20120_562"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20120_780"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20120_908"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20121_100"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20121_81"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_20979"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_21521_143"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_21521_268"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_21521_279"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_21521_35"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_21521_678"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_21521_699"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22078"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22078_166"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22078_2~ia-iron-1093"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22078_2~ia-iron-1094"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_17~ia-iron-1183"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_17~ia-iron-1184"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_195"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_197~ia-iron-1185"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_197~ia-iron-1186"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_198~ia-iron-1187"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_198~ia-iron-1188"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_200~ia-beads-692"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_200~ia-beads-698"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_201"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_202"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_203"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_204"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_205"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_206"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_56"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_22631_58"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_23519"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_23520_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_23601"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_23601_172"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_23601_314"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_23601_64"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_23601_70"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_24723_166"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25862_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25862_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25862_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25862_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_11"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_12"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_8"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25863_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_28"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25907_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25991_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25993_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_25993_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26170_10"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26170_12"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26269_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26749_259"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26749_265"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26749_269"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26749_273"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26749_277"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_26749_285"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_37721_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_37721_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_38203_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_38203_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_38203_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_38203_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_3978_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_4964_109"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_4964_203"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_4964_232"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_4964_236"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_5105_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_5105_21"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_5105_25"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_5583_74"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6645_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6645_13"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6645_17"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6645_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6645_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6645_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6659_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6659_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6659_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6659_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_10"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_100"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_101"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_104"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_106"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_107"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_109"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_111"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_112"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_114"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_115"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_118"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_12"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_120"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_122"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_124"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_125"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_126"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_127"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_128"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_129"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_130"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_132"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_133"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_135"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_136"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_137"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_138"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_139"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_140"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_141"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_142"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_143"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_144"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_145~ia-bronze-634"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_145~ia-bronze-676"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_147"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_149"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_15"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_153"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_155"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_156"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_158"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_159"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_16"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_167"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_17"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_19"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_20"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_21"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_22"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_23"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_24"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_25~ia-iron-132"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_25~ia-iron-133"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_27"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_28"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_29"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_30"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_36"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_38"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_3~ia-iron-120"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_3~ia-iron-121"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_41"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_42"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_43"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_44"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_45"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_47"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_49"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_50"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_51"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_52"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_53"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_54"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_55"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_56"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_57"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_58"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_59"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_60"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_65"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_66"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_67"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_68"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_69"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_70"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_71"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_72"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_73"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_74"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_75"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_77~ia-beads-669"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_77~ia-bronze-626"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_77~ia-bronze-699"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_78"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_80"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_81"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_82"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_84"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_86"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_87"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_88"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_89"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_90"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_91"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_92"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_94"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_95"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_97"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6746_98"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_10"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_11"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_12"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_14"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_15"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_17"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_8"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6751_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_8"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6753_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6943_114"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6943_43"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_6991"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_7070"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_7152_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_7152_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_7152_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_7866"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_787"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_788"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8002"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8048"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8049_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8049_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8050_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_37"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_45"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_46"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_47"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_49"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_50"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_54"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_56"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_59"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_69"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8060_70"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_10"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_22"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_24"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_49"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_56"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_65"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_71"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_83"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_88"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_89"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8061_92"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_119"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_13"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_139"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_140"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_146"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_15"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_23"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_39"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_40"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_46"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_48"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_53"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_59"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_61"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_66"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_75"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_79"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_90"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_92"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_95"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_96"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8062_99"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8063_173"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8063_181"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8063_224"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8063_259"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8063_266"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8063_300"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8063_43"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8064_53"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8065_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8068_119"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8068_152"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8068_155"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8068_29"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8068_71"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8076_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8076_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8076_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8076_53"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8076_54"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8076_55"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8076_56"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8292"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8346"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8593_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8593_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8593_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8593_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8593_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8593_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8593_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8596"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8770"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_12"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_13"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_14"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_15"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_8"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8772_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_107"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_126"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_143"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_157"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_193"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_239"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_303"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_381"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_414"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_434"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_443"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_449"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_493"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_525"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_598"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_616"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_693"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_720"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_725"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_772"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_788"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_813"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_836"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_84"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_864"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_865"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8773_866"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8782_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8782_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_8877"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9286_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9286_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9363_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9376"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9498"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9519_31"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9519_32"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9519_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9519_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9578_11"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9578_7"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9578_8"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9685_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9691_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9886"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9888_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/KM_9888_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/SatM_1659"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_106_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_118_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_12594_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_12863_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_12924_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_12951_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_13032_45"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_13032_46"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_13032_47"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_13032_60"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_13324_4"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_13426_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_13925_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14075_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14326_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14326_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14326_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14331_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14619_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14630_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_14903_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_15244_46"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_15244_47"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_15244_49"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_15517_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_171_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_18317_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_282_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TMM_6319_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_194_121"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_194_162"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_194_167"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_194_230"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_208_16"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_208_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_239_1035"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_239_1670"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_239_734"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_239_735"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_239_875"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_239_914"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_239_915"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_1046"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_1291"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_1324"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_805"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_806"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_824"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_841"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_842"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_245_902"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_276"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_114"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_124"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_128"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_134"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_137"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_138"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_141"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_287_99"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_313_10"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_1422"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_1445"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_1605"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_1707"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_1726"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_1802"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_2192"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_580"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_602"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_937"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_939"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_331_940"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_375_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_385_370"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_385_371"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_385_373"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_385_383"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_385_385"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_704"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_708"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_709"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_710"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_711"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_713"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_715"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_719"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_720"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_721"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_446_722"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_45_6"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_424"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_430"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_431"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_435"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_438"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_441"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_442"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_489_443"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_492_23"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_502_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_526_62"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_582_2174"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_582_739"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_582_741"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_582_744"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_582_751"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_582_755"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_582_757"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_583_5"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_592_3"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_592_9"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_639_816"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_793_1"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_91_2"
+        }
+      },
+      {
+        "artefact": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/artefact/TYA_95_2"
+        }
+      }
+    ]
+  }
+}

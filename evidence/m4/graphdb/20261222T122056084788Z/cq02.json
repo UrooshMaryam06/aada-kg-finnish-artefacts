@@ -1,0 +1,848 @@
+{
+  "head": {
+    "vars": [
+      "site",
+      "periodCount"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/1000000130"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/1000002253"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/1000006914"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/1000008834"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/1000010625"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/105010007"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/109010023"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/109010031"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/142010003"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/148010083"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/149010060"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/163010005"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/165010069"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/220010002"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/220040001"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/261010020"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/271010010"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/271010015"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/305010025"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/400010150"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/423010001"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/423010005"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/423010006"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/423010024"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/481010003"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/50010016"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/50010026"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/50010027"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/50010032"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/577010015"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/577010020"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/577010024"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/577010025"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/586010021"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/586040028"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/604010015"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/613010040"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/613010056"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/635010004"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/680010009"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/699010201"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/704010009"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/73010022"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/73010031"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/73010033"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/734010033"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/734010035"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/755010017"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/765010062"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/765010070"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010025"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010027"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010056"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010085"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010109"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010114"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010117"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/777010121"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/785010023"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/79010001"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/82010036"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/853010004"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/853010013"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/853010014"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/853010016"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/853010031"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/887010017"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/887010033"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/912010017"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/912010046"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/922010015"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/979010020"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/98010008"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/uusi%20192"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/x562"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "site": {
+          "type": "uri",
+          "value": "https://w3id.org/aada-kg/site/x646"
+        },
+        "periodCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      }
+    ]
+  }
+}
