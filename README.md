@@ -21,6 +21,12 @@ AI311 Knowledge Representation and Problem Solving · Team 6 · Fall 2026
 
 Uroosh Maryam (2024650), Emaan Fatima (2024154), Mazhar Guftar (2024286). Instructor Engr. Aneeqa Ramzan.
 
+## Team work division
+
+- **Uroosh Maryam** built and integrated the core knowledge-graph pipeline, ontology and project implementation, and shared responsibility with Emaan for the GraphDB setup and query evidence.
+- **Emaan Fatima** shared responsibility for the GraphDB repository setup, imports, inference checks and query execution, and prepared the final written report.
+- **Mazhar Guftar** completed earlier project work and evidence, including the modelling and Protégé checks, and later developed the redesigned offline frontend and its report sections.
+
 AADA combines three Finnish archaeological catalogues. This project represents artefacts, find sites, municipalities, museums, periods, and typological identifications in RDF. OWL lets the graph infer categories such as Iron Age bronze, while SPARQL answers questions that otherwise span several worksheets. The seven selected sheets have 33,660 catalogue rows across the Stone, Bronze and Iron Ages. [AADA dataset](https://doi.org/10.5281/zenodo.10846809) · [Scientific Data article](https://doi.org/10.1038/s41597-024-03602-8)
 
 ## Install in PowerShell
