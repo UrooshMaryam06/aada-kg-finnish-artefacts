@@ -3,6 +3,13 @@
 __pycache__/
 *.pyc
 .venv/
+/build/
+/public/evidence/
+/public/figures/
+/wrangler.deploy.jsonc
+/.wrangler/
+/demo-output/
+/node_modules/
 data/raw/
 outputs/rdf/
 outputs/reasoning/owlrl_*closure.ttl
